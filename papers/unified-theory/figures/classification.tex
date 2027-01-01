@@ -1,0 +1,6 @@
+% caption: Number of lines of the classification of chapter 9 that carry each class. A line can carry more than one class; one line is classed as common origin, for the objects it names (IV.01.T06).
+\begin{tikzpicture}
+\begin{axis}[ybar, width=0.8\linewidth, height=0.42\linewidth, ylabel={lines}, ymin=0, ymax=16, symbolic x coords={common origin, two-way, one-way, selected readings, finite resolution, distinguishability, open}, xtick=data, x tick label style={rotate=30, anchor=east, font=\small}, nodes near coords]
+\addplot[fill=gray!50] coordinates {(common origin,1) (two-way,6) (one-way,14) (selected readings,5) (finite resolution,3) (distinguishability,10) (open,3)};
+\end{axis}
+\end{tikzpicture}

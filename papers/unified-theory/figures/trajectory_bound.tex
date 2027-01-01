@@ -1,0 +1,7 @@
+% caption: Growth in time of the bound on the distance between the mean trajectory of a wave and the classical trajectory (statement IV.03.C01): the factor $\cosh(\sqrt{L/m}\,t)-1$, which is $2.8$, $73$ and $1.1\times10^4$ at $\sqrt{L/m}\,t=2$, $5$, $10$. The bound is useful for short times only.
+\begin{tikzpicture}
+\begin{semilogyaxis}[width=0.62\linewidth, height=0.42\linewidth, xlabel={$\sqrt{L/m}\,t$}, ylabel={$\cosh(\sqrt{L/m}\,t)-1$}, xmin=0.2, xmax=10, domain=0.2:10, samples=200]
+\addplot[thick] {cosh(x)-1};
+\addplot[only marks, mark=*] coordinates {(2,2.762) (5,73.21) (10,11012.2)};
+\end{semilogyaxis}
+\end{tikzpicture}

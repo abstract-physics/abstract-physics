@@ -1,0 +1,11 @@
+ok  200 random families of 2 to 8 levels, parameters of either sign: the mean energy of the Gibbs weights decreases strictly along six increasing parameters, its rate is minus the variance (computed from the moments; least 0.0004), it lies strictly between the least and the greatest level, and the parameter is recovered from it by bisection
+ok  the range: as the parameter goes to plus and minus 60 the mean energy tends to the least and the greatest level (-1.000000, 2.000000)
+ok  two different levels, 200 random states: each is the Gibbs state of the parameter log(p1/p2)/(E2 - E1), of either sign, so on two levels there is no state off the family and no loss
+ok  equal levels: the mean energy does not depend on the parameter, so the hypothesis of two different levels is needed
+ok  300 random families of 3 to 7 levels: weights with the sum and the mean energy of a Gibbs state and not equal to it have a strictly smaller entropy (by more than 1e-4 in 300 cases): the pair of readings tells the Gibbs state from the others
+ok  the example of the note: two different sets of weights on four different levels with one mean energy (1.70) and one entropy (1.2799)
+ok  after the step that exchanges the weights of the first two levels (a driven step: it changes the mean energy) the two have different mean energies (1.9 and 1.5): for this step the pair of readings has no evolution of its own
+ok  after a step of relaxation towards the Gibbs weights of parameter one the two keep one mean energy (0.9461) and have different entropies (1.2172 and 1.2561): equal readings separate under a step of contact as well; and the identity step does induce an evolution, so the statement is about these steps, not all
+ok  200 random paths within the Gibbs family, with moving levels and a changing parameter of either sign: the rate of the mean energy is the work term plus the rate of the entropy divided by the parameter — the thermal relation holds for the readings
+ok  a change that leaves the mean energy fixed (levels 0, 1, 2; change (1, -2, 1)): at Gibbs weights the entropy is stationary; at weights that are not Gibbs weights it changes at a non-zero rate (-0.105); and the ratio of the rate of the entropy to the rate of heat along three other changes is one number at the Gibbs weights (0.8) and three numbers otherwise (0.458, 0.511, 0.405)
+CHECKS PASSED: 10

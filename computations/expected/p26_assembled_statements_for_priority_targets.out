@@ -1,0 +1,11 @@
+ok  a regular map to momenta that is not quadratic (L = cosh v + q v - q^4/4): the rate is the derivative of H in the momentum, the derivative of H in the position is minus that of L, and L is recovered from H, at 200 random points
+ok  the motion by the equation of Lagrange and by the equations of Hamilton (right-hand sides by differences of H), integrated separately over a time of four, end at the same place and rate (differences 1.2e-10, 1.7e-11), with H kept to 1.1e-11
+ok  illustration, not regular: for L = cos v two different rates (0.5 and pi - 0.5) have one momentum, so no function of the momentum gives the rate
+ok  for 50 random states and complete families of four general effects (not projections): every weight is real and non-negative (least 0.087) and the weights add to one
+ok  illustration: for a matrix that is not positive the weight of an effect can be negative
+ok  the weighted mean of a finite family commutes with every action of first degree (200 random families), and not with squaring (largest difference 18.7)
+ok  an exact step that keeps distances and an approximate step within 0.001 of it: after N steps the two differ by at most N times 0.001, for N up to 500, and the bound is reached (at 500: 0.5000)
+ok  a step that doubles distances: the difference after 20 steps (1048.575) is far above 20 times 0.001 and equals the bound eps (K^N - 1)/(K - 1) = 1048.575
+ok  a discrete description read into a continuous one, the steps intertwined up to 0.001: after N steps the two differ by at most N times 0.001, for N up to 200 (at 200: 0.200)
+ok  two steps: the composites differ by at most K e1 + e2 = 0.50, and by nearly as much somewhere (largest 0.500)
+CHECKS PASSED: 10

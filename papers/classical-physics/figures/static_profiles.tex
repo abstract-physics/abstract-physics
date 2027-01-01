@@ -1,0 +1,7 @@
+% caption: Two profiles of the static family $ds^2=A\,dT^2-A^{-1}dr^2-r^2d\Omega^2$ with the same first-order form (statement II.03.C04): $A=1-2m/r$, which satisfies the flux law, and $A=e^{-2m/r}$, which does not. They differ at second order in $m/r$.
+\begin{tikzpicture}
+\begin{axis}[width=0.62\linewidth, height=0.42\linewidth, xlabel={$r/m$}, ylabel={$A(r)$}, xmin=2, xmax=20, ymin=0, ymax=1, domain=2:20, samples=200, legend pos=south east, legend style={font=\small}]
+\addplot[thick] {1-2/x}; \addlegendentry{$1-2m/r$}
+\addplot[thick, dashed] {exp(-2/x)}; \addlegendentry{$e^{-2m/r}$}
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+# SDGT-EM: coefficients depending on place and time, numerical checks (generated)
+
+| check | deviation | tolerance | wrong variant deviates by | result |
+|---|---|---|---|---|
+| M1 Euler-Lagrange expression = -[d_t(A X) + curl(B Y)], coefficients depending on place and time | 4.3e-11 | 1e-07 | 2.0e+00 | pass |
+| M2 d_t u + div S = X.[field equation] - (1/2) A_t |X|^2 + (1/2) B_t |Y|^2, one generator, one point | 3.1e-11 | 1e-08 | 3.2e-02 | pass |
+
+2 checks: ALL PASSED

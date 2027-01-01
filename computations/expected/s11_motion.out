@@ -1,0 +1,7 @@
+1. readings R_t = a, R_x = det J/a; reciprocity for the members, R_t R_x = 1 (exact): True; planted failure (determinant 3) reported: True
+2. closure: equal diagonal entries exactly when b2 c1 = c2 b1; composites stay in the family; composition of c/a (exact): True; members with different K do not compose to a member: True
+3. K < 0: repeated composition reaches a < 0; K > 0: a >= 1 throughout on the branch a > 0; K = 0: a = 1 (exact): True
+4. +-c* fixed by composition; at a common time the map is P_perp + P_par/gamma, D_eff = (1/gamma - 1) P_par; the block form with v = g/gamma agrees (exact): True
+5. inverse transpose: phase kept, invariant kept; the two ratios agree for k1 = K omega1 u; group velocity k/(K omega) from the branch (secants exactly, gradient numerically): True; a mode that is not matched has different ratios: True; the three-dimensional identities for K < 0, and J(eta): True
+6. accumulated law on every matched interval (exact); one equality alone does not give it; the three forms of I agree; E^2 - c*^2 p^2 = hbar^2 Omega^2 = (m c*^2)^2: True
+S11 OK

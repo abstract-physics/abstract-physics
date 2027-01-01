@@ -1,0 +1,10 @@
+# SDGT-EM: matter that responds (the charged wave), numerical checks (generated)
+
+| check | deviation | tolerance | wrong variant deviates by | result |
+|---|---|---|---|---|
+| P1 number: d_t n + div j = (2/a) Im(psi* W) | 1.1e-10 | 1e-07 | 2.0e+00 | pass |
+| P2 energy: d_t u_m + div S_m = C.E + n d_t V0 - 2 Re((D_t psi)* W) | 3.4e-11 | 1e-07 | 3.1e-02 | pass |
+| P3 momentum: d_t g_m + div T_m = rho E + C x B - n grad V0 + (terms with W) | 9.4e-09 | 1e-06 | 2.7e-01 | pass |
+| P4 moment of momentum: d_t (x x g_m) + div (x x T_m) = x x (force); control: an added term of the size of a stress component | 1.3e-08 | 1e-05 | 1.2e+00 | pass |
+
+4 checks: ALL PASSED

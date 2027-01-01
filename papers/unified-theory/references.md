@@ -1,0 +1,41 @@
+# References
+
+## Literature
+
+- Bell (1964) — J. S. Bell, On the Einstein Podolsky Rosen paradox, *Physics* 1 (1964) 195–200.
+- Bloch (1946) — F. Bloch, Nuclear induction, *Physical Review* 70 (1946) 460–474.
+- Bose (1924) — S. N. Bose, Plancks Gesetz und Lichtquantenhypothese, *Zeitschrift für Physik* 26 (1924) 178–181.
+- de Broglie (1925) — L. de Broglie, Recherches sur la théorie des quanta, *Annales de Physique* (10) 3 (1925) 22–128.
+- Busch (2008) — P. Busch, The time–energy uncertainty relation, chapter 3 of *Time in Quantum Mechanics*, vol. 1, 2nd ed., edited by J. G. Muga, R. Sala Mayato and Í. L. Egusquiza, Lecture Notes in Physics 734, Springer, Berlin, 2008.
+- Clauser et al. (1969) — J. F. Clauser, M. A. Horne, A. Shimony and R. A. Holt, Proposed experiment to test local hidden-variable theories, *Physical Review Letters* 23 (1969) 880–884.
+- Deutsch (1991) — J. M. Deutsch, Quantum statistical mechanics in a closed system, *Physical Review A* 43 (1991) 2046–2049.
+- Ehrenfest (1927) — P. Ehrenfest, Bemerkung über die angenäherte Gültigkeit der klassischen Mechanik innerhalb der Quantenmechanik, *Zeitschrift für Physik* 45 (1927) 455–457.
+- Einstein (1924) — A. Einstein, Quantentheorie des einatomigen idealen Gases, *Sitzungsberichte der Preußischen Akademie der Wissenschaften* (Berlin, 1924) 261–267.
+- Fermi (1926) — E. Fermi, Zur Quantelung des idealen einatomigen Gases, *Zeitschrift für Physik* 36 (1926) 902–912.
+- Feynman, Morinigo and Wagner (1995) — R. P. Feynman, F. B. Morinigo and W. G. Wagner, *Feynman Lectures on Gravitation*, Addison-Wesley, Reading, 1995.
+- Gibbs (1902) — J. W. Gibbs, *Elementary Principles in Statistical Mechanics*, Charles Scribner's Sons, New York, 1902.
+- Glauber (1963) — R. J. Glauber, Coherent and incoherent states of the radiation field, *Physical Review* 131 (1963) 2766–2788.
+- Gross and Wilczek (1973) — D. J. Gross and F. Wilczek, Ultraviolet behavior of non-Abelian gauge theories, *Physical Review Letters* 30 (1973) 1343–1346.
+- Haag (1955) — R. Haag, On quantum field theories, *Matematisk-fysiske Meddelelser* 29 (12) (1955) 1–37.
+- Hegerfeldt (1998) — G. C. Hegerfeldt, Instantaneous spreading and Einstein causality in quantum theory, *Annalen der Physik* (8) 7 (1998) 716–725.
+- Hepp (1974) — K. Hepp, The classical limit for quantum mechanical correlation functions, *Communications in Mathematical Physics* 35 (1974) 265–277.
+- Jacobson (1995) — T. Jacobson, Thermodynamics of spacetime: the Einstein equation of state, *Physical Review Letters* 75 (1995) 1260–1263.
+- Jaynes (1957) — E. T. Jaynes, Information theory and statistical mechanics, *Physical Review* 106 (1957) 620–630.
+- Kadanoff (1966) — L. P. Kadanoff, Scaling laws for Ising models near $T_c$, *Physics* 2 (1966) 263–272.
+- The mathlib Community (2020) — The mathlib Community, The Lean mathematical library, in *Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)*, ACM, New York, 2020, pp. 367–381.
+- de Moura and Ullrich (2021) — L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language, in *Automated Deduction – CADE 28*, Lecture Notes in Computer Science 12699, Springer, Cham, 2021, pp. 625–635.
+- Nelson and Fisher (1975) — D. R. Nelson and M. E. Fisher, Soluble renormalization groups and scaling fields for low-dimensional Ising systems, *Annals of Physics* 91 (1975) 226–274.
+- von Neumann (1929) — J. von Neumann, Beweis des Ergodensatzes und des H-Theorems in der neuen Mechanik, *Zeitschrift für Physik* 57 (1929) 30–70.
+- OpenAI (2026) — OpenAI, Simultaneous adelic comparison and arithmetic tensor geometry, OpenAI Math Release preprint, edition of 14 December 2026, identifier OAI:Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026, https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf (preprint; its statements are cited and not verified here).
+- Peters et al. (1999) — A. Peters, K. Y. Chung and S. Chu, Measurement of gravitational acceleration by dropping atoms, *Nature* 400 (1999) 849–852.
+- Politzer (1973) — H. D. Politzer, Reliable perturbative results for strong interactions?, *Physical Review Letters* 30 (1973) 1346–1349.
+- Rainville et al. (2005) — S. Rainville et al., A direct test of $E=mc^2$, *Nature* 438 (2005) 1096–1097.
+- Ruelle (1969) — D. Ruelle, *Statistical Mechanics: Rigorous Results*, W. A. Benjamin, New York, 1969.
+- Schrödinger (1926b) — E. Schrödinger, Der stetige Übergang von der Mikro- zur Makromechanik, *Die Naturwissenschaften* 14 (1926) 664–666.
+- Schüssler et al. (2020) — R. X. Schüssler et al., Detection of metastable electronic states by Penning trap mass spectrometry, *Nature* 581 (2020) 42–46.
+- Shannon (1949) — C. E. Shannon, Communication in the presence of noise, *Proceedings of the IRE* 37 (1949) 10–21.
+- Srednicki (1994) — M. Srednicki, Chaos and quantum thermalization, *Physical Review E* 50 (1994) 888–901.
+- Teschl (2009) — G. Teschl, *Mathematical Methods in Quantum Mechanics*, Graduate Studies in Mathematics 99, American Mathematical Society, Providence, 2009.
+- Uhlenbeck and Ornstein (1930) — G. E. Uhlenbeck and L. S. Ornstein, On the theory of the Brownian motion, *Physical Review* 36 (1930) 823–841.
+- Verlinde (2011) — E. Verlinde, On the origin of gravity and the laws of Newton, *Journal of High Energy Physics* 04 (2011) 029.
+- Wilson (1971) — K. G. Wilson, Renormalization group and critical phenomena. I. Renormalization group and the Kadanoff scaling picture, *Physical Review B* 4 (1971) 3174–3183.

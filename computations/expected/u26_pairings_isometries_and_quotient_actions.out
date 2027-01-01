@@ -1,0 +1,12 @@
+ok  40 random actions (weights with equal multiplicities at k and -k, at least two occupied) with random symmetric pairings: between the weight spaces i and j the deformed pairing is r^(i+j) times the reference one
+ok  for each, a non-degenerate pairing that joins only spaces of opposite weights (full rank in 40 of 40) is kept by the scale exactly
+ok  the criterion both ways on 160 pairings (random; of opposite weights only; the same plus one entry between weights that are not opposite; a second, not symmetric, of opposite weights): kept by one scale r different from one exactly when all blocks between weights that are not opposite vanish (kept 80, not kept 80)
+ok  control at r = -1, where (-1)^2 = 1: a pairing with a block between weight one and weight one is kept, so the condition that no non-zero power of the ratio is one is needed
+ok  a simultaneous change of basis: with F' = T^-1 F T and g' = T^t g T, the kept pairing stays kept
+ok  one action, two pairings: the reciprocal block keeps the pairing that joins its two directions and turns diag(1, -1) into diag(r^2, -r^-2)
+ok  40 random triples of invertible frames at three scale labels: the transports compose, M_cb M_ba = M_ca
+ok  60 random actions (at least two occupied weights) with an aggregation that reads the adapted coordinates of some weights: its kernel is kept by every projection and by the family at two ratios
+ok  for 60 aggregations (20 random; 40 whose kernel is a sum of subspaces of weight spaces): the kernel is kept by the family (tested at seven ratios) exactly when it is kept by every projection (kept with a proper non-zero kernel in 38, not kept in 20); the one ratio 3, whose powers at the occupied weights are distinct, decides the same in all 60
+ok  where closure fails: the sum of the two components is one for (1, 0) and for (0, 1), and after the reciprocal block at r = 5/3 it is r and 1/r (5/3 and 3/5): no quotient action for this aggregation; at r = -1 the block is minus the identity and the sums stay equal
+ok  statement 5, the image: the map U(r)(a, b) = (ra, 2b) intertwines with multiplication by r on the image of x -> (x, 0) and composes there, and does not compose off the image (100 random cases); the map (ra, b + 1) does not intertwine
+CHECKS PASSED: 11

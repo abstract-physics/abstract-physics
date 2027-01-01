@@ -1,0 +1,10 @@
+ok  two places, three steps: determinant 1728 for the even kind, 2240 for the odd kind; response of a unit to itself 13/36 in the even kind
+ok  the prime three divides the determinant of the even kind for 3 to 7 steps
+ok  equal labels at the two places raise the energy (all entries of the response are positive)
+    reading at the step of the unit, and at another step, over the far value, distances 1 to 4: 1.36, 0.82; 1.10, 0.95; 1.02, 0.99; 1.00, 1.00
+ok  both readings approach the whole unit
+ok  all sets of up to three parts of each of seven sorts with total charge zero and even kind obey the rule modulo six
+ok  two sublattices, up to 18 carriers: W = N (N + 4) / 4, less one half for odd N
+ok  three sublattices, 5 to 18 carriers: W = N (N + 2) / 4, one sublattice, parallel spins
+ok  three sublattices of 5, 6 and 8 places: second differences 1/2 below one full sublattice, negative at it, 0 and 3/2 above two
+8 checks passed

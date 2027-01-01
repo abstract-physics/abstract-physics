@@ -1,0 +1,22 @@
+ok  the multiplier form for a map of three variables to two: at 50 solutions of F = 0 the matrix of the first variation agrees with differences of F, the pair with multiplier zero is stationary, the first variation is onto (least determinant 1.673) and a random non-zero multiplier is not stationary (all by differences of the action)
+ok  where the first variation is not onto (F = x^2 at 0) every multiplier is stationary (one-sided differences of y x^2 at 0 for three values of y), while for F = x - 1 at 1 the derivative is y
+ok  a map to momenta of third degree in the rate, inverted numerically: the derivative of H along 200 random directions of the pair (position, momentum) is -L_q dq + phi dp
+ok  a chain of 12 cells with exchange between neighbours, an inflow and an outflow: the content of the whole chain and of its first 3 and 7 cells changes at the rate of the flux through the two ends, over 300 steps
+ok  an interval of the line with density the derivative of a field along the line and current minus its rate: the content changes at the rate J(a) - J(b), at 40 random intervals and instants
+ok  control: with the current of the left end doubled the same equality fails
+ok  100 random families of 2 to 9 levels: the partition sum is positive, the derivative of its logarithm is minus the mean energy, the derivative of the mean energy is minus the variance, the variance is the weighted mean square deviation (least value 0.0006), and each moment has minus the next as derivative
+ok  equal levels: the variance, computed from the moments, vanishes (to rounding)
+ok  100 random families of levels at Gibbs weights with a random change of the weights of sum nought (not along the Gibbs family): the rate of the entropy is beta times the rate of heat
+ok  control: for weights that are not Gibbs weights the ratio of the rate of the entropy to the rate of heat depends on the change (0.511, 0.405, 0.458 along three changes of sum nought), so no one beta serves all changes
+ok  for Gibbs weights with beta = 0.7 the same three ratios are all 0.7
+ok  100 random families of moving levels at Gibbs weights: the rate of the mean energy is the mean rate of the levels plus the rate of the entropy divided by beta
+ok  60 random states, insertions and generators with random levels: the value of two insertions with the evolution exp(-itH) between them, computed by the series, is the sum over the sectors with the phases of the levels
+ok  60 random cases: the ordered weight with the factors in the other order is the complex conjugate; and for a state that commutes with the first projection the ordered weight is real and not negative though the two projections do not commute
+ok  60 random states with random insertions and two random complete families of projections: the value of two (and of three) insertions is the sum over the sectors placed between them, and the ordered weights have the right sums over either label
+ok  the same ordered weights are not real and some have negative real part (largest imaginary part 0.153, least real part -0.055): they are not relative frequencies
+ok  60 random states with two projections that commute: the ordered weight is real and not negative
+ok  the example of the note: the ordered weight is 1/4 + i/4
+ok  60 random positive matrices divided by their trace: trace one and a quadratic form that is not negative
+ok  60 random states and quantities diagonal in one basis: the trace expectation of the quantity and of its cube is the sum of weights times values; for a quantity diagonal in another basis the expectation is still the sum of weights times diagonal entries, but for its square it is not (largest difference 7.621)
+ok  the example of the note: state diag(1, 0) and the quantity with entries off the diagonal: expectation 0, expectation of the square 1, sum of weights times squared diagonal entries 0
+CHECKS PASSED: 21

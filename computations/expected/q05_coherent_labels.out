@@ -1,0 +1,16 @@
+ok  300 states: the turnings that leave the state unchanged are the roots of unity of the common label
+ok  two quantities of odd label at different places change the sign on exchange
+ok  two pairs at different places do not change the sign
+ok  3000 losses of coherence among even labels: the common label is multiplied and stays even
+ok  2 divides 4, 4 does not divide 6, and 4 and 6 together have the common label 2
+ok  a sequence of losses through 4 that ends with a factor 3 ends at a multiple of 12
+ok  the longest sequences from 2 have the length given by the prime factors, for all even labels up to 240
+ok  common label 1: transition temperature 2.04208, relation with the flux period 2.04204
+ok      twice the sum of the losses is the logarithm of pi J / 2 T
+ok  common label 2: transition temperature 0.51052, relation with the flux period 0.51051
+ok      twice the sum of the losses is the logarithm of pi J / 2 T
+ok  common label 4: transition temperature 0.12763, relation with the flux period 0.12763
+ok      twice the sum of the losses is the logarithm of pi J / 2 T
+ok  common label 6: transition temperature 0.05672, relation with the flux period 0.05672
+ok      twice the sum of the losses is the logarithm of pi J / 2 T
+15 checks passed

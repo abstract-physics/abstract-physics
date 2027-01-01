@@ -1,0 +1,11 @@
+1. 15.1: ratios under a change of unit and under composition; the additive coordinate: True
+2. 15.2: Z_L[J] = Z[J]; aggregation in two steps equals aggregation in one (exact): True
+3. 15.3: K = <S_qq> - Var(S_q) exactly from Z, Z_q, Z_qq and by second differences of W; K = K_0 - Var(J); the derivative of g_K^2: True
+4. 15.4: the cumulant equation for dg_K/ds against central differences (largest deviation 6.8e-12; with the other sign of the third cumulant it fails): True
+5. 15.5: the layer formulas against the definition; Kbar_(k-1) = Kbar_k - V_k; the variance of J by layers; the invariant Kbar_k - Var(J_k); the ratio of couplings as a product, at least one (exact); the block of the theory's program with fractions: True
+6. 16.2, 16.3: 11/12; composition of the one-loop map; the table for SU(3) (six values); dg/d ln r = -(11 C_A/(48 pi^2)) g^3; the coefficients: True
+7. 17.1, 17.3: the solution of dx/dt = 1 - x^2; E' = -D; the table of four rows reproduced to the digits printed; the energy decreases while the derived coupling rises and then falls: True
+8. 17.2: the ratio g_2/g_1 in its three forms: True
+9. 17.4, 17.5: equal coupling with unequal slopes (exact); equality of the energies under a pushforward with a common visible flow (exact): True
+Y17 OK
+besides, assertions that confirm a definition, an identity or a constructed case: 105

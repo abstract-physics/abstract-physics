@@ -1,0 +1,18 @@
+Abstract Physics: four papers and a topical paper, with formal proofs and computations
+Copyright 2026 Zhoumin Xie
+
+The papers, that is, everything in papers/ (texts, LaTeX sources, figures, PDF
+files and supplements), are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0; see papers/LICENSE).
+
+The formal proofs (lean/), the programs (computations/), the checks (checks/)
+and the remaining files are licensed under the Apache License, Version 2.0
+(see LICENSE).
+
+Dependencies, which are fetched by the build and are not included here:
+
+- Mathlib and the packages it depends on (batteries, aesop, Qq, proofwidgets,
+  importGraph, LeanSearchClient, plausible): copyright their authors,
+  Apache License, Version 2.0.
+- Cli (leanprover/lean4-cli): MIT licence.
+- Lean 4: copyright its authors, Apache License, Version 2.0.

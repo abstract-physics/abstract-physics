@@ -1,0 +1,19 @@
+P1  equation (26) for a linear residual
+    80 cases (7 solutions, 73 not): the change is <R0, M dG> + |M dG|^2/2; the gradient M^T M G
+    vanishes exactly when M G = 0
+P2  the two counterexamples
+    (y^2 - 1)^2/2 is stationary at y = -1, 0, 1; the residual is 0, -1, 0;
+    x^2 + s: the restriction to s = 0 is stationary at x = 0, the derivative in s is 1
+P3  the two actions of 7.3 in the matrix model
+    4 unitaries (a + i q.sigma)/norm with rational a, q, 6 states each: U R U^dagger - R computed as matrices;
+    A = r^2 (1 - cos theta) |x_perp|^2; zero exactly for x along the axis; the stationary set is the
+    axis together with the trace part: two of the four coordinates
+P4  a pairing given by the metric (11)
+    the displacement of a small rotation has squared length theta^2 |x_perp|^2 e^{2s} in the slice metric;
+    responses of the quadratic form: V^i V^j/2 to g_ij, V_s^2/2 to h, N l^2 to N; no mixed term between g and h
+P5  beside the functional of the forward derivation
+    40 cases in one to three variables: grad S = L x + r x^2 - K; grad (|residual|^2/2) = (Hessian of S) residual;
+    for S = y^3/3 - y the Hessian 2y vanishes at y = 0, the stationary point of the squared residual that is no solution
+checks: 485
+OK
+besides, assertions that confirm a definition, an identity or a constructed case: 270

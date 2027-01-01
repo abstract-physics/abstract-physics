@@ -1,0 +1,136 @@
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 0
+ok  the spectral projections are a resolution of the identity, trial 0
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 0
+ok  on each joint projection the pair of values is the joint label, trial 0
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 0
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 0
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 0
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 0
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 0
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 1
+ok  the spectral projections are a resolution of the identity, trial 1
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 1
+ok  on each joint projection the pair of values is the joint label, trial 1
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 1
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 1
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 1
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 1
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 1
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 2
+ok  the spectral projections are a resolution of the identity, trial 2
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 2
+ok  on each joint projection the pair of values is the joint label, trial 2
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 2
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 2
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 2
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 2
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 2
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 3
+ok  the spectral projections are a resolution of the identity, trial 3
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 3
+ok  on each joint projection the pair of values is the joint label, trial 3
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 3
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 3
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 3
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 3
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 3
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 4
+ok  the spectral projections are a resolution of the identity, trial 4
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 4
+ok  on each joint projection the pair of values is the joint label, trial 4
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 4
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 4
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 4
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 4
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 5
+ok  the spectral projections are a resolution of the identity, trial 5
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 5
+ok  on each joint projection the pair of values is the joint label, trial 5
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 5
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 5
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 5
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 5
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 5
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 6
+ok  the spectral projections are a resolution of the identity, trial 6
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 6
+ok  on each joint projection the pair of values is the joint label, trial 6
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 6
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 6
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 6
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 6
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 6
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 7
+ok  the spectral projections are a resolution of the identity, trial 7
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 7
+ok  on each joint projection the pair of values is the joint label, trial 7
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 7
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 7
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 7
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 7
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 7
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 8
+ok  the spectral projections are a resolution of the identity, trial 8
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 8
+ok  on each joint projection the pair of values is the joint label, trial 8
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 8
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 8
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 8
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 8
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 8
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 9
+ok  the spectral projections are a resolution of the identity, trial 9
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 9
+ok  on each joint projection the pair of values is the joint label, trial 9
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 9
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 9
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 9
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 9
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 9
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 10
+ok  the spectral projections are a resolution of the identity, trial 10
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 10
+ok  on each joint projection the pair of values is the joint label, trial 10
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 10
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 10
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 10
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 10
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 10
+ok  self-adjoint commuting operators; their spectral projections are self-adjoint and commute, trial 11
+ok  the spectral projections are a resolution of the identity, trial 11
+ok  the joint projections are idempotent, mutually orthogonal and add to the identity, trial 11
+ok  on each joint projection the pair of values is the joint label, trial 11
+ok  the rank of a joint projection is the number of basis vectors with that pair of values, trial 11
+ok  every state carried by one joint projection is a state (self-adjoint, positive, trace one) with sharp readings of both, trial 11
+ok  the weights of the joint labels in a state are non-negative and add to one; a polynomial in the two operators reads their weighted mean, trial 11
+ok  an operator commuting with both keeps every joint range, has no part between different joint labels, and keeps the joint weights, trial 11
+ok  control: an operator that does not commute with the first operator fails to keep one of its ranges, trial 11
+ok  operators on the two factors of a product commute; the joint projections have the ranks 2, 2, 1, 1
+ok  a third commuting operator splits the degenerate ranges: every non-empty joint range then has dimension one (a complete family)
+ok  control: with coinciding values (7 P1 + 7 P2) the operators commute and the given projections do not
+ok  two non-commuting operators: the product of two spectral projections is not a projection, and no eigenvector is common
+ok  two non-commuting operators can share an eigenvector: a joint label (1, 5) on a proper subspace
+ok  for projections that are not self-adjoint a product can be idempotent without commutation
+ok  for a diagonalizable operator that is not self-adjoint the weights of a state can be 2 and -1
+ok  a state with weights 1/4 and 3/4 in two joint ranges: the first operator is sharp, the second reads the weighted mean 5/4 with a spread
+ok  two spins one half: the invariant has the value 2 on a range of dimension three
+ok  the generators map the block into itself and the invariant keeps its value there
+ok  inside the block the third component gives a second label with the values 1, 0, -1, each once
+ok  an operator not commuting with the third component keeps the top weight vector and fails to keep another weight range
+ok  three spins one half: the invariant has the values 15/4 and 3/4 on two blocks of dimension four
+ok  the block of the value 3/4 has dimension four = two (carrier) times two (multiplicity): each weight occurs twice in it
+ok  an operator commuting with the whole action separates the two copies, which the invariant does not: ranks 2 and 2 inside the block
+ok  a reading with a fixed zero: the ratio to a reference does not depend on the unit, 20 random cases
+ok  a reading with a free zero: the ratio of values changes with the zero
+ok  a reading with a free zero: the ratio of differences depends neither on the zero nor on the unit, 20 random cases
+ok  a power law keeps its form with the constant rescaled by u2^p / u1, and not with the constant left as it was, 30 random cases
+ok  a relation with two constants keeps its form when both constants are rescaled, 20 random cases
+ok  with one multiplicative constant: a power satisfies f(l x) = g(l) f(x), and x + 1 does not
+ok  three readings with independent units have no unit-free product of powers; with one constant of unit u1/u2 there is exactly one
+ok  if two proportionalities hold, the third constant is the product of the two  [confirms a definition, an identity or a constructed case]
+ok  in the square-root branch the mass a / omega''(0) does not see the reference of energy, and the rest energy above the reference is m c^2, 20 random cases  [confirms a definition, an identity or a constructed case]
+ok  degeneracy: in the branch a omega = b k^2 + V two levels V give different rest energies and one mass a^2 / 2b
+ok  only the product of charge and field is read: a change of the unit of charge with the inverse change of the field changes nothing, and the ratio of two charges in one field is unit-free and signed, 20 random cases
+ok  degeneracy in general: distinct structures share a reading, and a second reading separates them
+CHECKS PASSED: 132
+besides, assertions that confirm a definition, an identity or a constructed case: 2

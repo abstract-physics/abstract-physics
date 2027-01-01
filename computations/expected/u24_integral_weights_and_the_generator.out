@@ -1,0 +1,9 @@
+ok  40 random families of complementary projections in dimensions 2 to 5 with weights between -3 and 3, each with at least two occupied weights and a projection that is not symmetric: F(rt) = F(r)F(t), F(1) = I and F(r)F(1/r) = I at random rational ratios, exactly
+ok  for 20 of them: the coefficients recovered from 7 samples of the family (a Vandermonde system for r^3 F(r)) are the projections that built it (the inversion by samples)
+ok  the theorem on 23 composing families not built from projections (tensor squares, dimensions 4 and 9, given as functions of the ratio): the coefficients recovered from 13 samples annihilate one another, are idempotent, add to the identity, and the occupied weights are the sums of two weights
+ok  control, 20 families with one entry of one coefficient altered: the family no longer composes and the coefficients are no longer projections
+ok  for all 40, exactly: X = sum k P_k satisfies X^2 = sum k^2 P_k, and each projection is the Lagrange polynomial of X at its weight
+ok  the exponential form, in floating point, for all 40 at three values of the logarithm of the ratio (not only at ratio one): F(e^s) = exp(s X) by the series (largest relative difference 1.8e-14) and d/ds F(e^s) = X F(e^s) by differences (7.9e-10)
+ok  opposite weights on the same spaces (an identity of the construction, kept as a check of the code): the same K and opposite generators, and the two actions differ, F(2) != F'(2)
+ok  control on the hypothesis: r^sqrt(2) composes on positive ratios (error 1.8e-15); the interpolant of degrees -3..3 through 7 samples misses it at r = 9 by 0.14 (this shows only that these degrees do not fit); and r^(sqrt2 - m) at r = 10^12 is below 10^-3 or above 10^3 for every whole m from -6 to 6, the growth argument of the note for every degree
+CHECKS PASSED: 8

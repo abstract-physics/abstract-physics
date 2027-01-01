@@ -1,0 +1,14 @@
+# SDGT-EM: interface and moments, numerical checks (generated)
+
+| Check | Deviation | Tolerance | Wrong variant deviates by | Outcome |
+|---|---|---|---|---|
+| J1 interface: wave equation on each side; a_t and H a_z continuous | 1.7e-08 | 1e-05 | 1.9e+00 | pass |
+| J2 the period-averaged flux is the same on the two sides | 2.5e-09 | 1e-06 | 1.1e-01 | pass |
+| J3 force on a moment: grad(m2.B1) = (m2.grad)B1 off the origin | 1.5e-08 | 1e-06 | 2.0e+00 | pass |
+| J4 action and reaction: F1 = -F2; tau1 + tau2 + x x F2 = 0 | 2.0e-08 | 1e-06 | 9.1e-01 | pass |
+| J5 momentum balance: d_t g - div T = -(rho E + C x B), arbitrary generator | 2.7e-07 | 1e-03 | 2.0e+00 | pass |
+| J6 moment of momentum: d_t (x x g) - div (x x T) = -(x x f), arbitrary generator | 3.7e-06 | 1e-03 | 2.0e+00 | pass |
+| J7 with a moment density: d_t g - div T' = -(rho E + C x B) - M_j grad B_j, T' = T + (M.B) 1 - M B | 2.7e-07 | 1e-05 | 1.8e-02 | pass |
+| J8 with a moment density: d_t (x x g) - div (x x T') = -(x x f) - M x B | 2.3e-06 | 1e-03 | 3.0e-01 | pass |
+
+8 checks: ALL PASSED

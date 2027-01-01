@@ -1,0 +1,18 @@
+    electrons of 54 eV: wave length 1.669, from the maximum at 50 degrees and the spacing 2.15: 1.647 (units of 1e-10 m)
+ok  electron diffraction: agreement to 1.5 per cent
+    hydrogen 1S-2S: wave equation 2.466038e+15, first-order equation 2.4660685e+15, measured 2.4660614131870e+15 Hz
+    relative differences: -9.3e-06 and 2.9e-06; the second is 7.11 GHz
+ok  hydrogen: the wave equation to 1e-5, the first-order equation to 4e-6
+    levels of n = 2: splitting of j = 3/2 and 1/2 computed 10.944 GHz; 2S and 2P with j = 1/2 coincide in this equation, measured apart by 1.0578 GHz
+ok  levels of n = 2 of the first-order equation: splitting of j = 3/2 and j = 1/2 between 10.9 and 11.0 GHz
+    scattering at 45 degrees: shift of the wave length 0.0071, (h/mc)(1 - cos) = 0.0071 (units of 1e-10 m)
+ok  scattering at 45 degrees: the balance gives the law (h/mc)(1 - cos)
+    scattering at 90 degrees: shift of the wave length 0.0243, (h/mc)(1 - cos) = 0.0243 (units of 1e-10 m)
+ok  scattering at 90 degrees: the balance gives the law (h/mc)(1 - cos)
+    scattering at 135 degrees: shift of the wave length 0.0414, (h/mc)(1 - cos) = 0.0414 (units of 1e-10 m)
+ok  scattering at 135 degrees: the balance gives the law (h/mc)(1 - cos)
+    radiation: constant 5.670374e-08 computed, 5.66967e-8 +- 0.00076e-8 measured (W m^-2 K^-4)
+ok  radiation: within one standard error
+    photon pairs: 2.8284 for perfect analysers, 2.70 +- 0.05 for those used, measured 2.697 +- 0.015, bound of a commuting description 2
+ok  photon pairs: the value is 2 sqrt 2; the measured one agrees with the value for the analysers used and exceeds 2 by 46 standard errors
+8 checks passed

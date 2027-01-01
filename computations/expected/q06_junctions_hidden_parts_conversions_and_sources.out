@@ -1,0 +1,11 @@
+ok  200 responses with the symmetry of two states: the lines are at the multiples of both labels
+ok  even labels compatible with lines 6 and 10: only 2; with 4 and 6: only 2; with 6: 2 and 6
+ok  the sums at the scale w: 49/32 and 40/32
+ok  equal slopes at small scale
+ok  vanishing ratio to the scale at large scale
+    largest difference of the losses in units of the scale: -0.2145 at the scale 0.79; at the scale one -0.2029 = log(40/49)
+ok  at the scale one the difference is log(40/49), and it keeps its sign
+ok  200 pairs of records with the hidden parts A^n and B^n: the unbalanced losses are at most the slopes of the final part
+ok  300 networks: the unit is q0/D, no larger one exists, and log D is the sum of the deficits
+ok  fields with a part along the wave vector: one real coefficient remains, that of the two curls
+9 checks passed

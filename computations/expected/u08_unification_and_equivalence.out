@@ -1,0 +1,18 @@
+P1  the right inverse of section 13
+    40 cases: two lifts with different exponents give the same metric and clock on the slice and differ off it
+P2  the theory's example for the criterion (27)
+    5 sets of constants (two with a = c), series to order 13: the difference is b (s1 - s2)(e^{-ct} - e^{-at})/(a - c),
+    or b (s1 - s2) t e^{-at} for a = c; with the rate of x added the scale is recovered; with b = 0 x alone suffices
+P3  the criterion (27) in the matrix model
+    35 evolutions R -> L R L^T: states of equal shape keep equal shape (the shape descends);
+    two states of equal scale reading and different shape get different scale readings in 29 of them,
+    exactly those in which L^T L is not a multiple of the identity (6 are multiples of an orthogonal matrix)
+P4  the determinant of the curvature operator for five metrics
+    the round three-sphere:              principal sectional curvatures (1, 1, 1), product 1: not excluded by this condition
+    the flat metric:                     principal sectional curvatures (0, 0, 0), product 0: not excluded by this condition
+    a sphere times a line:               principal sectional curvatures (0, 0, 1), product 0: not excluded by this condition
+    the hyperbolic plane times a line:   principal sectional curvatures (-1, 0, 0), product 0: not excluded by this condition
+    hyperbolic three-space:              principal sectional curvatures (-1, -1, -1), product -1: excluded: the product of the principal curvatures is negative
+checks: 103
+OK
+besides, assertions that confirm a definition, an identity or a constructed case: 75

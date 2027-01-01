@@ -1,0 +1,19 @@
+ok  n = 6: the constant h is log(n!) / n
+ok  n = 6: at every place the loss does not decrease, its ratio to the scale does not increase, and the change between two scales is bounded as in the theory's (20); summed over the places the change is at most (b - a) h, 190 pairs
+ok  n = 12: the constant h is log(n!) / n
+ok  n = 12: at every place the loss does not decrease, its ratio to the scale does not increase, and the change between two scales is bounded as in the theory's (20); summed over the places the change is at most (b - a) h, 190 pairs
+ok  n = 30: the constant h is log(n!) / n
+ok  n = 30: at every place the loss does not decrease, its ratio to the scale does not increase, and the change between two scales is bounded as in the theory's (20); summed over the places the change is at most (b - a) h, 190 pairs
+ok  with samples: at every sample the loss is non-negative, does not decrease and has a ratio to the scale that does not increase; the mean loss is at most a h and the mean absolute change between two scales at most (b - a) h, 200 random pairs
+ok  the bound is used to between a tenth and the whole of its value (largest ratio 0.675)
+ok  scales 2^i 3^j approach the square root of five from below and from above to within 1.2e-04 and 7.6e-05
+ok  the values at those scales approach the value at the square root of five, within h times the distance of the scales, on both sides
+ok  the value at the square root of five built from the two nearest samples alone differs from the value there by 5.5e-09 in the mean norm, within h times the gap of the samples (4.2e-03)
+ok  the family dilated by 6 = 2 * 3 changes by at most 6 h per unit of scale, and by more than h for some pair (largest rate 4.78 h)
+ok  control: the additive map reading the exponent of two changes by 84 over a step of the logarithm of the scale of 2.09e-03: density without the bound gives no extension
+ok  control: the square of the scale, whose ratio to the scale increases, violates the bound on the change at every one of 100 random pairs
+ok  one integer 12: the losses add to the scale times its logarithm, and the change between two scales is exactly (b - a) log n
+ok  one integer 360: the losses add to the scale times its logarithm, and the change between two scales is exactly (b - a) log n
+ok  one integer 1001: the losses add to the scale times its logarithm, and the change between two scales is exactly (b - a) log n
+ok  a change of the tensor together with the scale: the term at fixed scale (0.056) does not vanish as the two scales approach each other, while the bound (b - a) h on the term at fixed tensor does: it needs its own estimate
+CHECKS PASSED: 18

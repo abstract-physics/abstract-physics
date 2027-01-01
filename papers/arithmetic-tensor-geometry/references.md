@@ -1,0 +1,86 @@
+# References
+
+## Literature
+
+- Aharonov and Bohm (1959) — Y. Aharonov and D. Bohm, Significance of electromagnetic potentials in the quantum theory, *Physical Review* 115 (1959) 485–491.
+- Alon, Averbukh and Moiseyev (1998) — O. E. Alon, V. Averbukh and N. Moiseyev, Selection rules for the high harmonic generation spectra, *Physical Review Letters* 80 (1998) 3743–3746.
+- Baake and Grimm (2010) — M. Baake and U. Grimm, Diffraction of limit periodic point sets, arXiv:1007.0707 (2010).
+- Bardeen et al. (1957) — J. Bardeen, L. N. Cooper and J. R. Schrieffer, Theory of superconductivity, *Physical Review* 108 (1957) 1175–1204.
+- Bateman (1910) — H. Bateman, The transformation of the electrodynamical equations, *Proceedings of the London Mathematical Society* (2) 8 (1910) 223–264.
+- Berg et al. (2009) — E. Berg, E. Fradkin and S. A. Kivelson, Charge-4e superconductivity from pair-density-wave order in certain high-temperature superconductors, *Nature Physics* 5 (2009) 830–833.
+- Białynicki-Birula and Białynicka-Birula (2013) — I. Białynicki-Birula and Z. Białynicka-Birula, The role of the Riemann–Silberstein vector in classical and quantum theories of electromagnetism, *Journal of Physics A: Mathematical and Theoretical* 46 (2013) 053001.
+- Blackett and Occhialini (1933) — P. M. S. Blackett and G. P. S. Occhialini, Some photographs of the tracks of penetrating radiation, *Proceedings of the Royal Society of London A* 139 (1933) 699–726.
+- Bressi et al. (2011) — G. Bressi, G. Carugno, F. Della Valle, G. Galeazzi, G. Ruoso and G. Sartori, Testing the neutrality of matter by acoustic means in a spherical resonator, *Physical Review A* 83 (2011) 052101.
+- Byers and Yang (1961) — N. Byers and C. N. Yang, Theoretical considerations concerning quantized magnetic flux in superconducting cylinders, *Physical Review Letters* 7 (1961) 46–49.
+- Callen (1985) — H. B. Callen, *Thermodynamics and an Introduction to Thermostatistics*, 2nd ed., Wiley, New York, 1985.
+- Cano et al. (2014) — J. Cano, M. Cheng, M. Mulligan, C. Nayak, E. Plamadeala and J. Yard, Bulk-edge correspondence in (2+1)-dimensional Abelian topological phases, *Physical Review B* 89 (2014) 115116.
+- Capoferri and Vassiliev (2023) — M. Capoferri and D. Vassiliev, Beyond the Hodge theorem: curl and asymmetric pseudodifferential projections, arXiv:2309.02015 (2023).
+- Chen et al. (2026) — P. Chen, K. Zhang, J. Wu, L. Sun, C. Li, Y. Wu, D. Yuan, Z. Wang and Q. Chen, Effective theory of charge-6e condensation in kagome superconductors, arXiv:2612.33329 (2026).
+- Csiszár and Körner (2011) — I. Csiszár and J. Körner, *Information Theory: Coding Theorems for Discrete Memoryless Systems*, 2nd ed., Cambridge University Press, Cambridge, 2011.
+- Cunningham (1910) — E. Cunningham, The principle of relativity in electrodynamics and an extension thereof, *Proceedings of the London Mathematical Society* (2) 8 (1910) 77–98.
+- Day (1957) — M. M. Day, Amenable semigroups, *Illinois Journal of Mathematics* 1 (1957) 509–544.
+- Deaver and Fairbank (1961) — B. S. Deaver, Jr. and W. M. Fairbank, Experimental evidence for quantized flux in superconducting cylinders, *Physical Review Letters* 7 (1961) 43–46.
+- Fefferman and de la Llave (1986) — C. Fefferman and R. de la Llave, Relativistic stability of matter, I, *Revista Matemática Iberoamericana* 2 (1986) 119–213.
+- Fejer et al. (1992) — M. M. Fejer, G. A. Magel, D. H. Jundt and R. L. Byer, Quasi-phase-matched second harmonic generation: tuning and tolerances, *IEEE Journal of Quantum Electronics* 28 (1992) 2631–2654.
+- Fekete (1923) — M. Fekete, Über die Verteilung der Wurzeln bei gewissen algebraischen Gleichungen mit ganzzahligen Koeffizienten, *Mathematische Zeitschrift* 17 (1923) 228–249.
+- Ge et al. (2024) — J. Ge, P. Wang, Y. Xing, Q. Yin, A. Wang, J. Shen, H. Lei, Z. Wang and J. Wang, Charge-4e and charge-6e flux quantization and higher charge superconductivity in kagome superconductor ring devices, *Physical Review X* 14 (2024) 021025.
+- Graham and Lahoz (1980) — G. M. Graham and D. G. Lahoz, Observation of static electromagnetic angular momentum in vacua, *Nature* 285 (1980) 154–155.
+- Hainzl and Seiringer (2002) — C. Hainzl and R. Seiringer, General decomposition of radial functions on $\mathbb R^n$ and applications to $N$-body quantum systems, *Letters in Mathematical Physics* 61 (2002) 75–84.
+- Hainzl et al. (2008) — C. Hainzl, E. Hamza, R. Seiringer and J. P. Solovej, The BCS functional for general pair interactions, *Communications in Mathematical Physics* 281 (2008) 349–367.
+- Han and Nambu (1965) — M. Y. Han and Y. Nambu, Three-triplet model with double SU(3) symmetry, *Physical Review* 139 (1965) B1006–B1010.
+- Hardy and Wright (2008) — G. H. Hardy and E. M. Wright, *An Introduction to the Theory of Numbers*, 6th ed., Oxford University Press, Oxford, 2008.
+- Hastings (2004) — M. B. Hastings, Decay of correlations in Fermi systems at nonzero temperature, *Physical Review Letters* 93 (2004) 126402.
+- Hazra et al. (2019) — T. Hazra, N. Verma and M. Randeria, Bounds on the superconducting transition temperature: applications to twisted bilayer graphene and cold atoms, *Physical Review X* 9 (2019) 031049.
+- Hofmann et al. (2022) — J. S. Hofmann, D. Chowdhury, S. A. Kivelson and E. Berg, Heuristic bounds on superconductivity and how to exceed them, *npj Quantum Materials* 7 (2022) 83.
+- Horn and Johnson (2013) — R. A. Horn and C. R. Johnson, *Matrix Analysis*, 2nd ed., Cambridge University Press, Cambridge, 2013.
+- Jaynes (1957) — E. T. Jaynes, Information theory and statistical mechanics, *Physical Review* 106 (1957) 620–630.
+- Jedrzejewski and Johnson (2013) — F. Jedrzejewski and T. Johnson, The structure of Z-related sets, arXiv:1304.6608 (2013).
+- Josephson (1962) — B. D. Josephson, Possible new effects in superconductive tunnelling, *Physics Letters* 1 (1962) 251–253.
+- Kedia et al. (2013) — H. Kedia, I. Bialynicki-Birula, D. Peralta-Salas and W. T. M. Irvine, Tying knots in light fields, *Physical Review Letters* 111 (2013) 150404.
+- Krauss and Wilczek (1989) — L. M. Krauss and F. Wilczek, Discrete gauge symmetry in continuum theories, *Physical Review Letters* 62 (1989) 1221–1223.
+- Landau (1937) — L. D. Landau, On the theory of phase transitions, *Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki* 7 (1937) 19–32.
+- Lanford and Robinson (1968) — O. E. Lanford III and D. W. Robinson, Mean entropy of states in quantum-statistical mechanics, *Journal of Mathematical Physics* 9 (1968) 1120–1125.
+- Lang (2002) — S. Lang, *Algebra*, revised 3rd ed., Graduate Texts in Mathematics 211, Springer, New York, 2002.
+- Laughlin (1981) — R. B. Laughlin, Quantized Hall conductivity in two dimensions, *Physical Review B* 23 (1981) 5632–5633.
+- Lechtenfeld and Kumar (2020) — O. Lechtenfeld and K. Kumar, On rational electromagnetic fields, arXiv:2002.01005 (2020).
+- Lechtenfeld and Zhilin (2018) — O. Lechtenfeld and G. Zhilin, A new construction of rational electromagnetic knots, *Physics Letters A* 382 (2018) 1528–1533.
+- Lenz and Strungaru (2014) — D. Lenz and N. Strungaru, Note on the set of Bragg peaks with high intensity, arXiv:1412.7377 (2014).
+- Lifshitz, Arie and Bahabad (2005) — R. Lifshitz, A. Arie and A. Bahabad, Photonic quasicrystals for nonlinear optical frequency conversion, *Physical Review Letters* 95 (2005) 133901.
+- Lin and Zhang (2026) — T.-Y. Lin and G.-M. Zhang, Multiple-charge coherent phases from phase fluctuations of Cooper pairs in kagome lattice systems, arXiv:2610.41161 (2026).
+- London and London (1935) — F. London and H. London, The electromagnetic equations of the supraconductor, *Proceedings of the Royal Society of London A* 149 (1935) 71–88.
+- Mack and Todorov (1969) — G. Mack and I. Todorov, Irreducibility of the ladder representations of U(2,2) when restricted to the Poincaré subgroup, *Journal of Mathematical Physics* 10 (1969) 2078–2085.
+- Marrucci, Manzo and Paparo (2006) — L. Marrucci, C. Manzo and D. Paparo, Optical spin-to-orbital angular momentum conversion in inhomogeneous anisotropic media, *Physical Review Letters* 96 (2006) 163905.
+- The mathlib Community (2020) — The mathlib Community, The Lean mathematical library, in *Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)*, ACM, New York, 2020, pp. 367–381.
+- Moriya (2006) — H. Moriya, On fermion grading symmetry, arXiv:math-ph/0410020v8 (2006).
+- de Moura and Ullrich (2021) — L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language, in *Automated Deduction – CADE 28*, Lecture Notes in Computer Science 12699, Springer, Cham, 2021, pp. 625–635.
+- Mukerjee et al. (2006) — S. Mukerjee, C. Xu and J. E. Moore, Topological defects and the superfluid transition of the $s=1$ spinor condensate in two dimensions, *Physical Review Letters* 97 (2006) 120406.
+- Nakagawa et al. (2021) — Y. Nakagawa, Y. Kasahara, T. Nomoto, R. Arita, T. Nojima and Y. Iwasa, Gate-controlled BCS-BEC crossover in a two-dimensional superconductor, *Science* 372 (2021) 190–195.
+- Nelson and Kosterlitz (1977) — D. R. Nelson and J. M. Kosterlitz, Universal jump in the superfluid density of two-dimensional superfluids, *Physical Review Letters* 39 (1977) 1201–1205.
+- Neukirch (1999) — J. Neukirch, *Algebraic Number Theory*, Grundlehren der mathematischen Wissenschaften 322, Springer, Berlin, 1999.
+- von Neumann (1929) — J. von Neumann, Zur allgemeinen Theorie des Maßes, *Fundamenta Mathematicae* 13 (1929) 73–116.
+- Newman (1972) — M. Newman, *Integral Matrices*, Academic Press, New York, 1972.
+- Nielsen and Chuang (2010) — M. A. Nielsen and I. L. Chuang, *Quantum Computation and Quantum Information*, 10th anniversary ed., Cambridge University Press, Cambridge, 2010.
+- OpenAI (2026a) — OpenAI, Arithmetic tensor geometry, OpenAI Math Release preprint, edition of 11 December 2026, identifier OAI:Arithmetic-tensor-geometry-December-11-2026, https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf.
+- OpenAI (2026b) — OpenAI, Adelic comparison for tensors and Hodge filtrations, OpenAI Math Release preprint, edition of 11 December 2026, identifier OAI:Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026, https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf.
+- OpenAI (2026c) — OpenAI, Simultaneous adelic comparison and arithmetic tensor geometry, OpenAI Math Release preprint, edition of 14 December 2026, identifier OAI:Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026, https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf.
+- Patterson (1944) — A. L. Patterson, Ambiguities in the X-ray analysis of crystal structures, *Physical Review* 65 (1944) 195–201; cited through Jedrzejewski and Johnson (2013).
+- Pisanty et al. (2019) — E. Pisanty, G. J. Machado, V. Vicuña-Hernández, A. Picón, A. Celi, J. P. Torres and M. Lewenstein, Knotting fractional-order knots with the polarization state of light, *Nature Photonics* 13 (2019) 569–574, arXiv:1808.05193.
+- Pleasants, Baake and Roth (1996) — P. A. B. Pleasants, M. Baake and J. Roth, Planar coincidences for N-fold symmetry, *Journal of Mathematical Physics* 37 (1996) 1029–1058, arXiv:math/0511147.
+- Rauch et al. (1978) — H. Rauch, A. Wilfing, W. Bauspiess and U. Bonse, Precise determination of the 4$\pi$-periodicity factor of a spinor wave function, *Zeitschrift für Physik B* 29 (1978) 281–284.
+- Rubo (2007) — Y. G. Rubo, Half vortices in exciton polariton condensates, *Physical Review Letters* 99 (2007) 106401, arXiv:0704.2721.
+- Rudin (1991) — W. Rudin, *Functional Analysis*, 2nd ed., McGraw-Hill, New York, 1991.
+- Saito et al. (2017) — N. Saito, P. Xia, F. Lu, T. Kanai, J. Itatani and N. Ishii, Observation of selection rules for circularly polarized fields in high-harmonic generation from a crystalline solid, *Optica* 4 (2017) 1333–1336.
+- Sakurai and Napolitano (2021) — J. J. Sakurai and J. Napolitano, *Modern Quantum Mechanics*, 3rd ed., Cambridge University Press, Cambridge, 2021.
+- Schnakenberg (1976) — J. Schnakenberg, Network theory of microscopic and macroscopic behavior of master equation systems, *Reviews of Modern Physics* 48 (1976) 571–585.
+- Schneider (2014) — R. Schneider, *Convex Bodies: The Brunn–Minkowski Theory*, 2nd ed., Encyclopedia of Mathematics and its Applications 151, Cambridge University Press, Cambridge, 2014.
+- Schoenberg (1935) — I. J. Schoenberg, Remarks to Maurice Fréchet's article "Sur la définition axiomatique d'une classe d'espace distanciés vectoriellement applicable sur l'espace de Hilbert", *Annals of Mathematics* 36 (1935) 724–732.
+- Strungaru (2013) — N. Strungaru, On the Bragg diffraction spectra of a Meyer set, *Canadian Journal of Mathematics* 65 (2013) 675–701.
+- Tang and Rabin (1971) — C. L. Tang and H. Rabin, Selection rules for circularly polarized waves in nonlinear optics, *Physical Review B* 3 (1971) 4025.
+- Tonomura et al. (1986) — A. Tonomura, N. Osakabe, T. Matsuda, T. Kawasaki, J. Endo, S. Yano and H. Yamada, Evidence for Aharonov–Bohm effect with magnetic field completely shielded from electron wave, *Physical Review Letters* 56 (1986) 792–795.
+- Tsui et al. (1982) — D. C. Tsui, H. L. Stormer and A. C. Gossard, Two-dimensional magnetotransport in the extreme quantum limit, *Physical Review Letters* 48 (1982) 1559–1562.
+- Wen and Zee (1992) — X.-G. Wen and A. Zee, Classification of Abelian quantum Hall states and matrix formulation of topological fluids, *Physical Review B* 46 (1992) 2290–2301.
+- Yang (1962) — C. N. Yang, Concept of off-diagonal long-range order and the quantum phases of liquid He and of superconductors, *Reviews of Modern Physics* 34 (1962) 694–704.
+- Yang (1970) — C. N. Yang, Charge quantization, compactness of the gauge group, and flux quantization, *Physical Review D* 1 (1970) 2360.
+- Young and Householder (1938) — G. Young and A. S. Householder, Discussion of a set of points in terms of their mutual distances, *Psychometrika* 3 (1938) 19–22.
+- Yue et al. (2026) — Y.-G. Yue, J. Lou and Y. Chen, Thermally reentrant charge-2e coherence in a charge-4e superconductor, arXiv:2611.36964 (2026).
+- Zhu, Zhu and Ming (1997) — S. N. Zhu, Y. Y. Zhu and N. B. Ming, Quasi-phase-matched third-harmonic generation in a quasi-periodic optical superlattice, *Science* 278 (1997) 843–846.

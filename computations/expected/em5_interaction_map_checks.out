@@ -1,0 +1,9 @@
+# SDGT-EM: the interaction map on an explicit example, numerical checks (generated)
+
+| check | deviation | tolerance | wrong variant deviates by | result |
+|---|---|---|---|---|
+| K1 EM (21): dPhi0/dD = -dQ_int/drho at rho = 0, nine components | 2.8e-10 | 1e-06 | 2.0e+00 | pass |
+| K2 EM (22): the integral along two different paths equals Phi0(D1) - Phi0(D0) | 2.6e-09 | 1e-06 | 2.0e+00 | pass |
+| K3 round a closed loop: the rate from an energy integrates to zero; a rate from no energy to 2 omega area | 6.8e-10 | 1e-05 | 1.0e+00 | pass |
+
+3 checks: ALL PASSED

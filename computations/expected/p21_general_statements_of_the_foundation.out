@@ -1,0 +1,131 @@
+ok  partial actions: composition associative and defined exactly where both steps are, 200 random triples (each compared above)
+ok  typed actions between three different types: composition associative, defined exactly where both steps are, 100 random triples
+ok  partial actions: most random pairs do not commute (196 of 200)
+ok  a general action need not be an associative operation (subtraction)
+ok  self-action on one set: the operation is not associative, the induced maps compose associatively
+ok  an action has an inverse on its range exactly when it is injective, trial 0
+ok  an action has an inverse on its range exactly when it is injective, trial 1
+ok  an action has an inverse on its range exactly when it is injective, trial 2
+ok  an action has an inverse on its range exactly when it is injective, trial 3
+ok  an action has an inverse on its range exactly when it is injective, trial 4
+ok  an action has an inverse on its range exactly when it is injective, trial 5
+ok  an action has an inverse on its range exactly when it is injective, trial 6
+ok  an action has an inverse on its range exactly when it is injective, trial 7
+ok  an action has an inverse on its range exactly when it is injective, trial 8
+ok  an action has an inverse on its range exactly when it is injective, trial 9
+ok  an action has an inverse on its range exactly when it is injective, trial 10
+ok  an action has an inverse on its range exactly when it is injective, trial 11
+ok  an action has an inverse on its range exactly when it is injective, trial 12
+ok  an action has an inverse on its range exactly when it is injective, trial 13
+ok  an action has an inverse on its range exactly when it is injective, trial 14
+ok  an action has an inverse on its range exactly when it is injective, trial 15
+ok  an action has an inverse on its range exactly when it is injective, trial 16
+ok  an action has an inverse on its range exactly when it is injective, trial 17
+ok  an action has an inverse on its range exactly when it is injective, trial 18
+ok  an action has an inverse on its range exactly when it is injective, trial 19
+ok  an action has an inverse on its range exactly when it is injective, trial 20
+ok  an action has an inverse on its range exactly when it is injective, trial 21
+ok  an action has an inverse on its range exactly when it is injective, trial 22
+ok  an action has an inverse on its range exactly when it is injective, trial 23
+ok  an action has an inverse on its range exactly when it is injective, trial 24
+ok  an action has an inverse on its range exactly when it is injective, trial 25
+ok  an action has an inverse on its range exactly when it is injective, trial 26
+ok  an action has an inverse on its range exactly when it is injective, trial 27
+ok  an action has an inverse on its range exactly when it is injective, trial 28
+ok  an action has an inverse on its range exactly when it is injective, trial 29
+ok  an action has an inverse on its range exactly when it is injective, trial 30
+ok  an action has an inverse on its range exactly when it is injective, trial 31
+ok  an action has an inverse on its range exactly when it is injective, trial 32
+ok  an action has an inverse on its range exactly when it is injective, trial 33
+ok  an action has an inverse on its range exactly when it is injective, trial 34
+ok  an action has an inverse on its range exactly when it is injective, trial 35
+ok  an action has an inverse on its range exactly when it is injective, trial 36
+ok  an action has an inverse on its range exactly when it is injective, trial 37
+ok  an action has an inverse on its range exactly when it is injective, trial 38
+ok  an action has an inverse on its range exactly when it is injective, trial 39
+ok  an action has an inverse on its range exactly when it is injective, trial 40
+ok  an action has an inverse on its range exactly when it is injective, trial 41
+ok  an action has an inverse on its range exactly when it is injective, trial 42
+ok  an action has an inverse on its range exactly when it is injective, trial 43
+ok  an action has an inverse on its range exactly when it is injective, trial 44
+ok  an action has an inverse on its range exactly when it is injective, trial 45
+ok  an action has an inverse on its range exactly when it is injective, trial 46
+ok  an action has an inverse on its range exactly when it is injective, trial 47
+ok  an action has an inverse on its range exactly when it is injective, trial 48
+ok  an action has an inverse on its range exactly when it is injective, trial 49
+ok  local actions on different members, each a map of its own member alone, commute
+ok  control: changes of different members that depend on the other member need not commute
+ok  local actions on the same member need not commute
+ok  the mean of two is not an associative aggregation
+ok  the aggregation that carries weights is associative, commutative, and gives the weighted mean of all, 100 random families
+ok  a common shift commutes with the aggregation, a common squaring does not
+ok  a joint change of rule and argument intertwined by a map vanishing only at zero keeps the zero set
+ok  control: a map psi with a further zero enlarges the zero set
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 0
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 0
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 1
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 1
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 2
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 2
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 3
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 3
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 4
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 4
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 5
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 5
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 6
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 6
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 7
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 7
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 8
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 8
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 9
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 9
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 10
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 10
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 11
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 11
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 12
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 12
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 13
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 13
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 14
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 14
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 15
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 15
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 16
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 16
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 17
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 17
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 18
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 18
+ok  the rate of the reading is the change of the rule plus the change of the argument, trial 19
+ok  the reading stays zero along the path where the two changes cancel, and leaves zero where they do not, trial 19
+ok  control: a vanishing rate at the start alone does not keep the reading zero (t squared)
+ok  a common solution set: existence
+ok  closure differs from existence: the set is kept by squaring and not by adding one
+ok  the invertible maps preserving each relation in both directions form a group and preserve the common set (48 maps)
+ok  control: a map preserving a relation in both directions need not be invertible
+ok  joint compatibility can fail though each relation has solutions
+ok  the angle form: period 2 pi around the hole, zero around a loop that does not enclose it
+ok  it is closed away from the hole
+ok  frames give a composable evolution with identities
+ok  it is invertible and factors through any reference parameter
+ok  a family depending on both parameters need not be composable
+ok  composable without a generator: a ratio of a function that has no derivative at one parameter
+ok  the shift by twice the difference of parameters is composable
+ok  it carries the constraint of being even and does not carry the constraint of being at most four
+ok  an ordered evolution (a <= b): composable and not injective
+ok  the generator of a composable differentiable evolution does not depend on the start
+ok  a change of the values then of the index is the change of the index then the carried change of the values, 50 random cases
+ok  they do not commute in general, and do when the change of values is constant along the orbits
+ok  a quantity conserved by the sum of two interactions (which is not zero) and by neither
+ok  coexisting interactions need not commute
+ok  tolerances add under composition of comparisons
+ok  control: if the second comparison holds on the domain and not on its image, the tolerances do not add
+ok  for a finite domain the condition is a bound on the largest of the distances
+ok  agreement on a finite domain says nothing outside it
+ok  zero tolerance on the domain is equality of the readings there and no more
+ok  a Lipschitz change of calibration scales the tolerance
+ok  observed values differ by at most the tolerance plus twice the error of observation, and conversely
+CHECKS PASSED: 130

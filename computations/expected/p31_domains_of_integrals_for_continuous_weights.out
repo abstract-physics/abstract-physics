@@ -1,0 +1,10 @@
+ok  the weight exp(-0.7 x^2): its integral over boxes of half-width 10, 20, 40 settles at sqrt(pi/0.7) = 2.118488
+ok  at parameter nought the integral is the size of the box (20, 40, 80), and at a negative parameter it grows faster: no state on the whole line
+ok  a constant weight on a box of half-width L is normalized by 2L, and the mean of x^2 is L^2/3 (3.0000 at L = 3): a reading of the box, not of the system alone
+ok  the weight 1/(1+x^2): its integral over boxes of half-width 10, 100, 1000 tends to pi (2.9423, 3.1216, 3.1396), while the mean of x^2 grows with the box (5.8, 63.1, 636.0): the weight has a domain wider than that of this mean
+ok  the same by the exact forms: the integral is 2 arctan L and the integral of x^2 w is 2 (L - arctan L)
+ok  a bounded reading has a mean in it: the integral of cos(x)/(1+x^2) settles at pi/e = 1.15573
+ok  the uniform density on a box of length L has the entropy log L (-0.6931 at L = 0.5, negative; 1.0986 at L = 3): it changes with the unit of length
+ok  a density with total mass one whose entropy integral has no finite value: on the part exp(-T) < x < 1/e the mass is 1 - 1/T (0.9990 at T = 1000) while the integral of -rho log rho is -0.96, -2.72, -4.92 at T = 10, 100, 1000 (it falls like -log T)
+ok  in the weight exp(-x^2) the readings x and x^2 have second moments (0.500, 0.750) and their product has a mean (3.0e-17), bounded by the root of the product of the two
+CHECKS PASSED: 9

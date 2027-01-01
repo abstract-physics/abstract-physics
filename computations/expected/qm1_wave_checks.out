@@ -1,0 +1,13 @@
+# SDGT-QM: numerical checks in space and time (generated)
+
+| Check | Deviation | Tolerance | Wrong variant deviates by | Outcome |
+|---|---|---|---|---|
+| W1 QM (12): free packet solves i a psi_t = -b lap psi | 1.9e-06 | 1e-05 | 2.0e+00 | pass |
+| W2 QM (24): n_t + div j = 0 | 1.6e-06 | 1e-04 | 2.0e+00 | pass |
+| W3 QM (43)-(49): the transformed wave solves the charged equation | 1.4e-06 | 1e-04 | 9.7e-02 | pass |
+| W7 QM (50), (54): n_t + div j = 0 with the compatible flux | 1.7e-06 | 1e-04 | 1.4e-01 | pass |
+| W4 QM (53): d(-b|D psi|^2)/dA = (2bq/a) Im(psi* D psi) | 8.6e-11 | 1e-06 | 2.0e+00 | pass |
+| W5 QM (30): Delta x Delta p = a/2 for a Gaussian | 7.5e-09 | 1e-05 | 1.0e+00 | pass |
+| W6 QM (35): Hamilton-Jacobi form with the amplitude term (V = 0) | 5.4e-07 | 1e-04 | 1.4e+00 | pass |
+
+7 checks: ALL PASSED

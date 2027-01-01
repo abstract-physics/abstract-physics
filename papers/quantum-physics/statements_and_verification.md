@@ -1,0 +1,27 @@
+# Statements, verification and the role of AI
+
+## The numbered statements and how to read them
+
+Each chapter opens with its equation, displays at most three results and names the principal ones among the others. All statements in full with their conditions, the proofs and the formal declarations are in Appendix A, section by section. The identifier of a numbered statement gives the paper, the chapter, a letter for its class (F a basic form of the theory, D a definition, T a theorem, P a proposition, C a conditional theorem, I an input, H a choice, X an example or counterexample, N a numerical result, K a known result, Q an open question) and a number in the order of writing. A statement marked *formal* has been verified in Lean 4, in full or, where marked *formal in part*, for the part named. The Supplemental Material lists every statement with its evidence and the formal declarations. Where a statement restates one of Paper I, its identifier there is given.
+
+**Principal and supporting statements.** The paper has three principal results: the construction of the space, the amplitudes and the operators from an algebra with a state; the separation of the concentration of weight, which is proved, from the reading of weight as probability, which is an input; and, for an interacting model, the self-adjoint energy, the correlations of every finite order, and the initial slope of a correlation, whose two parameters are determined at two distances. They rest on the following statements, which can be read first. For the construction from an algebra with a state: III.01.T01, III.01.T02, III.01.C03; for weight and probability: III.03.T01, III.03.T02, III.03.C01; for the interacting model: III.07.C01, III.07.C02, III.07.C03, III.10.C01, III.10.C02, III.10.T02, III.10.T03, III.10.T04. The other numbered statements are supporting material: definitions, examples and counterexamples, statements of detail, and comparisons. A statement of detail holds within the range and under the conditions that it names; a comparison with an established result holds within the domain stated and does not decide between the two.
+
+## Evidence by kind of model
+
+**Evidence is recorded separately by kind of model**: finite dimension, finitely many modes, and continuum. A check in a finite sector is never extrapolated to the full space; where a statement about the continuum is proved by hand, this is stated in its section of Appendix A.
+
+## Known results and existing work
+
+The results are, for the most part, those of established quantum theory, and are named where they appear: the construction of Gelfand, Naimark and Segal; the equations of Schrödinger, of Klein (1926) and Gordon (1926), and of Dirac (1928); the relations of Heisenberg and Ehrenfest; the inequalities of Robertson and Schrödinger and of Cramér (1946) and Rao (1945); the decomposition of Madelung; the rule of Lüders (for non-degenerate outcomes that of von Neumann); the inequality of Clauser, Horne, Shimony and Holt; the criterion of the partial transpose; the principle of Pauli (1925); the distributions of Bose and Einstein and of Fermi and Dirac; the condition of Kubo, Martin and Schwinger; the inequality of Klein; the theorem of Wiener; the action of Yang and Mills. Established theory is a comparison, not the standard by which a result is admitted.
+
+What this paper offers is the account, within one foundation, of the standing of each rule. The statements made for that purpose are listed here; several are close to known results, and those are not claimed as new. They are the reading of the spectral type by weights, with bounds on the number of levels that need no knowledge of the levels themselves (III.01.T04, III.01.C01), the coexistence of local and collective terms (III.07.C03), and the separation of a contact from a collective contribution by the initial slopes of one connected signal at two distances (III.10.T04); and, further, the separation of the probability input, for a sharp outcome on identical pure preparations, in the form of a rule for small weights (III.03.T02), the update singled out by two stated conditions (III.03.C01), and the exact condition under which an operation lowers the entropy of no state (III.09.T02).
+
+The original publications of the principal results are given in Appendix A under *Known results* and in the references. No priority is claimed for the results named as known; several of the other statements are elementary or standard, and what is offered is their place in one foundation, the conditions of each and their formal verification.
+
+## Role of AI
+
+The ideas, concepts, names and research direction of this theory are due to the author. The author set them out in brief written form and gave them to an AI system (Claude, Anthropic).
+
+From these texts the AI system developed the detailed derivations under the author's direction and wrote the formal text. The literature was collected by both.
+
+The author reviewed the drafts and requested revisions. The formal statements were checked by the Lean 4 kernel in a build without network access; every program of the computations reproduces its stored output; the paper was reviewed by the AI system that wrote it, by a second model of the same provider, and by a model of another provider (ChatGPT, OpenAI), and each finding was verified before a change was made. The author takes responsibility for the content.

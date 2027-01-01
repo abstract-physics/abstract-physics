@@ -1,0 +1,16 @@
+P1. (2), (3): c^T M c = |sum c_i V_i|^2 and rank M = rank V; H_S = W^*(1 - V C^-1 V^*) W; total rank = rank C + rank H_S (30 exact cases, with null vectors and with dependent directions): True
+P2. section 3: A = 1, B = diag(1,..,1,2) has an m-dimensional solution space for m = 1..6; the projector satisfies X - X^2 = 0; rank of a composition does not exceed the rank of the first map: True
+P3. section 4: the orthant is pointed and not total; the lexicographic cone is pointed and total but not closed; a closed half-plane is total and not pointed; the half-line satisfies both: True
+P4. Theorem X: dimension of the alternating bilinear maps V x V -> V equivariant under all rotations, d = 1..7: [0, 0, 1, 0, 0, 0, 0]; for d = 3 it is the cross product (20 exact rotations; not equivariant under -1); the bivector u ^ v is equivariant in d = 2, 4, 5: True
+P5. Theorem S: the commutant of a full matrix block has one direction (n = 1..4); of blocks (2,1), (2,2,1), (1,1,1): 2, 3, 3; the normalized state does not see the overall factor: True
+P6. section 7: (8) is an exact inverse and the change of scale shifts s alone (n = 2, 3); the update L; the Pauli relations; n^2 - 1 = 3 only for n = 2; conjugation gives rotations of determinant one for n = 2; for n = 3 the bracket is not equivariant under a rotation of the eight directions; A0 at R = 1; L'' L^-1 = D' + D^2; the metric (11): True
+P7. section 8: (12) on all values with s' = tanh 2u; (13) the two forms of the Fisher metric agree at general points (the cross term cancels), dx is the differential of the means; (14) at theta = 0: True
+P8. section 9: (16) is the length on the graph; (17) solves F^T g0 F = g_eff for every rotation and every solution is of that form; (18): True
+P9. section 10: P' = J^-T P keeps the phase differential; on a graph omega_eff = omega - kappa f_t, k_eff = k + kappa grad f (20 exact cases): True
+P10. section 11: (21) and its necessity; (22) from E' = L E L^dagger with det = 1, the frequency from the inverse transpose, the invariants; (23); conservation exactly under k = omega u/c^2; packets; (24) and that one total integral does not suffice; the relabelling t' = 2t gives the ratios 2 and 1/2; the criterion (25) for the map of (22): True
+P11. section 12: (26) against a difference, zero at an A0 solution; the squared residual of y^2 - 1 is stationary at y = 0 with residual -1; x^2 + s is stationary on the slice s = 0 at x = 0 and not in the full space: True
+P12. section 13: the lift returns the metric and the clock on the slice; the example of (27): two states with the same x separate, the difference is as stated (also for a = c), and s = (x' + a x)/b: True
+Checks passed
+P13. section 15: the theory's program runs as written and all its checks pass: True
+U01 OK
+besides, assertions that confirm a definition, an identity or a constructed case: 66

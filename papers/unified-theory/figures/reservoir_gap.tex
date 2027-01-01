@@ -1,0 +1,7 @@
+% caption: The exact gap $(kM+n)/[(M-n)(M-n+k+1)]$ between the ratio of counted weights and the Gibbs ratio for a finite reservoir of size $M$ (statement IV.04.T02), for $k=1$ at half filling, $n=M/2$. It decreases as $1/M$ (dashed line: $6/M$).
+\begin{tikzpicture}
+\begin{loglogaxis}[width=0.62\linewidth, height=0.42\linewidth, xlabel={reservoir size $M$}, ylabel={gap}, xmin=4, xmax=1000, domain=4:1000, samples=100, legend pos=north east, legend style={font=\small}]
+\addplot[thick] {(x+x/2)/((x/2)*(x/2+2))}; \addlegendentry{exact gap}
+\addplot[dashed] {6/x}; \addlegendentry{$6/M$}
+\end{loglogaxis}
+\end{tikzpicture}

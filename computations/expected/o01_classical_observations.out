@@ -1,0 +1,19 @@
+    life of the positive muon: computed 64.437, measured 64.419 +- 0.058 microseconds, difference -0.3 standard errors
+    life of the negative muon: computed 64.437, measured 64.368 +- 0.029 microseconds, difference -2.4 standard errors
+ok  muons: the positive within one standard error; the negative 0.11 per cent low, 2.4 standard errors of the measurement alone
+    lithium: scale parameter from the two frequencies 0.352222513 and 0.352222516; rate of place tanh(s) = 0.3383
+    lithium: product of the two factors minus one = 2.9e-09 +- 4.6e-09
+ok  lithium: the two factors are reciprocal within the error; tanh(s) agrees with the rate 0.338 that the source names
+    titanium against platinum, relative difference of the accelerations: computed 0.0, measured -1.5 +- 2.75 1e-15, difference -0.5 standard errors
+ok  free fall: no difference, within one standard error
+data  clocks on two satellites: relative deviation measured (0.19 +- 2.48)e-5, computed 0
+    Mercury: 6 pi m/p gives 42.981, the exact orbit of the family 42.981 seconds of arc in a century
+    Mercury, the total 575.3100 less the other causes: computed 42.981, measured 42.98 +- 0.0015 seconds of arc in a century, difference -0.7 standard errors
+ok  Mercury: the first order and the exact orbit agree to 1e-5 of the value, and the measured remainder is met to 1e-4 of the value
+    light at the limb of the Sun: static family 1.7512, clock rate alone 0.8756 seconds of arc
+ok  the static family gives 4m/b, the clock rate alone half of it
+    deflection, coefficient of the factor of lengths: computed 1.0, measured 0.99984 +- 0.00015 , difference -1.1 standard errors
+ok  deflection of radio waves: within two standard errors of the static family; the clock rate alone is excluded
+    work to erase one binary record, in units of kT: computed 0.6931, measured 0.71 +- 0.03 , difference 0.6 standard errors
+ok  erasure: the limit of slow cycles within one standard error of ln 2
+7 checks passed

@@ -1,0 +1,39 @@
+(1)  integers of the cascade: b^2 = t b + 1, odd j: b^(2j) - t b^j - 1 = (L_j - t) b^j
+   t = 1: j=3: 3, j=5: 10, j=7: 28
+   t = 2: j=3: 12, j=5: 80, j=7: 476
+   t = 3: j=3: 33, j=5: 390, j=7: 4284
+(2)  Fibonacci order, w_n + w_(n+1) -> w_(n+2), advance with the terms w^3 and w^5 together, both constants = c
+   n   strength   (terms: 3 tau^(3n+3) + 10 tau^(5n+5))
+   0   0.1353
+   1   0.9477
+   2   0.9981
+   3   0.9999
+(2)  the strength is a function of the conjugate: |sin z / z|, z = pi tau y' / sqrt 5
+   n = -2   computed 0.0200   formula 0.0200
+   n = -1   computed 0.0750   formula 0.0750
+   n =  0   computed 0.6207   formula 0.6207
+   n =  1   computed 0.9761   formula 0.9761
+   n =  2   computed 0.9987   formula 0.9987
+(3)  silver order (lengths 1 + sqrt 2 and 1), w_n + 2 w_(n+1) -> w_(n+2), cubic term: 12 lam^(3n+3)
+   n = 0   0.7266
+   n = 1   0.9985
+   n = 2   1.0000
+(4)  the step need not be a unit: b = 2 + sqrt 2 (norm 2, conjugate 0.586), 4 w_(n+1) -> w_(n+2) + 2 w_n, silver order (exact labels)
+   n = 0   0.4798   conjugate of the label 1.24e+00
+   n = 1   0.9748   conjugate of the label 2.49e-01
+   n = 2   0.9990   conjugate of the label 5.00e-02
+   n = 3   1.0000   conjugate of the label 1.00e-02
+   n = 4   1.0000   conjugate of the label 2.02e-03
+   n = 5   1.0000   conjugate of the label 4.06e-04
+(4)  a step whose conjugate is larger than one: b = 3 + sqrt 2 (conjugate 1.586), 6 w_(n+1) -> w_(n+2) + 7 w_n (exact labels)
+   n = 0   0.6211
+   n = 1   0.0206
+   n = 2   0.0171
+   n = 3   0.0098
+   n = 4   0.0024
+   n = 5   0.0006
+(5)  precision: constant wrong by the fraction e, Fibonacci order, cubic term, strength at the step n
+   e = 1e-06: 0.596 0.405 0.061 0.005   (bound: e * D_n * length of about 1; D_n * length = 1e+06 4e+06 2e+07 8e+07)
+   e = 1e-05: 0.123 0.041 0.006 0.003   (bound: e * D_n * length of about 1; D_n * length = 1e+06 4e+06 2e+07 8e+07)
+   e = 1e-04: 0.010 0.005 0.000 0.000   (bound: e * D_n * length of about 1; D_n * length = 1e+06 4e+06 2e+07 8e+07)
+ALL CHECKS PASSED

@@ -1,0 +1,835 @@
+ok  s2 metric rate 0
+ok  s2 second derivative 0
+ok  s2 metric rate 1
+ok  s2 second derivative 1
+ok  s2 metric rate 2
+ok  s2 second derivative 2
+ok  s2 metric rate 3
+ok  s2 second derivative 3
+ok  s2 metric rate 4
+ok  s2 second derivative 4
+ok  s2 metric rate 5
+ok  s2 second derivative 5
+ok  s2 metric rate 6
+ok  s2 second derivative 6
+ok  s2 metric rate 7
+ok  s2 second derivative 7
+ok  s2 metric rate 8
+ok  s2 second derivative 8
+ok  s2 metric rate 9
+ok  s2 second derivative 9
+ok  s2 metric rate 10
+ok  s2 second derivative 10
+ok  s2 metric rate 11
+ok  s2 second derivative 11
+ok  s2 metric rate 12
+ok  s2 second derivative 12
+ok  s2 metric rate 13
+ok  s2 second derivative 13
+ok  s2 metric rate 14
+ok  s2 second derivative 14
+ok  s2 metric rate 15
+ok  s2 second derivative 15
+ok  s2 metric rate 16
+ok  s2 second derivative 16
+ok  s2 metric rate 17
+ok  s2 second derivative 17
+ok  s2 metric rate 18
+ok  s2 second derivative 18
+ok  s2 metric rate 19
+ok  s2 second derivative 19
+ok  P2 square of the skew part 0
+ok  P2 skew part of the source 0
+ok  P2 symmetric part of the source 0
+ok  P2 eigenvalue nought on the axis 0
+ok  P2 eigenvalue minus the square across the axis 0
+ok  P2 trace 0
+ok  P2 square of the skew part 1
+ok  P2 skew part of the source 1
+ok  P2 symmetric part of the source 1
+ok  P2 eigenvalue nought on the axis 1
+ok  P2 eigenvalue minus the square across the axis 1
+ok  P2 trace 1
+ok  P2 square of the skew part 2
+ok  P2 skew part of the source 2
+ok  P2 symmetric part of the source 2
+ok  P2 eigenvalue nought on the axis 2
+ok  P2 eigenvalue minus the square across the axis 2
+ok  P2 trace 2
+ok  P2 square of the skew part 3
+ok  P2 skew part of the source 3
+ok  P2 symmetric part of the source 3
+ok  P2 eigenvalue nought on the axis 3
+ok  P2 eigenvalue minus the square across the axis 3
+ok  P2 trace 3
+ok  P2 square of the skew part 4
+ok  P2 skew part of the source 4
+ok  P2 symmetric part of the source 4
+ok  P2 eigenvalue nought on the axis 4
+ok  P2 eigenvalue minus the square across the axis 4
+ok  P2 trace 4
+ok  P2 square of the skew part 5
+ok  P2 skew part of the source 5
+ok  P2 symmetric part of the source 5
+ok  P2 eigenvalue nought on the axis 5
+ok  P2 eigenvalue minus the square across the axis 5
+ok  P2 trace 5
+ok  P2 square of the skew part 6
+ok  P2 skew part of the source 6
+ok  P2 symmetric part of the source 6
+ok  P2 eigenvalue nought on the axis 6
+ok  P2 eigenvalue minus the square across the axis 6
+ok  P2 trace 6
+ok  P2 square of the skew part 7
+ok  P2 skew part of the source 7
+ok  P2 symmetric part of the source 7
+ok  P2 eigenvalue nought on the axis 7
+ok  P2 eigenvalue minus the square across the axis 7
+ok  P2 trace 7
+ok  P2 square of the skew part 8
+ok  P2 skew part of the source 8
+ok  P2 symmetric part of the source 8
+ok  P2 eigenvalue nought on the axis 8
+ok  P2 eigenvalue minus the square across the axis 8
+ok  P2 trace 8
+ok  P2 square of the skew part 9
+ok  P2 skew part of the source 9
+ok  P2 symmetric part of the source 9
+ok  P2 eigenvalue nought on the axis 9
+ok  P2 eigenvalue minus the square across the axis 9
+ok  P2 trace 9
+ok  P2 square of the skew part 10
+ok  P2 skew part of the source 10
+ok  P2 symmetric part of the source 10
+ok  P2 eigenvalue nought on the axis 10
+ok  P2 eigenvalue minus the square across the axis 10
+ok  P2 trace 10
+ok  P2 square of the skew part 11
+ok  P2 skew part of the source 11
+ok  P2 symmetric part of the source 11
+ok  P2 eigenvalue nought on the axis 11
+ok  P2 eigenvalue minus the square across the axis 11
+ok  P2 trace 11
+ok  P2 square of the skew part 12
+ok  P2 skew part of the source 12
+ok  P2 symmetric part of the source 12
+ok  P2 eigenvalue nought on the axis 12
+ok  P2 eigenvalue minus the square across the axis 12
+ok  P2 trace 12
+ok  P2 square of the skew part 13
+ok  P2 skew part of the source 13
+ok  P2 symmetric part of the source 13
+ok  P2 eigenvalue nought on the axis 13
+ok  P2 eigenvalue minus the square across the axis 13
+ok  P2 trace 13
+ok  P2 square of the skew part 14
+ok  P2 skew part of the source 14
+ok  P2 symmetric part of the source 14
+ok  P2 eigenvalue nought on the axis 14
+ok  P2 eigenvalue minus the square across the axis 14
+ok  P2 trace 14
+ok  P2 square of the skew part 15
+ok  P2 skew part of the source 15
+ok  P2 symmetric part of the source 15
+ok  P2 eigenvalue nought on the axis 15
+ok  P2 eigenvalue minus the square across the axis 15
+ok  P2 trace 15
+ok  P2 square of the skew part 16
+ok  P2 skew part of the source 16
+ok  P2 symmetric part of the source 16
+ok  P2 eigenvalue nought on the axis 16
+ok  P2 eigenvalue minus the square across the axis 16
+ok  P2 trace 16
+ok  P2 square of the skew part 17
+ok  P2 skew part of the source 17
+ok  P2 symmetric part of the source 17
+ok  P2 eigenvalue nought on the axis 17
+ok  P2 eigenvalue minus the square across the axis 17
+ok  P2 trace 17
+ok  P2 square of the skew part 18
+ok  P2 skew part of the source 18
+ok  P2 symmetric part of the source 18
+ok  P2 eigenvalue nought on the axis 18
+ok  P2 eigenvalue minus the square across the axis 18
+ok  P2 trace 18
+ok  P2 square of the skew part 19
+ok  P2 skew part of the source 19
+ok  P2 symmetric part of the source 19
+ok  P2 eigenvalue nought on the axis 19
+ok  P2 eigenvalue minus the square across the axis 19
+ok  P2 trace 19
+ok  P2 a nonzero turning has no scalar square 0
+ok  P2 a nonzero turning has no scalar square 1
+ok  P2 a nonzero turning has no scalar square 2
+ok  P2 a nonzero turning has no scalar square 3
+ok  P2 a nonzero turning has no scalar square 4
+ok  P2 a nonzero turning has no scalar square 5
+ok  P2 a nonzero turning has no scalar square 6
+ok  P2 a nonzero turning has no scalar square 7
+ok  P2 a nonzero turning has no scalar square 8
+ok  P2 a nonzero turning has no scalar square 9
+ok  s2 the two rotation rates under the polar decomposition 0
+ok  s2 generic stretch and rate do not commute and the two rates differ 0
+ok  s2 commuting stretch and rate: the two rates agree 0
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 0
+ok  s2 the two rotation rates under the polar decomposition 1
+ok  s2 generic stretch and rate do not commute and the two rates differ 1
+ok  s2 commuting stretch and rate: the two rates agree 1
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 1
+ok  s2 the two rotation rates under the polar decomposition 2
+ok  s2 generic stretch and rate do not commute and the two rates differ 2
+ok  s2 commuting stretch and rate: the two rates agree 2
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 2
+ok  s2 the two rotation rates under the polar decomposition 3
+ok  s2 generic stretch and rate do not commute and the two rates differ 3
+ok  s2 commuting stretch and rate: the two rates agree 3
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 3
+ok  s2 the two rotation rates under the polar decomposition 4
+ok  s2 generic stretch and rate do not commute and the two rates differ 4
+ok  s2 commuting stretch and rate: the two rates agree 4
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 4
+ok  s2 the two rotation rates under the polar decomposition 5
+ok  s2 generic stretch and rate do not commute and the two rates differ 5
+ok  s2 commuting stretch and rate: the two rates agree 5
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 5
+ok  s2 the two rotation rates under the polar decomposition 6
+ok  s2 generic stretch and rate do not commute and the two rates differ 6
+ok  s2 commuting stretch and rate: the two rates agree 6
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 6
+ok  s2 the two rotation rates under the polar decomposition 7
+ok  s2 generic stretch and rate do not commute and the two rates differ 7
+ok  s2 commuting stretch and rate: the two rates agree 7
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 7
+ok  s2 the two rotation rates under the polar decomposition 8
+ok  s2 generic stretch and rate do not commute and the two rates differ 8
+ok  s2 commuting stretch and rate: the two rates agree 8
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 8
+ok  s2 the two rotation rates under the polar decomposition 9
+ok  s2 generic stretch and rate do not commute and the two rates differ 9
+ok  s2 commuting stretch and rate: the two rates agree 9
+ok  s2 the gap is (1/2) U^-1 [U, DU] U^-1 9
+ok  s4 bracket of the turnings 0
+ok  s4 bracket of the turnings 1
+ok  s4 bracket of the turnings 2
+ok  s4 bracket of two turnings is the turning of the cross product 0
+ok  s4 bracket of two turnings is the turning of the cross product 1
+ok  s4 bracket of two turnings is the turning of the cross product 2
+ok  s4 bracket of two turnings is the turning of the cross product 3
+ok  s4 bracket of two turnings is the turning of the cross product 4
+ok  s4 bracket of two turnings is the turning of the cross product 5
+ok  s4 bracket of two turnings is the turning of the cross product 6
+ok  s4 bracket of two turnings is the turning of the cross product 7
+ok  s4 bracket of two turnings is the turning of the cross product 8
+ok  s4 bracket of two turnings is the turning of the cross product 9
+ok  T4 [H,E] = 2E, n=0
+ok  T4 [H,F] = -2F, n=0
+ok  T4 [E,F] = H, n=0
+ok  T4 quadratic invariant s(s+1), n=0
+ok  T4 the weights add to nought, n=0
+ok  T4 ladder: weights, raising coefficients, termination, n=0
+ok  T4 sum of squared weights d s(s+1)/3, n=0
+ok  T4 [H,E] = 2E, n=1
+ok  T4 [H,F] = -2F, n=1
+ok  T4 [E,F] = H, n=1
+ok  T4 quadratic invariant s(s+1), n=1
+ok  T4 the weights add to nought, n=1
+ok  T4 ladder: weights, raising coefficients, termination, n=1
+ok  T4 sum of squared weights d s(s+1)/3, n=1
+ok  T4 [H,E] = 2E, n=2
+ok  T4 [H,F] = -2F, n=2
+ok  T4 [E,F] = H, n=2
+ok  T4 quadratic invariant s(s+1), n=2
+ok  T4 the weights add to nought, n=2
+ok  T4 ladder: weights, raising coefficients, termination, n=2
+ok  T4 sum of squared weights d s(s+1)/3, n=2
+ok  T4 [H,E] = 2E, n=3
+ok  T4 [H,F] = -2F, n=3
+ok  T4 [E,F] = H, n=3
+ok  T4 quadratic invariant s(s+1), n=3
+ok  T4 the weights add to nought, n=3
+ok  T4 ladder: weights, raising coefficients, termination, n=3
+ok  T4 sum of squared weights d s(s+1)/3, n=3
+ok  T4 [H,E] = 2E, n=4
+ok  T4 [H,F] = -2F, n=4
+ok  T4 [E,F] = H, n=4
+ok  T4 quadratic invariant s(s+1), n=4
+ok  T4 the weights add to nought, n=4
+ok  T4 ladder: weights, raising coefficients, termination, n=4
+ok  T4 sum of squared weights d s(s+1)/3, n=4
+ok  T4 [H,E] = 2E, n=5
+ok  T4 [H,F] = -2F, n=5
+ok  T4 [E,F] = H, n=5
+ok  T4 quadratic invariant s(s+1), n=5
+ok  T4 the weights add to nought, n=5
+ok  T4 ladder: weights, raising coefficients, termination, n=5
+ok  T4 sum of squared weights d s(s+1)/3, n=5
+ok  T4 [H,E] = 2E, n=6
+ok  T4 [H,F] = -2F, n=6
+ok  T4 [E,F] = H, n=6
+ok  T4 quadratic invariant s(s+1), n=6
+ok  T4 the weights add to nought, n=6
+ok  T4 ladder: weights, raising coefficients, termination, n=6
+ok  T4 sum of squared weights d s(s+1)/3, n=6
+ok  T4 [H,E] = 2E, n=7
+ok  T4 [H,F] = -2F, n=7
+ok  T4 [E,F] = H, n=7
+ok  T4 quadratic invariant s(s+1), n=7
+ok  T4 the weights add to nought, n=7
+ok  T4 ladder: weights, raising coefficients, termination, n=7
+ok  T4 sum of squared weights d s(s+1)/3, n=7
+ok  T4 [H,E] = 2E, n=8
+ok  T4 [H,F] = -2F, n=8
+ok  T4 [E,F] = H, n=8
+ok  T4 quadratic invariant s(s+1), n=8
+ok  T4 the weights add to nought, n=8
+ok  T4 ladder: weights, raising coefficients, termination, n=8
+ok  T4 sum of squared weights d s(s+1)/3, n=8
+ok  T4 [H,E] = 2E, n=9
+ok  T4 [H,F] = -2F, n=9
+ok  T4 [E,F] = H, n=9
+ok  T4 quadratic invariant s(s+1), n=9
+ok  T4 the weights add to nought, n=9
+ok  T4 ladder: weights, raising coefficients, termination, n=9
+ok  T4 sum of squared weights d s(s+1)/3, n=9
+ok  T4 [H,E] = 2E, n=10
+ok  T4 [H,F] = -2F, n=10
+ok  T4 [E,F] = H, n=10
+ok  T4 quadratic invariant s(s+1), n=10
+ok  T4 the weights add to nought, n=10
+ok  T4 ladder: weights, raising coefficients, termination, n=10
+ok  T4 sum of squared weights d s(s+1)/3, n=10
+ok  T4 [H,E] = 2E, n=11
+ok  T4 [H,F] = -2F, n=11
+ok  T4 [E,F] = H, n=11
+ok  T4 quadratic invariant s(s+1), n=11
+ok  T4 the weights add to nought, n=11
+ok  T4 ladder: weights, raising coefficients, termination, n=11
+ok  T4 sum of squared weights d s(s+1)/3, n=11
+ok  T4 [H,E] = 2E, n=12
+ok  T4 [H,F] = -2F, n=12
+ok  T4 [E,F] = H, n=12
+ok  T4 quadratic invariant s(s+1), n=12
+ok  T4 the weights add to nought, n=12
+ok  T4 ladder: weights, raising coefficients, termination, n=12
+ok  T4 sum of squared weights d s(s+1)/3, n=12
+ok  Q self-adjoint, n=0
+ok  Q [J1,J2] = i J3 and cyclic, n=0
+ok  Q sum of squares s(s+1), n=0
+ok  Q norm identity: the squared norms of the lowered vectors, n=0
+ok  Q irreducible: the commutant has dimension one, n=0
+ok  Q self-adjoint, n=1
+ok  Q [J1,J2] = i J3 and cyclic, n=1
+ok  Q sum of squares s(s+1), n=1
+ok  Q norm identity: the squared norms of the lowered vectors, n=1
+ok  Q irreducible: the commutant has dimension one, n=1
+ok  Q self-adjoint, n=2
+ok  Q [J1,J2] = i J3 and cyclic, n=2
+ok  Q sum of squares s(s+1), n=2
+ok  Q norm identity: the squared norms of the lowered vectors, n=2
+ok  Q irreducible: the commutant has dimension one, n=2
+ok  Q self-adjoint, n=3
+ok  Q [J1,J2] = i J3 and cyclic, n=3
+ok  Q sum of squares s(s+1), n=3
+ok  Q norm identity: the squared norms of the lowered vectors, n=3
+ok  Q irreducible: the commutant has dimension one, n=3
+ok  Q self-adjoint, n=4
+ok  Q [J1,J2] = i J3 and cyclic, n=4
+ok  Q sum of squares s(s+1), n=4
+ok  Q norm identity: the squared norms of the lowered vectors, n=4
+ok  Q irreducible: the commutant has dimension one, n=4
+ok  Q self-adjoint, n=5
+ok  Q [J1,J2] = i J3 and cyclic, n=5
+ok  Q sum of squares s(s+1), n=5
+ok  Q norm identity: the squared norms of the lowered vectors, n=5
+ok  Q irreducible: the commutant has dimension one, n=5
+ok  Q self-adjoint, n=6
+ok  Q [J1,J2] = i J3 and cyclic, n=6
+ok  Q sum of squares s(s+1), n=6
+ok  Q norm identity: the squared norms of the lowered vectors, n=6
+ok  Q irreducible: the commutant has dimension one, n=6
+ok  Q self-adjoint, n=7
+ok  Q [J1,J2] = i J3 and cyclic, n=7
+ok  Q sum of squares s(s+1), n=7
+ok  Q norm identity: the squared norms of the lowered vectors, n=7
+ok  Q irreducible: the commutant has dimension one, n=7
+ok  Q self-adjoint, n=8
+ok  Q [J1,J2] = i J3 and cyclic, n=8
+ok  Q sum of squares s(s+1), n=8
+ok  Q norm identity: the squared norms of the lowered vectors, n=8
+ok  Q irreducible: the commutant has dimension one, n=8
+ok  Q self-adjoint, n=9
+ok  Q [J1,J2] = i J3 and cyclic, n=9
+ok  Q sum of squares s(s+1), n=9
+ok  Q norm identity: the squared norms of the lowered vectors, n=9
+ok  Q irreducible: the commutant has dimension one, n=9
+ok  Q self-adjoint, n=10
+ok  Q [J1,J2] = i J3 and cyclic, n=10
+ok  Q sum of squares s(s+1), n=10
+ok  Q norm identity: the squared norms of the lowered vectors, n=10
+ok  Q irreducible: the commutant has dimension one, n=10
+ok  T5 trace response about the third axis, n=0 th=0.37
+ok  T5 unitary, n=0 th=0.37
+ok  T5 trace response about the third axis, n=0 th=1.90
+ok  T5 unitary, n=0 th=1.90
+ok  T5 trace response about the third axis, n=0 th=4.40
+ok  T5 unitary, n=0 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=0
+ok  T5 -3 f''(0) = s(s+1) by differences, n=0
+ok  T5 inversion of the measured second derivative gives the label, n=0
+ok  T5 full turn (-1)^n, n=0
+ok  T5 two full turns, n=0
+ok  T5 trace response about the third axis, n=1 th=0.37
+ok  T5 unitary, n=1 th=0.37
+ok  T5 trace response about the third axis, n=1 th=1.90
+ok  T5 unitary, n=1 th=1.90
+ok  T5 trace response about the third axis, n=1 th=4.40
+ok  T5 unitary, n=1 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=1
+ok  T5 -3 f''(0) = s(s+1) by differences, n=1
+ok  T5 inversion of the measured second derivative gives the label, n=1
+ok  T5 full turn (-1)^n, n=1
+ok  T5 two full turns, n=1
+ok  T5 trace response about the third axis, n=2 th=0.37
+ok  T5 unitary, n=2 th=0.37
+ok  T5 trace response about the third axis, n=2 th=1.90
+ok  T5 unitary, n=2 th=1.90
+ok  T5 trace response about the third axis, n=2 th=4.40
+ok  T5 unitary, n=2 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=2
+ok  T5 -3 f''(0) = s(s+1) by differences, n=2
+ok  T5 inversion of the measured second derivative gives the label, n=2
+ok  T5 full turn (-1)^n, n=2
+ok  T5 two full turns, n=2
+ok  T5 trace response about the third axis, n=3 th=0.37
+ok  T5 unitary, n=3 th=0.37
+ok  T5 trace response about the third axis, n=3 th=1.90
+ok  T5 unitary, n=3 th=1.90
+ok  T5 trace response about the third axis, n=3 th=4.40
+ok  T5 unitary, n=3 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=3
+ok  T5 -3 f''(0) = s(s+1) by differences, n=3
+ok  T5 inversion of the measured second derivative gives the label, n=3
+ok  T5 full turn (-1)^n, n=3
+ok  T5 two full turns, n=3
+ok  T5 trace response about the third axis, n=4 th=0.37
+ok  T5 unitary, n=4 th=0.37
+ok  T5 trace response about the third axis, n=4 th=1.90
+ok  T5 unitary, n=4 th=1.90
+ok  T5 trace response about the third axis, n=4 th=4.40
+ok  T5 unitary, n=4 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=4
+ok  T5 -3 f''(0) = s(s+1) by differences, n=4
+ok  T5 inversion of the measured second derivative gives the label, n=4
+ok  T5 full turn (-1)^n, n=4
+ok  T5 two full turns, n=4
+ok  T5 trace response about the third axis, n=5 th=0.37
+ok  T5 unitary, n=5 th=0.37
+ok  T5 trace response about the third axis, n=5 th=1.90
+ok  T5 unitary, n=5 th=1.90
+ok  T5 trace response about the third axis, n=5 th=4.40
+ok  T5 unitary, n=5 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=5
+ok  T5 -3 f''(0) = s(s+1) by differences, n=5
+ok  T5 inversion of the measured second derivative gives the label, n=5
+ok  T5 full turn (-1)^n, n=5
+ok  T5 two full turns, n=5
+ok  T5 trace response about the third axis, n=6 th=0.37
+ok  T5 unitary, n=6 th=0.37
+ok  T5 trace response about the third axis, n=6 th=1.90
+ok  T5 unitary, n=6 th=1.90
+ok  T5 trace response about the third axis, n=6 th=4.40
+ok  T5 unitary, n=6 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=6
+ok  T5 -3 f''(0) = s(s+1) by differences, n=6
+ok  T5 inversion of the measured second derivative gives the label, n=6
+ok  T5 full turn (-1)^n, n=6
+ok  T5 two full turns, n=6
+ok  T5 trace response about the third axis, n=7 th=0.37
+ok  T5 unitary, n=7 th=0.37
+ok  T5 trace response about the third axis, n=7 th=1.90
+ok  T5 unitary, n=7 th=1.90
+ok  T5 trace response about the third axis, n=7 th=4.40
+ok  T5 unitary, n=7 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=7
+ok  T5 -3 f''(0) = s(s+1) by differences, n=7
+ok  T5 inversion of the measured second derivative gives the label, n=7
+ok  T5 full turn (-1)^n, n=7
+ok  T5 two full turns, n=7
+ok  T5 trace response about the third axis, n=8 th=0.37
+ok  T5 unitary, n=8 th=0.37
+ok  T5 trace response about the third axis, n=8 th=1.90
+ok  T5 unitary, n=8 th=1.90
+ok  T5 trace response about the third axis, n=8 th=4.40
+ok  T5 unitary, n=8 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=8
+ok  T5 -3 f''(0) = s(s+1) by differences, n=8
+ok  T5 inversion of the measured second derivative gives the label, n=8
+ok  T5 full turn (-1)^n, n=8
+ok  T5 two full turns, n=8
+ok  T5 trace response about the third axis, n=9 th=0.37
+ok  T5 unitary, n=9 th=0.37
+ok  T5 trace response about the third axis, n=9 th=1.90
+ok  T5 unitary, n=9 th=1.90
+ok  T5 trace response about the third axis, n=9 th=4.40
+ok  T5 unitary, n=9 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=9
+ok  T5 -3 f''(0) = s(s+1) by differences, n=9
+ok  T5 inversion of the measured second derivative gives the label, n=9
+ok  T5 full turn (-1)^n, n=9
+ok  T5 two full turns, n=9
+ok  T5 trace response about the third axis, n=10 th=0.37
+ok  T5 unitary, n=10 th=0.37
+ok  T5 trace response about the third axis, n=10 th=1.90
+ok  T5 unitary, n=10 th=1.90
+ok  T5 trace response about the third axis, n=10 th=4.40
+ok  T5 unitary, n=10 th=4.40
+ok  T5 -3 f''(0) = s(s+1) exactly, n=10
+ok  T5 -3 f''(0) = s(s+1) by differences, n=10
+ok  T5 inversion of the measured second derivative gives the label, n=10
+ok  T5 full turn (-1)^n, n=10
+ok  T5 two full turns, n=10
+ok  T5 the two named responses
+ok  T5 a mixture of sectors gives the weighted mean
+ok  T5 the trace depends on the angle only, n=1 trial 0
+ok  T5 the trace depends on the angle only, n=1 trial 1
+ok  T5 the trace depends on the angle only, n=1 trial 2
+ok  T5 the trace depends on the angle only, n=2 trial 0
+ok  T5 the trace depends on the angle only, n=2 trial 1
+ok  T5 the trace depends on the angle only, n=2 trial 2
+ok  T5 the trace depends on the angle only, n=3 trial 0
+ok  T5 the trace depends on the angle only, n=3 trial 1
+ok  T5 the trace depends on the angle only, n=3 trial 2
+ok  T5 the trace depends on the angle only, n=4 trial 0
+ok  T5 the trace depends on the angle only, n=4 trial 1
+ok  T5 the trace depends on the angle only, n=4 trial 2
+ok  T5 quaternion conjugation is the rotation 0
+ok  T5 q and -q give the same rotation 0
+ok  T5 the map to two-by-two matrices is multiplicative 0
+ok  T5 image unitary of determinant one 0
+ok  T5 quaternion conjugation is the rotation 1
+ok  T5 q and -q give the same rotation 1
+ok  T5 the map to two-by-two matrices is multiplicative 1
+ok  T5 image unitary of determinant one 1
+ok  T5 quaternion conjugation is the rotation 2
+ok  T5 q and -q give the same rotation 2
+ok  T5 the map to two-by-two matrices is multiplicative 2
+ok  T5 image unitary of determinant one 2
+ok  T5 quaternion conjugation is the rotation 3
+ok  T5 q and -q give the same rotation 3
+ok  T5 the map to two-by-two matrices is multiplicative 3
+ok  T5 image unitary of determinant one 3
+ok  T5 quaternion conjugation is the rotation 4
+ok  T5 q and -q give the same rotation 4
+ok  T5 the map to two-by-two matrices is multiplicative 4
+ok  T5 image unitary of determinant one 4
+ok  T5 quaternion conjugation is the rotation 5
+ok  T5 q and -q give the same rotation 5
+ok  T5 the map to two-by-two matrices is multiplicative 5
+ok  T5 image unitary of determinant one 5
+ok  T5 quaternion conjugation is the rotation 6
+ok  T5 q and -q give the same rotation 6
+ok  T5 the map to two-by-two matrices is multiplicative 6
+ok  T5 image unitary of determinant one 6
+ok  T5 quaternion conjugation is the rotation 7
+ok  T5 q and -q give the same rotation 7
+ok  T5 the map to two-by-two matrices is multiplicative 7
+ok  T5 image unitary of determinant one 7
+ok  T5 quaternion conjugation is the rotation 8
+ok  T5 q and -q give the same rotation 8
+ok  T5 the map to two-by-two matrices is multiplicative 8
+ok  T5 image unitary of determinant one 8
+ok  T5 quaternion conjugation is the rotation 9
+ok  T5 q and -q give the same rotation 9
+ok  T5 the map to two-by-two matrices is multiplicative 9
+ok  T5 image unitary of determinant one 9
+ok  T5 quaternion conjugation is the rotation 10
+ok  T5 q and -q give the same rotation 10
+ok  T5 the map to two-by-two matrices is multiplicative 10
+ok  T5 image unitary of determinant one 10
+ok  T5 quaternion conjugation is the rotation 11
+ok  T5 q and -q give the same rotation 11
+ok  T5 the map to two-by-two matrices is multiplicative 11
+ok  T5 image unitary of determinant one 11
+ok  T5 a quaternion other than +1, -1 moves a vector 0
+ok  T5 a quaternion other than +1, -1 moves a vector 1
+ok  T5 a quaternion other than +1, -1 moves a vector 2
+ok  T5 a quaternion other than +1, -1 moves a vector 3
+ok  T5 a quaternion other than +1, -1 moves a vector 4
+ok  T5 a quaternion other than +1, -1 moves a vector 5
+ok  T5 a quaternion other than +1, -1 moves a vector 6
+ok  T5 a quaternion other than +1, -1 moves a vector 7
+ok  T5 the path of the inner action carries the rotation of the frame, n=1 trial 0
+ok  T5 concatenation multiplies in the same order in both, n=1 trial 0
+ok  T5 the path of the inner action carries the rotation of the frame, n=1 trial 1
+ok  T5 concatenation multiplies in the same order in both, n=1 trial 1
+ok  T5 the path of the inner action carries the rotation of the frame, n=1 trial 2
+ok  T5 concatenation multiplies in the same order in both, n=1 trial 2
+ok  T5 the path of the inner action carries the rotation of the frame, n=2 trial 0
+ok  T5 concatenation multiplies in the same order in both, n=2 trial 0
+ok  T5 the path of the inner action carries the rotation of the frame, n=2 trial 1
+ok  T5 concatenation multiplies in the same order in both, n=2 trial 1
+ok  T5 the path of the inner action carries the rotation of the frame, n=2 trial 2
+ok  T5 concatenation multiplies in the same order in both, n=2 trial 2
+ok  T5 the path of the inner action carries the rotation of the frame, n=3 trial 0
+ok  T5 concatenation multiplies in the same order in both, n=3 trial 0
+ok  T5 the path of the inner action carries the rotation of the frame, n=3 trial 1
+ok  T5 concatenation multiplies in the same order in both, n=3 trial 1
+ok  T5 the path of the inner action carries the rotation of the frame, n=3 trial 2
+ok  T5 concatenation multiplies in the same order in both, n=3 trial 2
+ok  T5 the path of the inner action carries the rotation of the frame, n=5 trial 0
+ok  T5 concatenation multiplies in the same order in both, n=5 trial 0
+ok  T5 the path of the inner action carries the rotation of the frame, n=5 trial 1
+ok  T5 concatenation multiplies in the same order in both, n=5 trial 1
+ok  T5 the path of the inner action carries the rotation of the frame, n=5 trial 2
+ok  T5 concatenation multiplies in the same order in both, n=5 trial 2
+ok  s5 rigid body: relative velocity 0
+ok  s5 rigid body: relative velocity 1
+ok  s5 rigid body: relative velocity 2
+ok  s5 rigid body: relative velocity 3
+ok  s5 rigid body: relative velocity 4
+ok  R2 chord: 2 - 2 Re Tr U / d, n=1 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=1 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=1 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=1 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=1 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=1 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=1 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=1 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=1 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=1 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=1 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=1 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=1
+ok  R2 the label from the measured limit, n=1
+ok  R2 full turn: nought for even, two for odd, n=1
+ok  R2 chord: 2 - 2 Re Tr U / d, n=2 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=2 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=2 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=2 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=2 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=2 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=2 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=2 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=2 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=2 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=2 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=2 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=2
+ok  R2 the label from the measured limit, n=2
+ok  R2 full turn: nought for even, two for odd, n=2
+ok  R2 chord: 2 - 2 Re Tr U / d, n=3 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=3 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=3 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=3 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=3 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=3 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=3 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=3 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=3 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=3 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=3 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=3 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=3
+ok  R2 the label from the measured limit, n=3
+ok  R2 full turn: nought for even, two for odd, n=3
+ok  R2 chord: 2 - 2 Re Tr U / d, n=4 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=4 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=4 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=4 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=4 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=4 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=4 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=4 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=4 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=4 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=4 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=4 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=4
+ok  R2 the label from the measured limit, n=4
+ok  R2 full turn: nought for even, two for odd, n=4
+ok  R2 chord: 2 - 2 Re Tr U / d, n=5 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=5 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=5 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=5 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=5 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=5 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=5 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=5 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=5 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=5 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=5 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=5 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=5
+ok  R2 the label from the measured limit, n=5
+ok  R2 full turn: nought for even, two for odd, n=5
+ok  R2 chord: 2 - 2 Re Tr U / d, n=6 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=6 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=6 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=6 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=6 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=6 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=6 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=6 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=6 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=6 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=6 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=6 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=6
+ok  R2 the label from the measured limit, n=6
+ok  R2 full turn: nought for even, two for odd, n=6
+ok  R2 chord: 2 - 2 Re Tr U / d, n=7 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=7 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=7 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=7 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=7 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=7 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=7 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=7 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=7 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=7 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=7 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=7 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=7
+ok  R2 the label from the measured limit, n=7
+ok  R2 full turn: nought for even, two for odd, n=7
+ok  R2 chord: 2 - 2 Re Tr U / d, n=8 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=8 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=8 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=8 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=8 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=8 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=8 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=8 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=8 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=8 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=8 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=8 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=8
+ok  R2 the label from the measured limit, n=8
+ok  R2 full turn: nought for even, two for odd, n=8
+ok  R2 chord: 2 - 2 Re Tr U / d, n=9 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=9 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=9 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=9 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=9 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=9 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=9 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=9 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=9 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=9 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=9 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=9 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=9
+ok  R2 the label from the measured limit, n=9
+ok  R2 full turn: nought for even, two for odd, n=9
+ok  R2 chord: 2 - 2 Re Tr U / d, n=10 th=0.21
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=10 th=0.21
+ok  R2 chord: 2 - 2 Re f_s, n=10 th=0.21
+ok  R2 chord: 2 - 2 Re Tr U / d, n=10 th=1.30
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=10 th=1.30
+ok  R2 chord: 2 - 2 Re f_s, n=10 th=1.30
+ok  R2 chord: 2 - 2 Re Tr U / d, n=10 th=2.90
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=10 th=2.90
+ok  R2 chord: 2 - 2 Re f_s, n=10 th=2.90
+ok  R2 chord: 2 - 2 Re Tr U / d, n=10 th=5.00
+ok  R2 chord: (4/d) sum sin^2(m th/2), n=10 th=5.00
+ok  R2 chord: 2 - 2 Re f_s, n=10 th=5.00
+ok  R2 small-angle limit s(s+1)/3, n=10
+ok  R2 the label from the measured limit, n=10
+ok  R2 full turn: nought for even, two for odd, n=10
+ok  R2 the trace is real
+ok  R2 invariance of the chord under left and right translation
+ok  R2 the chord obeys the triangle inequality on sampled elements
+ok  R2 one angle alone can fail: two labels with equal chord at an angle
+ok  R3 multiplicities recovered from M > 2N angles, trial 0
+ok  R3 b_k counts the multiplicity of a weight, trial 0
+ok  R3 multiplicities recovered from M > 2N angles, trial 1
+ok  R3 b_k counts the multiplicity of a weight, trial 1
+ok  R3 multiplicities recovered from M > 2N angles, trial 2
+ok  R3 b_k counts the multiplicity of a weight, trial 2
+ok  R3 multiplicities recovered from M > 2N angles, trial 3
+ok  R3 b_k counts the multiplicity of a weight, trial 3
+ok  R3 multiplicities recovered from M > 2N angles, trial 4
+ok  R3 b_k counts the multiplicity of a weight, trial 4
+ok  R3 multiplicities recovered from M > 2N angles, trial 5
+ok  R3 b_k counts the multiplicity of a weight, trial 5
+ok  R3 multiplicities recovered from M > 2N angles, trial 6
+ok  R3 b_k counts the multiplicity of a weight, trial 6
+ok  R3 multiplicities recovered from M > 2N angles, trial 7
+ok  R3 b_k counts the multiplicity of a weight, trial 7
+ok  R3 multiplicities recovered from M > 2N angles, trial 8
+ok  R3 b_k counts the multiplicity of a weight, trial 8
+ok  R3 multiplicities recovered from M > 2N angles, trial 9
+ok  R3 b_k counts the multiplicity of a weight, trial 9
+ok  R3 multiplicities recovered from M > 2N angles, trial 10
+ok  R3 b_k counts the multiplicity of a weight, trial 10
+ok  R3 multiplicities recovered from M > 2N angles, trial 11
+ok  R3 b_k counts the multiplicity of a weight, trial 11
+ok  R3 multiplicities recovered from M > 2N angles, trial 12
+ok  R3 b_k counts the multiplicity of a weight, trial 12
+ok  R3 multiplicities recovered from M > 2N angles, trial 13
+ok  R3 b_k counts the multiplicity of a weight, trial 13
+ok  R3 multiplicities recovered from M > 2N angles, trial 14
+ok  R3 b_k counts the multiplicity of a weight, trial 14
+ok  R3 multiplicities recovered from M > 2N angles, trial 15
+ok  R3 b_k counts the multiplicity of a weight, trial 15
+ok  R3 multiplicities recovered from M > 2N angles, trial 16
+ok  R3 b_k counts the multiplicity of a weight, trial 16
+ok  R3 multiplicities recovered from M > 2N angles, trial 17
+ok  R3 b_k counts the multiplicity of a weight, trial 17
+ok  R3 multiplicities recovered from M > 2N angles, trial 18
+ok  R3 b_k counts the multiplicity of a weight, trial 18
+ok  R3 multiplicities recovered from M > 2N angles, trial 19
+ok  R3 b_k counts the multiplicity of a weight, trial 19
+ok  R3 multiplicities recovered from M > 2N angles, trial 20
+ok  R3 b_k counts the multiplicity of a weight, trial 20
+ok  R3 multiplicities recovered from M > 2N angles, trial 21
+ok  R3 b_k counts the multiplicity of a weight, trial 21
+ok  R3 multiplicities recovered from M > 2N angles, trial 22
+ok  R3 b_k counts the multiplicity of a weight, trial 22
+ok  R3 multiplicities recovered from M > 2N angles, trial 23
+ok  R3 b_k counts the multiplicity of a weight, trial 23
+ok  R3 multiplicities recovered from M > 2N angles, trial 24
+ok  R3 b_k counts the multiplicity of a weight, trial 24
+ok  R3 control: without b_k = 0 for k > N the example is not recovered
+ok  R3 one copy and two copies of a label have the same squared chord at every angle
+ok  R3 control: M = 2N is not enough
+ok  R3 example: normalized traces -1/4 and 1/2
+ok  R3 example: squared chords 5/2 and 1
+ok  R3 example: seven samples recover one label 3/2
+ok  R3 example: seven samples recover two copies of 1/2
+ok  R3 error bound on b, trial 0
+ok  R3 error bound on a and exact recovery by rounding, trial 0
+ok  R3 error bound on b, trial 1
+ok  R3 error bound on a and exact recovery by rounding, trial 1
+ok  R3 error bound on b, trial 2
+ok  R3 error bound on a and exact recovery by rounding, trial 2
+ok  R3 error bound on b, trial 3
+ok  R3 error bound on a and exact recovery by rounding, trial 3
+ok  R3 error bound on b, trial 4
+ok  R3 error bound on a and exact recovery by rounding, trial 4
+ok  R3 error bound on b, trial 5
+ok  R3 error bound on a and exact recovery by rounding, trial 5
+ok  R3 error bound on b, trial 6
+ok  R3 error bound on a and exact recovery by rounding, trial 6
+ok  R3 error bound on b, trial 7
+ok  R3 error bound on a and exact recovery by rounding, trial 7
+ok  R3 error bound on b, trial 8
+ok  R3 error bound on a and exact recovery by rounding, trial 8
+ok  R3 error bound on b, trial 9
+ok  R3 error bound on a and exact recovery by rounding, trial 9
+ok  R3 error bound on b, trial 10
+ok  R3 error bound on a and exact recovery by rounding, trial 10
+ok  R3 error bound on b, trial 11
+ok  R3 error bound on a and exact recovery by rounding, trial 11
+ok  R3 error bound on b, trial 12
+ok  R3 error bound on a and exact recovery by rounding, trial 12
+ok  R3 error bound on b, trial 13
+ok  R3 error bound on a and exact recovery by rounding, trial 13
+ok  R3 error bound on b, trial 14
+ok  R3 error bound on a and exact recovery by rounding, trial 14
+ok  R3 the bound on b is attained by a constant error, a=[0, 1]
+ok  R3 the bound on b is attained by a constant error, a=[1, 0, 2]
+ok  R3 the bound on b is attained by a constant error, a=[0, 0, 0, 1]
+ok  R3 dimension four in both cases
+CHECKS PASSED: 834

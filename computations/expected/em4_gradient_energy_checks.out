@@ -1,0 +1,11 @@
+# SDGT-EM: the gradient term of MS (12) added to EM (7), numerical checks (generated)
+
+| check | deviation | tolerance | wrong variant deviates by | result |
+|---|---|---|---|---|
+| H1 ||D||^2 = |Y|^2/2 and ||Curl D||^2 = |grad Y|^2/4 for an arbitrary generator | 0.0e+00 | 1e-12 | 1.0e+00 | pass |
+| H2 Euler-Lagrange expression = -[rho_s a_tt + curl(H Y - (eta/4) Laplace Y)], arbitrary generator in space and time | 4.7e-10 | 1e-06 | 1.5e-01 | pass |
+| H3 a transverse plane wave solves the equation when rho_s w^2 = H k^2 + (eta/4) k^4, not when rho_s w^2 = H k^2 | 1.7e-16 | 1e-12 | 2.1e-01 | pass |
+| H4 energy with the gradient term: d_t u + div P = X.[field equation], P = -X x (H Y - (eta/4) Laplace Y) - (eta/4)(d_t Y_l) grad Y_l | 3.1e-11 | 1e-07 | 4.6e-02 | pass |
+| H5 momentum with the gradient term: d_t g - div T = -(F x Y) - rho_s X div X, with the added stress -(eta/4)[Y_j Lap Y_i - Y_l d_i d_j Y_l + delta |grad Y|^2/2] | 4.6e-10 | 1e-07 | 1.1e-01 | pass |
+
+5 checks: ALL PASSED

@@ -1,0 +1,16 @@
+    polar and axial: 1 free real number(s), of which with a turning 1; both polar: 1 and 0
+ok  one polar and one axial vector: exactly one real coefficient, and it belongs to the quarter turn
+ok  two polar vectors: no evolution with a turning
+    field integral 1.78927, charge times flux function 1.78574
+ok  the angular momentum of the field is the integral of the charge times the flux function
+ok  the levels of the ring depend on the sum of the couplings only
+ok  they return after one period of the flux and not at half a period
+ok  labels from -39 to 39: phases not told apart, sum of the losses, and the two labels without loss
+ok  400 sets of labels: all phases told apart exactly when at every prime one label has no loss
+ok  labels 2 and 3 together, and the constituents 2 and -1 in the unit e/3, lose nothing; isolated bodies 3 and -3 lose log 3
+ok  K = [[1]]: determinant 1, first return 1, conductance 1
+ok  K = [[3]]: determinant 3, first return 3, conductance 1/3
+ok  K = [[3, 2], [2, 3]]: determinant 5, first return 5, conductance 2/5
+ok  K = [[3, 1], [1, 3]]: determinant 8, first return 4, conductance 1/2
+ok  1907 random matrices: the first return divides the determinant, the denominator divides the first return
+13 checks passed

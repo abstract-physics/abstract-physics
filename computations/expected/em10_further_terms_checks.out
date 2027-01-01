@@ -1,0 +1,13 @@
+| check | deviation | tolerance | wrong variant deviates by | passed |
+|---|---|---|---|---|
+| U1 gradient term: the axial part of the stress is the divergence of the couple stress (eta/4) Y x d_l Y | 1.22e-06 | 1e-04 | 2.00e+00 | yes |
+| U2 cross term: grad theta . Y and d_t theta Y - grad theta x X | 1.13e-06 | 1e-04 | 3.61e-01 | yes |
+| U3 circular waves with theta growing in time: rho w^2 = H k^2 - s theta' k | 1.37e-07 | 1e-04 | 4.16e-01 | yes |
+| U4 the term w.(X x Y), with the scalar: A w^2 = B k^2 + 2 w (k.w) for the generator across w, and with k^2 |w_perp|^2/A added for the generator along w_perp | 1.24e-16 | 1e-10 | 4.44e-02 | yes |
+| U5 coefficients differing along one axis: two relations for k across the axis | 0.00e+00 | 1e-12 | 6.37e-01 | yes |
+| U6 the term (c/2)(div X)^2: the potential (1 - exp(-r/l))/(4 pi eps r), finite at the charge | 1.35e-05 | 1e-04 | 4.00e+05 | yes |
+| U7 quartic terms: a free wave of any profile remains a solution iff c1 H^2 + c2 rho H + c3 rho^2 = 0 | 1.59e-07 | 1e-06 | 3.11e+00 | yes |
+| U8 quartic terms: a circular wave with its own relation between w and k | 1.20e-10 | 1e-06 | 1.04e-01 | yes |
+| U9 a term that breaks the redundancy: rho w^2 = H k^2 + mu | 2.68e-08 | 1e-04 | 6.70e-01 | yes |
+
+9 checks: ALL PASSED

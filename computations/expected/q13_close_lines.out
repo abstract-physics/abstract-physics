@@ -1,0 +1,8 @@
+golden order: 140 lines; constant 6.388; least value of (1/F1 + 1/F2) * delta / (constant * N), by N:
+   N=1: 1.0023, N=4: 1.0165, N=5: 1.0008, N=9: 1.0307, N=11: 1.0043, N=16: 1.0069, N=19: 1.0019, N=20: 1.0008, N=25: 1.0347
+   over all 64 values of N: least ratio 1.0008, greatest of the least ratios 2.005
+silver order: 111 lines; constant 3.489; least value of (1/F1 + 1/F2) * delta / (constant * N), by N:
+   N=1: 1.0094, N=2: 1.0684, N=4: 1.0011, N=7: 1.0065, N=8: 1.2574, N=9: 1.1908, N=14: 1.0191, N=16: 1.0011, N=17: 1.0095
+   over all 77 values of N: least ratio 1.0003, greatest of the least ratios 4.138
+turned lattices, angles in degrees: triangular norm 7: 21.79, norm 13: 27.80, norm 19: 13.17; square norm 5: 36.87, norm 13: 22.62, norm 17: 28.07
+ALL CHECKS PASSED

@@ -1,0 +1,10 @@
+    rhenium ion: relative change of the inertia by the inner excitation, computed 1.1612e-09 +- 2.8714e-12, measured 1.161e-9 +- 0.010e-9
+ok  rhenium: within one standard error
+data  neutron capture: 1 - (difference of masses) c^2/(energy) measured (-1.4 +- 4.4)e-7, computed 0
+    two paths in the clock rate of the Earth: phase 250.880000 for three inertias, k g T^2 = 250.880000
+ok  the phase is k g T^2 and does not contain the inertia
+data  caesium atoms against a falling mirror: relative difference of the accelerations measured (7 +- 7)e-9, computed 0
+ok  the vector changes its sign after one turn and returns after two
+    neutrons: period of the vector 720 degrees computed, 716.8 +- 3.8 measured, difference -0.8 standard errors
+ok  neutrons: within one standard error of two turns, 94 from one turn
+4 checks passed

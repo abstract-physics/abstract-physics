@@ -1,0 +1,30 @@
+ok  the model: an orthogonal change of basis, sectors of dimension 2, 3, 1, a state that is positive with trace one
+ok  the average of the direct evolution over the time 25 differs from the block-diagonal part by 1.17e-03, within 2 |rho| / (T gap) = 2.92e-02
+ok  the average of the direct evolution over the time 100 differs from the block-diagonal part by 1.14e-03, within 2 |rho| / (T gap) = 7.31e-03
+ok  the average of the direct evolution over the time 400 differs from the block-diagonal part by 6.97e-04, within 2 |rho| / (T gap) = 1.83e-03
+ok  the difference is not zero at the shortest time, and times the length of the time it stays below 2 |rho| / gap (it oscillates within that envelope)
+ok  the average of the trajectory by quadrature agrees with the closed formula for each pair of sectors (difference 6.3e-11)
+ok  the weights of the sectors are non-negative and add to one
+ok  a function of the conserved label (the energy) is read alike by the state itself, its average over time, and the statistical state: it reads the shared weights and nothing else
+ok  a function of the conserved label (its square) is read alike by the state itself, its average over time, and the statistical state: it reads the shared weights and nothing else
+ok  a function of the conserved label (the exponential of minus the energy) is read alike by the state itself, its average over time, and the statistical state: it reads the shared weights and nothing else
+ok  a general reading tells the average over time from the statistical state (difference -0.135): the two are not one state
+ok  a reading with scalar compressions and elements between sectors: the average over time and the statistical state agree (0.44306), the state itself reads 0.60340: here the average over time is needed
+ok  entropies: the state 1.3530, its average over time 1.5251, the statistical state 1.7691, in this order
+ok  among 100 states with the same weights of the sectors and with elements between sectors, some within a thousandth of the statistical state, none has a larger entropy (largest difference -3.2e-07)
+ok  among 200 random block-diagonal states with the same weights none has a larger entropy than the statistical state (largest difference -7.45e-02)
+ok  for a state whose blocks are multiples of the projections, with elements between sectors, the average over time is the statistical state
+ok  a second conserved label commuting with the first makes every joint sector of dimension one
+ok  for the complete family the block-diagonal part and the statistical state are one state
+ok  an evolution whose conserved label has no repeated value: its average over the time 4000 (closed formula) is within 3.4e-04 of that state, inside the bound 7.4e-04
+ok  under the first evolution alone the average over time still reads every function of the two labels as the statistical state of the family does, and differs from it as a state (0.250)
+ok  the statistical state depends on the family of labels given: entropies 1.5251 (average over time) <= 1.7235 (two labels) <= 1.7691 (one label)
+ok  for the uniform state the average over time under the first evolution is the statistical state of the family (so they need not differ)
+ok  a correlation of two insertions, averaged over the start time up to 4000, is within 4.8e-06 of its reading in the block-diagonal part, and differs from its reading in the statistical state by 0.020
+ok  composition: for two uncoupled systems with equal gaps the statistical state of the whole gives 0.37 and 0.37 to the two states of the middle sector, the product of the two statistical states 0.72 and 0.02
+ok  the average of a reading along the map over twelve steps, from every start, is its mean over the places with the same conserved label (the cycle)
+ok  and it is not the mean over all places: the label of the start is a shared input
+ok  after 1001 steps, a multiple of neither period, the average is within (period) max|f| / (2 * 1001) of that mean, and not equal to it
+ok  the weights kept by the map form a space of dimension two, the number of cycles: on each cycle the kept weight of total one is the uniform one
+ok  for a map with one cycle the average over a period is the mean over all places
+CHECKS PASSED: 29

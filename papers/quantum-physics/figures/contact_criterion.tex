@@ -1,0 +1,7 @@
+% caption: The criterion $2s>d(p-1)$ of statement III.07.C01 for contact terms of order up to $p$ in $d$ space dimensions: the least admissible whole order $s$ of the free operator $\epsilon+\kappa(-\Delta)^s$, for $p=2$ and $p=3$.
+\begin{tikzpicture}
+\begin{axis}[width=0.62\linewidth, height=0.42\linewidth, xlabel={space dimension $d$}, ylabel={least whole $s$}, xmin=0.5, xmax=4.5, ymin=0, ymax=5.5, xtick={1,2,3,4}, ytick={1,2,3,4,5}, legend pos=north west, legend style={font=\small}]
+\addplot[only marks, mark=*] coordinates {(1,1) (2,2) (3,2) (4,3)}; \addlegendentry{$p=2$}
+\addplot[only marks, mark=square*] coordinates {(1,2) (2,3) (3,4) (4,5)}; \addlegendentry{$p=3$}
+\end{axis}
+\end{tikzpicture}

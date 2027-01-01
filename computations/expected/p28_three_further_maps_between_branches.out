@@ -1,0 +1,14 @@
+ok  200 random Hermitian matrices of trace one and 200 random vectors: matrix to vector to matrix, and vector to matrix to vector, return the start
+ok  200 random vectors, inside and outside the unit ball: the determinant, the trace of the square, the lower eigenvalue (1 - |r|)/2 (not negative exactly for |r| <= 1), and a reading along a random direction as the scalar product
+ok  200 random generators, states and times: the vector of the evolved state is the vector turned about b by the angle |b| t, the rate of the state is the matrix of the vector product, and the rate of the vector of the evolved state, by differences, is b x r
+ok  control: with the turning taken in the opposite sense the same comparison fails
+ok  three states of a pair with one pair of vectors (both nought): the uniform state, the antisymmetric state and a mixture of the two opposite arrangements; two readings of both members together tell them apart: (0, -1, -1) in the product of the third components and (0, -1, 0) in the product of the first
+ok  under a coupling of the two members the uniform state keeps its vectors, the mixture acquires one on the second member (length 0.932) and the antisymmetric state one on each member (lengths 0.932, 0.932): the pair of vectors does not evolve by itself
+ok  without a coupling all three states keep both vectors nought: the pair of vectors then evolves by itself and only the correlations are lost
+ok  200 random steps of finite sets (most of them not one to one) with random weights: the carried weights are normalized, the mean of a reading after the step is the mean before of the reading composed with the step, a point goes to the point of its image, and the entropy does not rise (it falls in 186 cases, and is kept where the step is one to one)
+ok  200 random pairs of different points: their equal mixture is normalized and is the weights of no point
+ok  2000 random spacings and wave numbers, with k a up to 50 in size: the second difference of the sampled wave is the wave times -2(1 - cos(k a)); the factor of the chain differs from k^2 by at most k^4 a^2 / 12 and never by nought (largest ratio found for small k a: 0.08333, against 1/12 = 0.08333)
+ok  400 random wave numbers of the first band (0 <= k a <= pi): the sample next to the origin gives the wave number back
+ok  the loss: wave numbers k and k + 2 pi / a have the same samples at 41 points of the chain, and different values between them
+ok  a chain of 64 sites started from the samples of four standing waves and integrated to time 5: it follows the chain's own frequency (2c/a) sin(k a/2), and differs from the samples of the wave on the line by at most t c k^3 a^2 / 24 (for the fifth wave the difference reaches 1.00 of the bound)
+CHECKS PASSED: 13

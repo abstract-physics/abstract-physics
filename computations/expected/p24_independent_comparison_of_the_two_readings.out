@@ -1,0 +1,23 @@
+ok  a slow body in a canonical state (beta = 1, E0 = 50, N = 1): the rate is -51.500 = -(dE/dN) + T dS/dN with dE/dN = 50.000 and T dS/dN = -1.500
+ok  the rate is -(dE/dN) + T dS/dN: the identity of the three definitions  [confirms a definition, an identity or a constructed case]
+ok  the entropy part is -3 / (2 beta N), a fraction 0.029 of the rate: the isothermal entropic expression alone does not give the rate
+ok  calibration on one round body at first order: a power law fitted to four readings has the exponent 2.000000 and the constant 0.800000
+ok  the same fit to the readings of the exact exterior gives the exponent 2.0135 and the constant 0.8200: the kernel calibrated is then not the first-order one
+ok  second source, a uniform ball, outside: the sum of calibrated contributions agrees with the first-order field equation (largest relative difference 8.8e-04, the error of the quadrature)
+ok  inside the ball as well (relative difference 6.8e-03)
+ok  control: with a kernel of another power (r^-2.1) the sum disagrees with the field equation (relative difference 0.03): the agreement rests on the calibrated kernel being the fundamental solution
+ok  two bodies: the sum of calibrated contributions has no divergence and no curl (all three components) away from the bodies
+ok  and the flux through a sphere around both is that of the two sources together (relative difference 9.4e-05): with the condition far away it is the solution of the first-order equation
+ok  probes moved by the field of the geometric account, shift of the mean separation predicted by the rule of superposition: 0.011463 against 0.011442 seen (relative difference 1.8e-03)
+ok  controls: the coefficient 1/2.2 in place of 1/2 misses the shift seen, and so does the leading term alone (by 8.6e-03)
+ok  the variance of the separation is twice the variance of a velocity times the square of the time, with a tidal correction 1.685e-02 predicted against 1.708e-02 seen
+ok  control: the correction is resolved (leaving it out, or reversing its sign, misses what is seen)
+ok  the rule depends on how the source is divided: as n equal calibrated parts at one place it predicts 0.965 (n = 1), 0.741 (n = 2), 0.705 (n = 4), 0.694 (n = 100), against the exact 0.965; many small parts give the first-order kernel 0.694
+ok  the rule with the first-order kernel (no dependence on the division) falls short of the exact gradient by the factor sqrt(r^4 / (r^4 - K^2)): 1.3898 at r = 1.2, 1.0328 at r = 2, 1.0062 at r = 3, 1.0008 at r = 5, 1.0001 at r = 10
+ok  the factor is sqrt(r^4 / (r^4 - K^2)): the closed form of the exact gradient over K / r^2  [confirms a definition, an identity or a constructed case]
+ok  for two close probes on one radius the shift of their separation differs between the two by the relative amount c K^2 / r^4 with c = 1.523, 1.503, 1.500 (tending to 3/2)
+ok  two separate bodies, contributions added as a flux: the gradient that belongs to it has a curl (9.10e-04, 2.85e-04 at two places; for one body 8e-10), so it is the gradient of no function
+ok  two separate bodies, contributions added as a gradient: the flux that belongs to them has a divergence away from the bodies (1.11e-03, 6.75e-05); for one body the same construction also has one (2.0e-03): the first-order kernel is not the exact gradient of one body
+ok  the curl is of third order in the strength (ratios 8.09, 8.02, 8.01 for a doubled strength, tending to 8)
+CHECKS PASSED: 19
+besides, assertions that confirm a definition, an identity or a constructed case: 2

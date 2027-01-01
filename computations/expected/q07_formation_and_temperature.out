@@ -1,0 +1,24 @@
+ok  400 sets of levels: a state with order lies lower exactly where interaction times response exceeds one
+    T = 0.15 V: exact free energy per level, 40 and 80 levels -0.27975 -0.27152, extrapolated -0.26330; formula -0.26209
+ok      they agree
+    T = 0.22 V: exact free energy per level, 40 and 80 levels -0.32998 -0.32112, extrapolated -0.31225; formula -0.31025
+ok      they agree
+    T = 0.30 V: exact free energy per level, 40 and 80 levels -0.42873 -0.42243, extrapolated -0.41612; formula -0.41589
+ok      they agree
+    square of the order per level at T/V = 0.20 0.24 0.26 0.30: 60 levels 0.1349 0.0588 0.0382 0.0210; 120 levels 0.1305 0.0456 0.0242 0.0113
+ok  above T = V/4 it falls like one over the number of levels, below it stays
+ok      attraction times density 0.2: temperature 0.007640, weak-attraction form 0.007640
+ok      attraction times density 0.3: temperature 0.040450, weak-attraction form 0.040450
+ok      attraction times density 0.4: temperature 0.093074, weak-attraction form 0.093073
+ok  the number of quanta at the point of condensation: 2.612
+    label 2: temperature in units of the Fermi temperature of the carriers: layer at most 0.1250, composites in three dimensions 0.2180
+    label 4: temperature in units of the Fermi temperature of the carriers: layer at most 0.0312, composites in three dimensions 0.0687
+    label 6: temperature in units of the Fermi temperature of the carriers: layer at most 0.0139, composites in three dimensions 0.0349
+ok  both go as g^-(1+2/d)
+ok      attraction 0: rise of the energy in the field 0.009998, bound 0.009998
+ok      attraction 2: rise of the energy in the field 0.009062, bound 0.009063
+ok      attraction 8: rise of the energy in the field 0.004469, bound 0.004471
+    lowest temperature: attraction, and energy of motion times attraction (t = 1): 1: 0.9821; 4: 3.2518; 16: 5.5627; 64: 4.8831; 256: 3.2544
+ok  four carriers on four places, 25 pairs of attraction and temperature: the three inequalities hold
+    for 300 K in a layer with the label two: E_F at least 0.207 eV, carriers at least 8.64e+13 per cm^2 times the ratio of the inertia to that of the electron; attraction at least 0.103 eV
+14 checks passed

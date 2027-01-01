@@ -1,0 +1,24 @@
+P1  equations (19), (20)
+    40 invertible transformations of (t, x, s): P' = J^-T P keeps P.dZ and is the only such vector;
+    40 graphs: the effective pair (omega - kappa f_t, k + kappa grad f)
+P2  equation (21) and the tangency condition
+    30 matrices with equal row sums b: B^n (1,1) = b^n (1,1) for n up to 6; with unequal sums the readings separate;
+    y1' = y1^2, y2' = y1 y2: the diagonal solution 1/(1 - xi), by series; (y1 - y2)' = 3 (y1 - y2)^(2/3):
+    the condition holds on the diagonal and y1 - y2 = xi^3 leaves it (the flow is not unique there)
+P3  equation (22) from the matrix action
+    applied to a state matrix the same L keeps det R; Tr R^2 changes except when x_parallel = -t0 tanh(eta/2)
+    (7 cases, one of them with Tr R^2 kept)
+    4 rational directions, 3 values of e^{eta/2}: L E L^dagger gives dt', dx' of (22) and keeps the determinant;
+    the frequency from the inverse transpose is cosh(eta) omega + c sinh(eta) k_parallel
+P4  equation (23) and the matching condition
+    (23) on 4 directions for random k, u; conservation on the three axes exactly under k = omega u / c^2;
+    rest mode; the invariant omega^2 - c^2 k^2 on 3 rational branches with packets; the branch omega = c |k|
+P5  equation (24)
+    relabelling: ratios 2 and 1/2; a matched pair t' = t + t^3/3: the integrals agree on 3 subintervals;
+    1/omega = 1 against 1/omega' = 1/2 + t': equal integrals on [0, 1], 1/2 against 3/8 on [0, 1/2]
+P6  the general test (25) with a changing scale
+    30 cases each: t' = t + alpha s gives -alpha sdot; s' = s + beta t gives beta kappa / omega;
+    a hyperbolic mixing of t and s with constant c_s gives sinh(zeta) (c_s kappa/omega - sdot/c_s);
+    with the identity on the scale the difference is (23) whatever kappa and sdot; composed: the sum
+checks: 1104
+OK

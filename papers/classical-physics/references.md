@@ -1,0 +1,53 @@
+# References
+
+## Literature
+
+- Arnold (1989) — V. I. Arnold, *Mathematical Methods of Classical Mechanics*, 2nd ed., Graduate Texts in Mathematics 60, Springer, New York, 1989.
+- Bailey et al. (1977) — J. Bailey et al., Measurements of relativistic time dilatation for positive and negative muons in a circular orbit, *Nature* 268 (1977) 301–305.
+- Bekenstein (1973) — J. D. Bekenstein, Black holes and entropy, *Physical Review D* 7 (1973) 2333–2346.
+- Boltzmann (1872) — L. Boltzmann, Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen, *Sitzungsberichte der Akademie der Wissenschaften zu Wien* 66 (1872) 275–370.
+- Botermann et al. (2014) — B. Botermann et al., Test of time dilation using stored Li$^+$ ions as clocks at relativistic speed, *Physical Review Letters* 113 (2014) 120405.
+- Callen (1985) — H. B. Callen, *Thermodynamics and an Introduction to Thermostatistics*, 2nd ed., Wiley, New York, 1985.
+- Clausius (1865) — R. Clausius, Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie, *Annalen der Physik und Chemie* 125 (1865) 353–400.
+- Coddington and Levinson (1955) — E. A. Coddington and N. Levinson, *Theory of Ordinary Differential Equations*, McGraw-Hill, New York, 1955.
+- Delva et al. (2018) — P. Delva et al., Gravitational redshift test using eccentric Galileo satellites, *Physical Review Letters* 121 (2018) 231101.
+- Einstein (1905a) — A. Einstein, Zur Elektrodynamik bewegter Körper, *Annalen der Physik* (4) 17 (1905) 891–921.
+- Einstein (1905b) — A. Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, *Annalen der Physik* (4) 17 (1905) 549–560.
+- Einstein (1915a) — A. Einstein, Erklärung der Perihelbewegung des Merkur aus der allgemeinen Relativitätstheorie, *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften* (Berlin, 1915) 831–839.
+- Einstein (1915b) — A. Einstein, Die Feldgleichungen der Gravitation, *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften* (Berlin, 1915) 844–847.
+- Einstein (1917) — A. Einstein, Kosmologische Betrachtungen zur allgemeinen Relativitätstheorie, *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften* (Berlin, 1917) 142–152.
+- Einstein (1919) — A. Einstein, Spielen Gravitationsfelder im Aufbau der materiellen Elementarteilchen eine wesentliche Rolle?, *Sitzungsberichte der Preußischen Akademie der Wissenschaften* (Berlin, 1919) 349–356.
+- Esposito, Lindenberg and Van den Broeck (2010) — M. Esposito, K. Lindenberg and C. Van den Broeck, Entropy production as correlation between system and reservoir, *New Journal of Physics* 12 (2010) 013013.
+- Genova et al. (2018) — A. Genova et al., Solar system expansion and strong equivalence principle as seen by the NASA MESSENGER mission, *Nature Communications* 9 (2018) 289.
+- Gibbs (1902) — J. W. Gibbs, *Elementary Principles in Statistical Mechanics*, Charles Scribner's Sons, New York, 1902.
+- Hamilton (1834) — W. R. Hamilton, On a general method in dynamics, *Philosophical Transactions of the Royal Society of London* 124 (1834) 247–308.
+- Hamilton (1835) — W. R. Hamilton, Second essay on a general method in dynamics, *Philosophical Transactions of the Royal Society of London* 125 (1835) 95–144.
+- Hardy, Littlewood and Pólya (1934) — G. H. Hardy, J. E. Littlewood and G. Pólya, *Inequalities*, Cambridge University Press, Cambridge, 1934.
+- Hawking (1975) — S. W. Hawking, Particle creation by black holes, *Communications in Mathematical Physics* 43 (1975) 199–220.
+- von Ignatowsky (1910) — W. von Ignatowsky, Einige allgemeine Bemerkungen über das Relativitätsprinzip, *Physikalische Zeitschrift* 11 (1910) 972–976.
+- Jackson (1999) — J. D. Jackson, *Classical Electrodynamics*, 3rd ed., Wiley, New York, 1999.
+- Jacobi (1837) — C. G. J. Jacobi, Über die Reduction der Integration der partiellen Differentialgleichungen erster Ordnung zwischen irgend einer Zahl Variabeln auf die Integration eines einzigen Systemes gewöhnlicher Differentialgleichungen, *Journal für die reine und angewandte Mathematik* 17 (1837) 97–162.
+- Jacobson (1995) — T. Jacobson, Thermodynamics of spacetime: the Einstein equation of state, *Physical Review Letters* 75 (1995) 1260–1263.
+- Jaynes (1957) — E. T. Jaynes, Information theory and statistical mechanics, *Physical Review* 106 (1957) 620–630.
+- Jun et al. (2014) — Y. Jun, M. Gavrilov and J. Bechhoefer, High-precision test of Landauer's principle in a feedback trap, *Physical Review Letters* 113 (2014) 190601.
+- Lagrange (1788) — J. L. Lagrange, *Méchanique analitique*, Veuve Desaint, Paris, 1788.
+- Lambert and Le Poncin-Lafitte (2009) — S. B. Lambert and C. Le Poncin-Lafitte, Determination of the relativistic parameter gamma using very long baseline interferometry, *Astronomy and Astrophysics* 499 (2009) 331–335.
+- Lenard (1978) — A. Lenard, Thermodynamical proof of the Gibbs formula for elementary quantum systems, *Journal of Statistical Physics* 19 (1978) 575–586.
+- Liouville (1838) — J. Liouville, Note sur la théorie de la variation des constantes arbitraires, *Journal de Mathématiques Pures et Appliquées* 3 (1838) 342–349.
+- Lorentz (1904) — H. A. Lorentz, Electromagnetic phenomena in a system moving with any velocity smaller than that of light, *Proceedings of the Royal Netherlands Academy of Arts and Sciences* 6 (1904) 809–831.
+- The mathlib Community (2020) — The mathlib Community, The Lean mathematical library, in *Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)*, ACM, New York, 2020, pp. 367–381.
+- Maxwell (1865) — J. C. Maxwell, A dynamical theory of the electromagnetic field, *Philosophical Transactions of the Royal Society of London* 155 (1865) 459–512.
+- de Moura and Ullrich (2021) — L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language, in *Automated Deduction – CADE 28*, Lecture Notes in Computer Science 12699, Springer, Cham, 2021, pp. 625–635.
+- Nernst (1906) — W. Nernst, Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen, *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse* (1906) 1–40.
+- Nernst (1912) — W. Nernst, Thermodynamik und spezifische Wärme, *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften* (Berlin, 1912) 134–140.
+- Noether (1918) — E. Noether, Invariante Variationsprobleme, *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse* (1918) 235–257.
+- Park et al. (2017) — R. S. Park et al., Precession of Mercury's perihelion from ranging to the MESSENGER spacecraft, *The Astronomical Journal* 153 (2017) 121.
+- Poynting (1884) — J. H. Poynting, On the transfer of energy in the electromagnetic field, *Philosophical Transactions of the Royal Society of London* 175 (1884) 343–361.
+- Pusz and Woronowicz (1978) — W. Pusz and S. L. Woronowicz, Passive states and KMS states for general quantum systems, *Communications in Mathematical Physics* 58 (1978) 273–290.
+- Reeb and Wolf (2014) — D. Reeb and M. M. Wolf, An improved Landauer principle with finite-size corrections, *New Journal of Physics* 16 (2014) 103011.
+- Schnakenberg (1976) — J. Schnakenberg, Network theory of microscopic and macroscopic behavior of master equation systems, *Reviews of Modern Physics* 48 (1976) 571–585.
+- Schwarzschild (1916) — K. Schwarzschild, Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie, *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften* (Berlin, 1916) 189–196.
+- Tishchenko et al. (2013) — V. Tishchenko et al., Detailed report of the MuLan measurement of the positive muon lifetime and determination of the Fermi constant, *Physical Review D* 87 (2013) 052003.
+- Touboul et al. (2022) — P. Touboul et al., MICROSCOPE mission: final results of the test of the equivalence principle, *Physical Review Letters* 129 (2022) 121102.
+- Unruh (1976) — W. G. Unruh, Notes on black-hole evaporation, *Physical Review D* 14 (1976) 870–892.
+- Yahalom (2022) — A. Yahalom, The weak field approximation of general relativity, retardation, and the problem of precession of the perihelion for Mercury, arXiv:2205.03228 (2022).

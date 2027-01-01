@@ -1,0 +1,21 @@
+(1) r = 0.4: even 2.940045 + tail 0.000667 = 2.940712, coth(x)/r = 2.940712; odd 1.548478, 1/(r sinh x) = 1.548478
+(1) r = 1.1: even 0.910238 + tail 0.000667 = 0.910904, coth(x)/r = 0.910904; odd 0.057446, 1/(r sinh x) = 0.057446
+(2) integral of the weight function: 3.750000 (15/4)
+(3) relative first harmonic for radii 2^j: 0.01908 (in program Q14: 0.0194 with all harmonics)
+(4) lambda = 15.50 t: best energy of 60 searches -6.000000, formula -6.000000, without order -6
+(4) lambda = 15.95 t: best energy of 60 searches -6.000000, formula -6.000000, without order -6
+(4) lambda = 16.10 t: best energy of 60 searches -6.006545, formula -6.006545, without order -6
+(4) lambda = 17.00 t: best energy of 60 searches -6.084723, formula -6.084722, without order -6
+(5) density 0.10: g_c n = 7.372 t (limit 8)
+(5) density 0.02: g_c n = 7.874 t (limit 8)
+(6) three sublattices, 9 places, all states, lambda = 15.0 t: least energy -6.000000, reduced function -6.000000
+(6) three sublattices, 9 places, all states, lambda = 15.9 t: least energy -6.000000, reduced function -6.000000
+(6) three sublattices, 9 places, all states, lambda = 16.1 t: least energy -6.006545, reduced function -6.006545
+(6) three sublattices, 9 places, all states, lambda = 17.0 t: least energy -6.084723, reduced function -6.084723
+(6) two sublattices, 16 places, all states, lambda = 7.5 t: least energy -4.000000, formula -4.000000
+(6) two sublattices, 16 places, all states, lambda = 8.5 t: least energy -4.007353, formula -4.007353
+(6) two sublattices, 16 places, all states, lambda = 10.0 t: least energy -4.100000, formula -4.100000
+(7) field D = 0.1 t with the pattern (-1, 1/2, 1/2): lowest level above -6 t: -0.000558624; series to the fourth degree: -0.000558625
+(7) field D = 0.5 t with the pattern (-1, 1/2, 1/2): lowest level above -6 t: -0.014262467; series to the fourth degree: -0.014263975
+(7) field D = 2.0 t with the pattern (-1, 1/2, 1/2): lowest level above -6 t: -0.242640687; series to the fourth degree: -0.244170096
+(7) form of the fourth degree, coefficients of the exact level (B = 9 t): threshold 14.4 t with the field D = 9.0 t; exact: 16 t with D = 4 t

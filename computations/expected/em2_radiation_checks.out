@@ -1,0 +1,10 @@
+# SDGT-EM: waves with sources, numerical checks (generated)
+
+| Check | Deviation | Tolerance | Wrong variant deviates by | Outcome |
+|---|---|---|---|---|
+| T1 retarded kernel F(t - r/c)/r solves the wave equation (3-D, one point) | 1.2e-05 | 1e-04 | 3.1e-01 | pass |
+| T2 field of a time-dependent moment: wave equation, div a = 0, static limit | 4.3e-06 | 2e-04 | 1.9e+00 | pass |
+| T3 power of the moment = gamma^2 <m_tt^2>/(6 pi H c^3), at R = 2 and R = 40 | 3.7e-06 | 2e-03 | 5.0e-01 | pass |
+| T4 transport moment: condition, two field equations off the origin, power gamma^2 <p_tt^2>/(6 pi H c) | 1.1e-05 | 1e-03 | 5.0e-01 | pass |
+
+4 checks: ALL PASSED

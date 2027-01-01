@@ -1,0 +1,15 @@
+# Statements of: Temporal accumulation, spatial directions and relative scale
+
+| Identifier | Class | Claim | Evidence | Formal state |
+|---|---|---|---|---|
+| I.09.X01 | Example | the two principles select no dimension | proof in the text; `no_dimension_selected`, `no_dimension_selected_dim`, `solution_projector_second_form` | L3 |
+| I.09.C01 | Conditional theorem | Theorem T: one direction of history | `theorem_T_finrank` | L3 |
+| I.09.X02 | Counterexample | without closedness, or with only a partial order, the conclusion fails | `lexicographic_cone`, `orthant_closed_pointed_not_total` | L3 |
+| I.09.T01 | Theorem | a continuous additive reading of dilations is a logarithm | `additive_reading_is_log`, `calibration_unique_up_to_scale` | L3 |
+| I.09.C02 | Conditional theorem | Theorem X: three directions and the cross product | `theorem_X`, `cross_equivariant`, `cross_alternating_nonzero` | L3 |
+| I.09.X03 | Example | with other outputs, other dimensions are admitted or the operation vanishes | proof in the text; `odd_bilinear_is_zero`, `bivector_operation_exists`, `equivariant_under_reflections_is_zero` | L3 |
+| I.09.C03 | Conditional theorem | Theorem S: one central direction of a block | `theorem_S_irreducible` | L3 |
+| I.09.T02 | Theorem | positivity of the aggregate; the reading of scale and its inverse | `aggregate_positive_iff`, `aggregate_factor_exists`, `model_inverse`, `aggregate_posSemidef`, `transpose_kernel_trivial_iff_columns_span`, `aggregate_positive_iff_columns_span`, `model_readings_inverted`, `model_reading_not_positive`, `scale_acts_alone`, `shifted_posSemidef_iff_eigenvalues`, `complex_aggregate_posSemidef`, `complex_aggregate_posDef_iff_columns_span`, `complex_aggregate_factor_exists`, `model_form_complex`, `model_readings_inverted_complex`, `shifted_posSemidef_iff_eigenvalues_general`, `scale_acts_alone_complex` | L3 |
+| I.09.P01 | Proposition | the domain of the inverse for two and three components | proof in the text; `model_domain_two`, `model_eigenvalues_two`, `model_eigenvalues_two_complex`, `traceless_selfAdjoint_two_form`, `model_posSemidef_two_iff`, `model_domain_three_not_ball`, `shifted_posDef_iff_eigenvalues_general`, `model_domain_two_matrix`, `model_domain_three_not_any_ball`, `model_domain_three_not_any_complex_ball` | L3 |
+| I.09.T03 | Theorem | four conditional conclusions joined: Theorems T, X, S and the inverse reading | `common_generation` | L3 |
+| I.09.P02 | Proposition | one system that meets the hypotheses of the three selection theorems together | proof in the text; `cross_equivariant`, `dirMatrix_bracket`, `theorem_S_irreducible`, `central_element_is_scalar`, `central_selfadjoint_real`, `history_half_line`, `dirMatrix_selfAdjoint_traceless`, `traceless_selfAdjoint_is_direction`, `directions_dimension_three`, `directions_inner_product`, `bracket_operation_on_directions`, `bracket_operation_equivariant`, `cross_product_meets_hypothesis_X`, `direction_matrices_irreducible`, `block_central_direction`, `block_reading_recovered`, `axis_angle_conjugation_is_rotation`, `rotation_has_axis`, `rotation_has_axis_and_angle`, `every_rotation_is_conjugation` | L3 |

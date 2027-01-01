@@ -1,0 +1,12 @@
+# Statements of: Composition, tensors and numerical evaluations
+
+| Identifier | Class | Claim | Evidence | Formal state |
+|---|---|---|---|---|
+| ATG.12.D01 | Definition | the tensor space, restrictions and block sums of condition C1 | a definition | NA |
+| ATG.12.K01 | Known result | the universal property of the tensor product | Lang (2002) | NA |
+| ATG.12.T01 | Theorem | a linear map descends to a quotient of readings exactly when it keeps the subspace the readings do not see; with all local maps a non-zero compatible quotient is faithful | `descends_iff`, `descends_iff_between_formats`, `invariant_under_local_maps`, `coefficients_of_restriction` | L3 |
+| ATG.12.T02 | Theorem | at two sites the rank is the only evaluation | `rank_restriction_le`, `rank_identity`, `rank_identity_block`, `rank_normal_form`, `rank_block_sum`, `rank_kronecker_product`, `rank_eq_of_mutual_restriction`, `rank_block_sum_rectangular`, `rank_kronecker_product_rectangular`, `mutual_restriction_with_identity`, `rank_only_evaluation`, `rank_restriction_le_any_field`, `rank_unit_and_zero_any_field`; program Q01 | L3: formal for matrices of any shape over any field are that the rank adds on block sums, multiplies under the Kronecker product and does not increase under restriction, that a matrix and the identity block of the size of its rank are restrictions of each other, that matrices which are restrictions of each other have the same rank, and the uniqueness, for real functions on the matrices of all shapes, and that the unit has the rank one and a zero matrix the rank zero |
+| ATG.12.T03 | Theorem | an additive monotone function is linear; a monotone function turning products into sums is a multiple of the logarithm | `additive_monotone_linear`, `log_law` | L3 |
+| ATG.12.T04 | Theorem | the soft maximum: its bounds, its rule under a change of scale, its variational form with equality | `soft_ge_max`, `soft_le_max_add`, `soft_scale`, `soft_variational`, `soft_variational_eq` | L3 |
+| ATG.12.T05 | Theorem | a value of a shared label of $d$ values that does not decrease in $d$ and adds when the numbers of values multiply is a multiple of $\log d$ | `nat_log_law`, `sharedLabel_eq`, `sharedLabel_product`, `sharedLabel_projection` | L3 |
+| ATG.12.T06 | Theorem | the law of block sums from repetition and grouping | `nat_log_law`, `soft_variational`, `soft_variational_eq`; program Q01 | L2: the constant and the value of the maximum are formal; the grouping by types and the estimate of the multinomial coefficient are by hand |

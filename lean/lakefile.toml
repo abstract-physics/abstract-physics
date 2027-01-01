@@ -1,0 +1,47 @@
+name = "AbstractPhysics"
+version = "0.1.0"
+defaultTargets = ["AbstractPhysics", "ArithmeticTensor", "ArithmeticTensorTest", "Entities", "EntitiesTest", "PhaseOne", "PhaseOneTest", "SDGTEM", "SDGTG", "SDGTQM", "SDGTS"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "AbstractPhysics"
+
+[[lean_lib]]
+name = "Entities"
+
+[[lean_lib]]
+name = "EntitiesTest"
+
+[[lean_lib]]
+name = "PhaseOne"
+
+[[lean_lib]]
+name = "PhaseOneTest"
+
+[[lean_lib]]
+name = "SDGTEM"
+
+[[lean_lib]]
+name = "SDGTG"
+
+[[lean_lib]]
+name = "SDGTQM"
+
+[[lean_lib]]
+name = "SDGTS"
+
+[[lean_lib]]
+name = "ArithmeticTensor"
+
+[[lean_lib]]
+name = "ArithmeticTensorTest"

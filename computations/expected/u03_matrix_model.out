@@ -1,0 +1,29 @@
+P1  n = 2: the reading Q(x) and its domain
+    125 rational points, Q built from the Pauli matrices: Tr Q^2 = 1; 2 det Q = 1 - 2|x|^2;
+    positive at 38 points and not at 87, exactly according to |x|^2 < 1/2; the traceless part read back is x
+P2  n = 3: the domain along the direction diag(1, 1, -2)/sqrt(6)
+    Q(x) > 0 up to |x|^2 = 1/3 in one sense and up to |x|^2 = 2/3 in the other: not a ball
+P3  the metric (11) as the Euclidean metric of R^4
+    40 rational points: J^T J = (1 + x x^T/(1 - |x|^2), 1), no mixed term
+P4  curvature from the metric alone (exact second-order jets)
+    3 rational points: all 256 components of the Riemann tensor of the whole are 0;
+    the slice rho = const has R_ijkl = (g_ik g_jl - g_il g_jk)/rho^2 (a three-sphere of radius rho)
+P5  commuting shifts of position, non-commuting matrices
+    the products of the two matrices taken at the one state miss the summed state by 0.0178 and 0.0244
+    the shifts v1 then v2 and v2 then v1 reach the same state. With L = R'^(1/2) R^(-1/2) the two
+    products are the same matrix; the matrix of one shift taken from two states differs by 0.0195;
+    the matrices of the two shifts at one state fail to commute by 0.0376; with a unitary inserted
+    in one step (also an update) the products of the two orders differ by 0.6989
+P6  the steps of 7.3
+    composition (l2 + l1, L2 L1); the clock and the aggregate move separately; A0 at R = 1; L'' L^-1 = D' + D^2
+P7  the slice: volume
+    det g = 1/w^2 at 30 points; the admissible part of the slice has volume pi^2/2 - pi = 1.793210,
+    a fraction 1/4 - 1/(2 pi) = 0.090845 of the three-sphere
+P8  distances and the edge
+    50 pairs: the distance is the Hilbert-Schmidt norm of the difference; the edge det R = 0 lies at
+    the finite distance r cos(pi/4 + chi), which is the smallest eigenvalue of R
+P9  the graph e^f = c/w: the effective metric (16) is flat
+    Riemann tensor 0 at 3 points; the metric is |dy|^2 with y = x/w at 30 points: the slice of
+    fixed trace, the ball |y| < 1 of the normalized states
+checks: 1511
+OK

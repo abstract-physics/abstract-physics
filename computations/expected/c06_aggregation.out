@@ -1,0 +1,7 @@
+1. tower, measurable readouts, transported readout, variance decomposition (exact): True; product of readouts is not the product of the transported ones: True
+2. relative entropy additive over independent products, non-negative: True; planted failure (chi-square additive): False
+3. A[P] + ln Z = D(P||P*), minimum -ln Z at P*; first variation (V + ln p + 1, h) and second variation sum h^2/p* (ratios 4.00 to 4.06): True
+4. S2 = -ln T21 e^{-S1} is the minimum over conditional laws; R32 R21 = R31; zero displacement is the identity: True
+5. (S_h - S)/h -> -e^S L e^{-S} (error ratios 1.96 to 1.99 when h is halved): True
+6. dg/ds = d_s M + DM[B]; change of readout; x' = y, y' = 0 with g = x: equal g, dg/ds = 2 and 5 (not closed): True
+C06 OK

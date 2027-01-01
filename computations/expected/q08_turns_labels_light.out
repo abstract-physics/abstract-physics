@@ -1,0 +1,27 @@
+ok  curl on the closed space, place number 0: C (C - 2)(C + 0) = 0; the label 2 has 3 = n^2 - 1 parts, 0 parts are stationary
+ok  curl on the closed space, place number 1/2: C (C - 3)(C + 1) = 0; the label 3 has 8 = n^2 - 1 parts, 4 parts are stationary
+ok  curl on the closed space, place number 1: C (C - 4)(C + 2) = 0; the label 4 has 15 = n^2 - 1 parts, 9 parts are stationary
+ok  curl on the closed space, place number 3/2: C (C - 5)(C + 3) = 0; the label 5 has 24 = n^2 - 1 parts, 16 parts are stationary
+ok  curl on the closed space, place number 2: C (C - 6)(C + 4) = 0; the label 6 has 35 = n^2 - 1 parts, 25 parts are stationary
+ok  labels (1, 1): momentum, angular momentum and r^2 reading over energy 0.5000, 0.5000, 1.0000 in size
+ok  labels (2, 3): momentum, angular momentum and r^2 reading over energy 0.4000, 0.6000, 1.0000 in size
+ok  labels (2, 2): momentum, angular momentum and r^2 reading over energy 0.5000, 0.5000, 1.0000 in size
+ok  labels (3, 1): momentum, angular momentum and r^2 reading over energy 0.7500, 0.2500, 1.0000 in size
+ok  labels (1, 4): momentum, angular momentum and r^2 reading over energy 0.2000, 0.8000, 1.0000 in size
+ok  labels (1, 1): two cores of one field are linked 1 times
+ok  labels (1, 2): two cores of one field are linked 2 times
+ok  labels (2, 1): two cores of one field are linked 2 times
+ok  labels (2, 3): two cores of one field are linked 6 times
+ok  labels (2, 2): two cores of one field are linked 1 times
+ok  labels (4, 2): two cores of one field are linked 2 times
+ok  labels (1, 1): the core curves are lines of the imaginary part at the phases 0 and a half circle, of the real part at the quarter circles
+ok  labels (2, 3): the core curves are lines of the imaginary part at the phases 0 and a half circle, of the real part at the quarter circles
+ok  labels (2, 2): the core curves are lines of the imaginary part at the phases 0 and a half circle, of the real part at the quarter circles
+ok  labels (3, 1): the core curves are lines of the imaginary part at the phases 0 and a half circle, of the real part at the quarter circles
+ok  the triples of labels with n up to 10 (465) are those of the condition of ATG.08.C01
+ok  block form with the factors e^(1 s) for the time and e^(1 s) for the places: 15 independent motions
+ok  block form with the factors e^(0 s) for the time and e^(0 s) for the places: 15 independent motions
+ok  block form with the factors e^(0 s) for the time and e^(1 s) for the places: 11 independent motions
+ok  block form with the factors e^(1 s) for the time and e^(0 s) for the places: 9 independent motions
+ok  block form with the factors e^(1 s) for the time and e^(2 s) for the places: 8 independent motions
+26 checks passed

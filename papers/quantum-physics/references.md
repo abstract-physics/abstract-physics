@@ -1,0 +1,66 @@
+# References
+
+## Literature
+
+- Aspect et al. (1982) — A. Aspect, P. Grangier and G. Roger, Experimental realization of Einstein–Podolsky–Rosen–Bohm Gedankenexperiment: a new violation of Bell's inequalities, *Physical Review Letters* 49 (1982) 91–94.
+- Bell (1964) — J. S. Bell, On the Einstein Podolsky Rosen paradox, *Physics* 1 (1964) 195–200.
+- Bloch (1946) — F. Bloch, Nuclear induction, *Physical Review* 70 (1946) 460–474.
+- Born (1926) — M. Born, Zur Quantenmechanik der Stoßvorgänge, *Zeitschrift für Physik* 37 (1926) 863–867.
+- Bose (1924) — S. N. Bose, Plancks Gesetz und Lichtquantenhypothese, *Zeitschrift für Physik* 26 (1924) 178–181.
+- Bratteli and Robinson (1987, 1997) — O. Bratteli and D. W. Robinson, *Operator Algebras and Quantum Statistical Mechanics*, vols. 1 and 2, 2nd ed., Springer, Berlin, 1987 and 1997.
+- Cirel'son (1980) — B. S. Cirel'son, Quantum generalizations of Bell's inequality, *Letters in Mathematical Physics* 4 (1980) 93–100.
+- Clauser et al. (1969) — J. F. Clauser, M. A. Horne, A. Shimony and R. A. Holt, Proposed experiment to test local hidden-variable theories, *Physical Review Letters* 23 (1969) 880–884.
+- Compton (1923) — A. H. Compton, The spectrum of scattered X-rays, *Physical Review* 22 (1923) 409–413.
+- Cramér (1946) — H. Cramér, *Mathematical Methods of Statistics*, Princeton University Press, Princeton, 1946.
+- Darboux (1882) — G. Darboux, Sur une proposition relative aux équations linéaires, *Comptes Rendus de l'Académie des Sciences* 94 (1882) 1456–1459.
+- Davisson and Germer (1927) — C. Davisson and L. H. Germer, Diffraction of electrons by a crystal of nickel, *Physical Review* 30 (1927) 705–740.
+- Dirac (1926) — P. A. M. Dirac, On the theory of quantum mechanics, *Proceedings of the Royal Society of London A* 112 (1926) 661–677.
+- Dirac (1928) — P. A. M. Dirac, The quantum theory of the electron, *Proceedings of the Royal Society of London A* 117 (1928) 610–624.
+- Ehrenfest (1927) — P. Ehrenfest, Bemerkung über die angenäherte Gültigkeit der klassischen Mechanik innerhalb der Quantenmechanik, *Zeitschrift für Physik* 45 (1927) 455–457.
+- Einstein (1924) — A. Einstein, Quantentheorie des einatomigen idealen Gases, *Sitzungsberichte der Preußischen Akademie der Wissenschaften* (Berlin, 1924) 261–267.
+- Esposito, Lindenberg and Van den Broeck (2010) — M. Esposito, K. Lindenberg and C. Van den Broeck, Entropy production as correlation between system and reservoir, *New Journal of Physics* 12 (2010) 013013.
+- Fermi (1926) — E. Fermi, Zur Quantelung des idealen einatomigen Gases, *Zeitschrift für Physik* 36 (1926) 902–912.
+- Finkelstein (1963) — D. Finkelstein, The logic of quantum physics, *Transactions of the New York Academy of Sciences* 25 (1963) 621–637.
+- Fock (1932) — V. Fock, Konfigurationsraum und zweite Quantelung, *Zeitschrift für Physik* 75 (1932) 622–647.
+- Gelfand and Naimark (1943) — I. Gelfand and M. Neumark, On the imbedding of normed rings into the ring of operators in Hilbert space, *Matematicheskii Sbornik* 12 (54) (1943) 197–217.
+- Gordon (1926) — W. Gordon, Der Comptoneffekt nach der Schrödingerschen Theorie, *Zeitschrift für Physik* 40 (1926) 117–133.
+- Gorini, Kossakowski and Sudarshan (1976) — V. Gorini, A. Kossakowski and E. C. G. Sudarshan, Completely positive dynamical semigroups of N-level systems, *Journal of Mathematical Physics* 17 (1976) 821–825.
+- Haag, Hugenholtz and Winnink (1967) — R. Haag, N. M. Hugenholtz and M. Winnink, On the equilibrium states in quantum statistical mechanics, *Communications in Mathematical Physics* 5 (1967) 215–236.
+- Hartle (1968) — J. B. Hartle, Quantum mechanics of individual systems, *American Journal of Physics* 36 (1968) 704–712.
+- Heisenberg (1927) — W. Heisenberg, Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik, *Zeitschrift für Physik* 43 (1927) 172–198.
+- Horodecki et al. (1996) — M. Horodecki, P. Horodecki and R. Horodecki, Separability of mixed states: necessary and sufficient conditions, *Physics Letters A* 223 (1996) 1–8.
+- Kato (1951) — T. Kato, Fundamental properties of Hamiltonian operators of Schrödinger type, *Transactions of the American Mathematical Society* 70 (1951) 195–211.
+- Klein (1926) — O. Klein, Quantentheorie und fünfdimensionale Relativitätstheorie, *Zeitschrift für Physik* 37 (1926) 895–906.
+- Klein (1931) — O. Klein, Zur quantenmechanischen Begründung des zweiten Hauptsatzes der Wärmelehre, *Zeitschrift für Physik* 72 (1931) 767–775.
+- Kraus (1983) — K. Kraus, *States, Effects, and Operations*, Lecture Notes in Physics 190, Springer, Berlin, 1983.
+- Kubo (1957) — R. Kubo, Statistical-mechanical theory of irreversible processes. I, *Journal of the Physical Society of Japan* 12 (1957) 570–586.
+- Lang (2002) — S. Lang, *Algebra*, revised 3rd ed., Graduate Texts in Mathematics 211, Springer, New York, 2002.
+- Lindblad (1976) — G. Lindblad, On the generators of quantum dynamical semigroups, *Communications in Mathematical Physics* 48 (1976) 119–130.
+- Lüders (1951) — G. Lüders, Über die Zustandsänderung durch den Meßprozeß, *Annalen der Physik* (6) 8 (1951) 322–328.
+- Lundeen and Pipkin (1981) — S. R. Lundeen and F. M. Pipkin, Measurement of the Lamb shift in hydrogen, $n=2$, *Physical Review Letters* 46 (1981) 232–235.
+- Madelung (1927) — E. Madelung, Quantentheorie in hydrodynamischer Form, *Zeitschrift für Physik* 40 (1927) 322–326.
+- Martin and Schwinger (1959) — P. C. Martin and J. Schwinger, Theory of many-particle systems. I, *Physical Review* 115 (1959) 1342–1373.
+- The mathlib Community (2020) — The mathlib Community, The Lean mathematical library, in *Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)*, ACM, New York, 2020, pp. 367–381.
+- Matveev et al. (2013) — A. Matveev et al., Precision measurement of the hydrogen 1S–2S frequency via a 920-km fiber link, *Physical Review Letters* 110 (2013) 230801.
+- de Moura and Ullrich (2021) — L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language, in *Automated Deduction – CADE 28*, Lecture Notes in Computer Science 12699, Springer, Cham, 2021, pp. 625–635.
+- von Neumann (1932) — J. von Neumann, *Mathematische Grundlagen der Quantenmechanik*, Springer, Berlin, 1932.
+- NIST (2022) — National Institute of Standards and Technology, CODATA recommended values of the fundamental physical constants, 2022 adjustment, https://physics.nist.gov/constants.
+- Pauli (1925) — W. Pauli, Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren, *Zeitschrift für Physik* 31 (1925) 765–783.
+- Peierls (1938) — R. Peierls, On a minimum property of the free energy, *Physical Review* 54 (1938) 918–919.
+- Peres (1996) — A. Peres, Separability criterion for density matrices, *Physical Review Letters* 77 (1996) 1413–1415.
+- Quinn and Martin (1985) — T. J. Quinn and J. E. Martin, A radiometric determination of the Stefan–Boltzmann constant and thermodynamic temperatures between $-40$ °C and +100 °C, *Philosophical Transactions of the Royal Society of London A* 316 (1985) 85–189.
+- Rao (1945) — C. R. Rao, Information and the accuracy attainable in the estimation of statistical parameters, *Bulletin of the Calcutta Mathematical Society* 37 (1945) 81–91.
+- Reeb and Wolf (2014) — D. Reeb and M. M. Wolf, An improved Landauer principle with finite-size corrections, *New Journal of Physics* 16 (2014) 103011.
+- Reed and Simon (1975, 1980) — M. Reed and B. Simon, *Methods of Modern Mathematical Physics*, vols. I (Functional Analysis, revised ed.) and II (Fourier Analysis, Self-Adjointness), Academic Press, New York, 1980 and 1975.
+- Robertson (1929) — H. P. Robertson, The uncertainty principle, *Physical Review* 34 (1929) 163–164.
+- Ruelle (1969) — D. Ruelle, *Statistical Mechanics: Rigorous Results*, W. A. Benjamin, New York, 1969.
+- Schmidt (1907) — E. Schmidt, Zur Theorie der linearen und nichtlinearen Integralgleichungen. I, *Mathematische Annalen* 63 (1907) 433–476.
+- Schrödinger (1926a) — E. Schrödinger, Quantisierung als Eigenwertproblem (Erste Mitteilung), *Annalen der Physik* (4) 79 (1926) 361–376.
+- Schrödinger (1926b) — E. Schrödinger, Quantisierung als Eigenwertproblem (Vierte Mitteilung), *Annalen der Physik* (4) 81 (1926) 109–139.
+- Schrödinger (1930) — E. Schrödinger, Zum Heisenbergschen Unschärfeprinzip, *Sitzungsberichte der Preußischen Akademie der Wissenschaften, Physikalisch-mathematische Klasse* (Berlin, 1930) 296–303.
+- Segal (1947) — I. E. Segal, Irreducible representations of operator algebras, *Bulletin of the American Mathematical Society* 53 (1947) 73–88.
+- Stone (1932) — M. H. Stone, On one-parameter unitary groups in Hilbert space, *Annals of Mathematics* 33 (1932) 643–648.
+- Teschl (2009) — G. Teschl, *Mathematical Methods in Quantum Mechanics*, Graduate Studies in Mathematics 99, American Mathematical Society, Providence, 2009.
+- Wielandt (1949) — H. Wielandt, Über die Unbeschränktheit der Operatoren der Quantenmechanik, *Mathematische Annalen* 121 (1949) 21.
+- Wintner (1947) — A. Wintner, The unboundedness of quantum-mechanical matrices, *Physical Review* 71 (1947) 738–739.
+- Yang and Mills (1954) — C. N. Yang and R. L. Mills, Conservation of isotopic spin and isotopic gauge invariance, *Physical Review* 96 (1954) 191–195.

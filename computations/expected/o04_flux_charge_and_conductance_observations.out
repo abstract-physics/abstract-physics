@@ -1,0 +1,8 @@
+    flux period of the unit h/e = 4.135668e-15 Wb, of the common label two h/2e = 2.067834e-15 Wb
+ok  the logarithm of the ratio is the loss log 2 of the label two at the prime two
+ok  the measured flux, h/2e within 20 per cent, excludes h/e
+ok  a shielded flux k h/2e gives the relative phases 0, pi, 0, pi
+ok  a total charge of at most 1e-21 e is smaller than the unit e/3 and than e
+    Hall resistance at the filling one third: 3 h/e^2 = 77438.4 ohm
+ok  three times 25812.8 ohm
+5 checks passed

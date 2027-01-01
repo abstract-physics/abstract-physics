@@ -1,0 +1,18 @@
+| Check | Deviation | Tolerance | Wrong variant deviates by | Outcome |
+|---|---|---|---|---|
+| E1 EM (38), (42) with EM (9), (10) give the four equations EM (44) | 2.2e-13 | 1e-09 | 1.0e+00 | pass |
+| V1 EM (38), (42) are the stationarity conditions of the action EM (7)+(8) (finite-difference gradient) | 4.3e-11 | 1e-08 | 5.6e-05 | pass |
+| E2 continuity EM (45) follows | 4.4e-13 | 1e-09 | - | pass |
+| E3 representation invariance EM (25)-(26) | 4.8e-16 | 1e-10 | - | pass |
+| E4 EM (15): generator of a transverse axial field | 1.3e-15 | 1e-10 | - | pass |
+| E5 EM (16): axl skw grad a = curl a / 2 | 0.0e+00 | 1e-12 | - | pass |
+| E6 EM (33): H |D_a|^2 = H/2 |curl a|^2 = |B|^2/(2 kappa) | 9.2e-16 | 1e-10 | - | pass |
+| E7 EM (75): |D_a|^2 = k^2 |a|^2 / 2 for a transverse generator | 7.4e-16 | 1e-10 | - | pass |
+| E8 free wave: EM (63), (66), (67) | 1.3e-15 | 1e-09 | - | pass |
+| E9 the scaling of the constants that leaves the electromagnetic quantities unchanged | 1.1e-15 | 1e-09 | - | pass |
+| P1 sources (P, M): continuity an identity; the coupling is -P.X | 2.5e-15 | 1e-09 | - | pass |
+| P2 generator alone with sources (P, M): the law of Gauss follows from the three equations | 6.5e-12 | 1e-08 | - | pass |
+| P3 the generator in a compatible gauge with sources: transversality and the four equations | 2.8e-13 | 1e-08 | - | pass |
+| P4 generator alone with an arbitrary transport density: the charge obeys continuity | 1.7e-12 | 1e-09 | - | pass |
+| P5 the energy of a transverse generator by two routes | 5.8e-16 | 1e-09 | - | pass |
+15 checks: ALL PASSED

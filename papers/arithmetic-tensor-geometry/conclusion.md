@@ -1,0 +1,13 @@
+# Flux periods and optical selection rules
+
+When the phases of all kinds of charged matter return together (premise Z), charge is an integer multiple of one unit (ATG.04.C05), and the flux period of carriers of the label $n\neq0$ gives the sum of the losses of $n$ at the primes (ATG.04.C06):
+
+$$e^{2\pi iq/u}=1\iff\frac qu\in\mathbb Z,\qquad\log\frac{P_1}{P_n}=\sum_pv_p(n)\log p .$$
+
+The free field is one rotation, $i\,\partial_t\mathbf F=c_{\rm EM}\,\nabla\times\mathbf F$ (ATG.04.T01), and its equations follow, up to their constants, from conditions on transversality, reflection, a conserved form and the degree of the rate (ATG.04.C01). The flux enclosed by a loop without current, in a coherent state with the common label $g\ge1$, is an integer multiple of $P_1/g$ (ATG.05.C02); for electrons, the sign under exchange and the independence of distant quantities make $g$ even (ATG.05.C01), and the transition temperature of a layer in which coherence is lost by free vortices satisfies $k_BT_c\le E_F/2g^2$ with the label $g$ that is formed from its correlations (ATG.06.C01).
+
+The labels of free light generate the lattice of triples with $n+a+b$ even (ATG.08.T02). The interaction of charges can be written as a weighted sum of squares of integers, which for the charges in balls of all centres and radii, with a stated weight, gives the inverse distance (ATG.09.T01, ATG.09.C02); one unit at one of three steps of a closed scale direction, compared with the mean over the steps, reads $\tfrac23$ there and $-\tfrac13$ at the other two (ATG.09.T03). In a crystal with a $k$-fold axis the harmonics of circularly polarized light along the axis that are permitted without winding are $h\equiv\pm1\pmod k$ (ATG.10.T02).
+
+The mathematical tool is general. The first principle fixes a sequence beginning with one as the powers of an element (ATG.01.T02), under independent composition the tensor powers of one tensor, for which the cited planar and arithmetic bounds hold for each copy (ATG.16.C01); and a reading that descends repeats its later sequence after one return (ATG.03.T01).
+
+Three questions are open: why the scale takes part in the ways assumed in chapters 7 to 10; which materials have the labels of displacement that match every step of a cascade of conversions (ATG.10.C02); and whether the common return of the phases of all charged matter and the sign under exchange follow from the two principles with a condition on matter. Appendix B gives the full account of what is conditional and what is open. The paper treats selected questions of some electromagnetic systems and gives no systematic theory; further topics follow in later papers of the series.

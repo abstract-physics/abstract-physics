@@ -1,0 +1,26 @@
+P1  equation (16)
+    60 cases: the length on the graph is dx^T (g + h grad f grad f^T) dx
+P2  restriction to a graph against averaging
+    40 finite distributions: P(G^2) - (PG)^2 is the variance, zero only for a single value;
+    matrix model, scales rho = 1 and 3 with equal weights: the averaged metric is the slice rho^2 = 5,
+    the slice of the mean of rho has rho^2 = 4, the slice of the mean of s has rho^2 = 3
+P3  the effective metric of the matrix model on a configuration, as an induced metric
+P4  the Gauss equation;  P5  the sectional curvatures
+    rho = 1 + x1/2 + x2 x3 + x1^2/3: induced = effective; Gauss equation holds; scalar curvature 10332583976853864/2886834132357289;
+        product of the three principal sectional curvatures 185347694617966012463391717019411200/1430573715275866208534363798440145339 >= 0
+    rho = 2 + x1 x2 - x3^2 + x2/5: induced = effective; Gauss equation holds; scalar curvature 28074944896489350/11643408959627641;
+        product of the three principal sectional curvatures 843534803591469953213853823033500000/17435661083760459691580755658603170291 >= 0
+    rho = 1 + (x1^2 + x2^2 + x3^2)/2: induced = effective; Gauss equation holds; scalar curvature 442708198920/673598679943;
+        product of the three principal sectional curvatures 5875630487682771148592832/5504261488243770537512293619 >= 0
+P6  the deformation F = 1 + D at x = 0, with reference the slice s0
+    3 cases along an axis and one general gradient: F^T g_0 F = g_eff; D_s = a (sqrt(1 + |p|^2) - 1)(p p^T/|p|^2 - 1/3), zero without gradient;
+    D_v = [(a - 1) + a (sqrt(1 + |p|^2) - 1)/3] 1, a the ratio of scales
+    with a rotation inserted the metric is the same and D has an antisymmetric part
+P7  the generator relations (18) for the model at fixed x
+    F = e^{s - s0} 1 (series to order 11): F' = F, D'' = 1 + D, that is B_s = 1
+P8  frames that are gradients
+    fixed trace: the frame d(x/w)/dx is a gradient and F^T F is the effective metric (flat, as the pull-back of the Euclidean metric by x -> x/w);
+    fixed scale: the effective metric is curved, so it is F^T F for no gradient F
+checks: 176
+OK
+besides, assertions that confirm a definition, an identity or a constructed case: 2

@@ -1,0 +1,73 @@
+A. Balls with the weight 1/(pi rho^5): r, V(r), r V(r)
+   0.30  3.3333333333  1.0000000000
+   1.00  1.0000000000  1.0000000000
+   2.50  0.4000000000  1.0000000000
+   7.00  0.1428571429  1.0000000000
+   Inversion formula on V = exp(-m r)/r, m = 0.7: the weight is
+   w(rho) = exp(-2 m rho) (1 + 2 m rho + 2 m^2 rho^2 + m^3 rho^3)/(pi rho^5) >= 0; r, ball sum, exp(-m r)/r
+   0.30  2.7019474866  2.7019474866
+   1.00  0.4965853038  0.4965853038
+   2.50  0.0695095774  0.0695095774
+   7.00  0.0010637976  0.0010637976
+B. Half-spaces of (place, scale); two carriers at the scale z0 = 1: r, sum, arctan(2 z0/r)/(2 z0), 1/r
+     0.0  0.78539816  0.78539816  inf
+     0.2  0.73556384  0.73556384  5.00000000
+     1.0  0.55357436  0.55357436  1.00000000
+     3.0  0.29400130  0.29400130  0.33333333
+    10.0  0.09869778  0.09869778  0.10000000
+    40.0  0.02497920  0.02497920  0.02500000
+   Unequal scales z1 = 1, z2 = 3: r, sum, [A arctan(A/r) - B arctan(B/r)]/(4 z1 z2) with A = z1+z2, B = |z1-z2|, 1/r
+     0.0  0.26179939  0.26179939  inf
+     1.0  0.25741443  0.25741443  1.00000000
+     3.0  0.21109797  0.21109797  0.33333333
+    10.0  0.09393620  0.09393620  0.10000000
+    40.0  0.02489648  0.02489648  0.02500000
+   -dV/dr at r = 2 by difference: 0.0249998 ; r^2/((r^2+A^2)(r^2+B^2)) = 0.0250000 ; 1/(r^2+A^2) = 0.0500000 (not the law)
+   energy of one unit with itself at the scale z0: V(0)/2 = pi/(8 z0)
+C. Blocks x + z K, K the shell 0.6 < |y| < 1, weight c d^3x dz / z^5: int_0^inf g(t) dt = 1.87714272
+   r, r * int z^-2 g(r/z) dz   (computed without the substitution)
+   0.5  1.87714272
+   2.0  1.87714272
+   9.0  1.87714272
+   for the unit ball the constant is pi: 3.14159265
+D. Count of the density exp(-|y|^2): R = |x|, rho, N, N_rr - (2/rho) N_r - Lap N, N_rr - (2/rho) N_r + Lap N
+   0.5 0.8  1.223868  +1.43e-04  -9.8535
+   1.0 1.5  3.011883  +4.29e-04  -12.1284
+   2.0 1.0  0.149050  -3.08e-04  +1.1579
+E. Inversion y -> y/|y|^2 on the set of spheres (centre c, radius rho): the image sphere has the centre
+   c/(|c|^2 - rho^2) and the radius rho/||c|^2 - rho^2|.  J^T G' J - G for G = diag(1,1,1,-1)/rho^2, and
+   |det J| (rho/rho')^4:
+   sphere (0.7, -0.4, 1.3, 0.5): largest entry of the difference 4.9e-10 ; measure factor 1.00000000 ; inside of the ball goes to the inside
+   sphere (0.2, 0.1, -0.3, 1.1): largest entry of the difference 2.1e-10 ; measure factor 1.00000000 ; inside of the ball goes to the OUTSIDE
+F. Order on (place, open scale), energy int z^a (|grad u|^2 + u_z^2) d^3x dz.
+   a = -2 (the invariant form of the model), scales z >= zm = 1, no flux through zm, carrier at zm:
+   k, response by differences, zm (1 + k zm)/k^2, k^2 * response -> zm = 1/(total weight)
+   0.05  419.99984  420.00000  1.05000
+   0.10  109.99711  110.00000  1.09997
+   0.30  14.44334  14.44444  1.29990
+   1.00  1.99967  2.00000  1.99967
+   in space: zm/(4 pi r) + zm^2/(2 pi^2 r^2) = (zm/(4 pi r)) (1 + 2 zm/(pi r))
+   No smallest scale (z > 0, no flux at 0), carrier at z0 = 1, weights z^a with total weight infinite:
+   a, local exponent p of the response ~ k^-p between k = 0.08, 0.04, 0.02, 0.01; predicted limit 1 - a; far law r^-(2+a)
+   +0.0  1.054  1.028  1.014  -> 1.0
+   +0.5  0.644  0.595  0.564  -> 0.5
+   -0.5  1.516  1.507  1.503  -> 1.5
+G. Closed scale of 5 steps with unequal weights: place links e = (1, 2, 0.5, 3, 1.5) (total 8),
+   scale links b = (1, 0.3, 2, 0.7, 1.2); k^2 * w.(k^2 E + B)^-1 w for two distributions w, to compare with 1/8 = 0.125
+   w = [1, 0, 0, 0, 0] : 0.169017  0.130355  0.125487  0.125054
+   w = [0.1, 0.2, 0.3, 0.4, 0.0] : 0.131559  0.125809  0.125074  0.125008
+   the same with the sign of one scale link reversed in the matching (odd kind): k^2 * response -> 0
+   w = [1, 0, 0, 0, 0] : 0.108158  0.016763  0.001588  0.000177
+H. Radii p^j only (j all integers), weight log(p) rho^-4/pi at each: r V(r) over one period of log r
+   p =  2 : mean 1.000000, least 0.978277, largest 1.017030, relative swing 1.94e-02
+   p =  3 : mean 0.999994, least 0.920923, largest 1.057284, relative swing 6.82e-02
+   p =  5 : mean 0.999986, least 0.798872, largest 1.145070, relative swing 1.73e-01
+   p = 10 : mean 0.999943, least 0.582942, largest 1.320143, relative swing 3.69e-01
+I. r V(r) for three structures, each with far law 1/r and the length 1:
+   r | closed scale, L = 1: coth(pi r) | open scale with smallest scale zm = 1: 1 + 2/(pi r) | blocks, carriers at z0 = 1: r arctan(2/r)/2
+     0.1 | 3.287136 | 7.366198 | 0.076042
+     0.3 | 1.358034 | 3.122066 | 0.213286
+     1.0 | 1.003742 | 1.636620 | 0.553574
+     3.0 | 1.000000 | 1.212207 | 0.882004
+    10.0 | 1.000000 | 1.063662 | 0.986978
+    30.0 | 1.000000 | 1.021221 | 0.998522

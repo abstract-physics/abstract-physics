@@ -1,0 +1,11 @@
+| check | deviation | tolerance | wrong variant deviates by | passed |
+|---|---|---|---|---|
+| K1 case s: r, t of a layer, the width taken to zero, against the formulas (the error falls in proportion: True) | 3.78e-06 | 1e-04 | 6.33e-01 | yes |
+| K2 case p: r, t of a layer, the width taken to zero, against the formulas (the error falls in proportion: True) | 6.32e-06 | 1e-04 | 6.33e-01 | yes |
+| K3 flux through a layer of any width, both cases | 5.56e-15 | 1e-07 | 2.71e-01 | yes |
+| K4 no reflection at the two special tangential wave numbers (width taken to zero) | 7.26e-05 | 1e-04 | 1.04e-01 | yes |
+| K5 beyond the limit of side 2 the modulus of r is 1, both cases | 0.00e+00 | 1e-06 | 5.73e-01 | yes |
+| K6 a sheet of transport between the two regions: amplitude i gamma K/(H1 k1 + H2 k2), widths taken to zero (the error falls in proportion: True) | 1.87e-05 | 1e-04 | 1.93e+00 | yes |
+| K7 power on both sides equals the work at the sheet, at any width | 9.45e-15 | 1e-05 | 3.85e-01 | yes |
+
+7 checks: ALL PASSED

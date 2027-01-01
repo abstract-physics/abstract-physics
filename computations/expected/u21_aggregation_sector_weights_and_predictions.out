@@ -1,0 +1,310 @@
+ok  T13 the block generators obey the bracket, labels [1, 1]
+ok  T13 generators of distinct factors commute, labels [1, 1]
+ok  T13 the second moment of a block with its correlations, labels [1, 1] trial 0
+ok  T13 the recursion for disjoint blocks, labels [1, 1] trial 0
+ok  T13 the second moment of a block with its correlations, labels [1, 1] trial 1
+ok  T13 the recursion for disjoint blocks, labels [1, 1] trial 1
+ok  T13 control: equal block values and different values for the union
+ok  T13 the block generators obey the bracket, labels [1, 2]
+ok  T13 generators of distinct factors commute, labels [1, 2]
+ok  T13 the second moment of a block with its correlations, labels [1, 2] trial 0
+ok  T13 the recursion for disjoint blocks, labels [1, 2] trial 0
+ok  T13 the second moment of a block with its correlations, labels [1, 2] trial 1
+ok  T13 the recursion for disjoint blocks, labels [1, 2] trial 1
+ok  T13 the block generators obey the bracket, labels [2, 2]
+ok  T13 generators of distinct factors commute, labels [2, 2]
+ok  T13 the second moment of a block with its correlations, labels [2, 2] trial 0
+ok  T13 the recursion for disjoint blocks, labels [2, 2] trial 0
+ok  T13 the second moment of a block with its correlations, labels [2, 2] trial 1
+ok  T13 the recursion for disjoint blocks, labels [2, 2] trial 1
+ok  T13 the block generators obey the bracket, labels [1, 1, 1]
+ok  T13 generators of distinct factors commute, labels [1, 1, 1]
+ok  T13 the second moment of a block with its correlations, labels [1, 1, 1] trial 0
+ok  T13 the recursion for disjoint blocks, labels [1, 1, 1] trial 0
+ok  T13 the second moment of a block with its correlations, labels [1, 1, 1] trial 1
+ok  T13 the recursion for disjoint blocks, labels [1, 1, 1] trial 1
+ok  T13 the block generators obey the bracket, labels [1, 2, 1]
+ok  T13 generators of distinct factors commute, labels [1, 2, 1]
+ok  T13 the second moment of a block with its correlations, labels [1, 2, 1] trial 0
+ok  T13 the recursion for disjoint blocks, labels [1, 2, 1] trial 0
+ok  T13 the second moment of a block with its correlations, labels [1, 2, 1] trial 1
+ok  T13 the recursion for disjoint blocks, labels [1, 2, 1] trial 1
+ok  T13 the block generators obey the bracket, labels [1, 1, 1, 1]
+ok  T13 generators of distinct factors commute, labels [1, 1, 1, 1]
+ok  T13 the second moment of a block with its correlations, labels [1, 1, 1, 1] trial 0
+ok  T13 the recursion for disjoint blocks, labels [1, 1, 1, 1] trial 0
+ok  T13 the second moment of a block with its correlations, labels [1, 1, 1, 1] trial 1
+ok  T13 the recursion for disjoint blocks, labels [1, 1, 1, 1] trial 1
+ok  T13 the block generators obey the bracket, labels [3, 1]
+ok  T13 generators of distinct factors commute, labels [3, 1]
+ok  T13 the second moment of a block with its correlations, labels [3, 1] trial 0
+ok  T13 the recursion for disjoint blocks, labels [3, 1] trial 0
+ok  T13 the second moment of a block with its correlations, labels [3, 1] trial 1
+ok  T13 the recursion for disjoint blocks, labels [3, 1] trial 1
+ok  T13 N spins one half, unpolarized and uncorrelated: 3N/4, N=1
+ok  T13 N spins one half, aligned: N(N+2)/4, N=1
+ok  T13 the two values over N squared, N=1
+ok  T13 N spins one half, unpolarized and uncorrelated: 3N/4, N=2
+ok  T13 N spins one half, aligned: N(N+2)/4, N=2
+ok  T13 the two values over N squared, N=2
+ok  T13 N spins one half, unpolarized and uncorrelated: 3N/4, N=3
+ok  T13 N spins one half, aligned: N(N+2)/4, N=3
+ok  T13 the two values over N squared, N=3
+ok  T13 N spins one half, unpolarized and uncorrelated: 3N/4, N=4
+ok  T13 N spins one half, aligned: N(N+2)/4, N=4
+ok  T13 the two values over N squared, N=4
+ok  T13 N spins one half, unpolarized and uncorrelated: 3N/4, N=5
+ok  T13 N spins one half, aligned: N(N+2)/4, N=5
+ok  T13 the two values over N squared, N=5
+ok  T13 N spins one half, unpolarized and uncorrelated: 3N/4, N=6
+ok  T13 N spins one half, aligned: N(N+2)/4, N=6
+ok  T13 the two values over N squared, N=6
+ok  T14 the interpolation polynomials are projections adding to one, labels (1, 1)
+ok  T14 their ranks are (2j+1) times the multiplicity and add to the dimension, labels (1, 1)
+ok  T14 the invariant is j(j+1) on each sector, labels (1, 1)
+ok  T14 weights add to one and C is their mean of j(j+1), labels (1, 1) trial 0
+ok  T14 -3 g''(0) = C by differences, labels (1, 1) trial 0
+ok  T14 a common rotation keeps every weight, labels (1, 1) trial 0
+ok  T14 the rate of each weight is i <[H, projector]>, labels (1, 1) trial 0
+ok  T14 the rate against the difference quotient of the weights, labels (1, 1) trial 0
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (1, 1) trial 0
+ok  T14 control: for a common generator every rate vanishes, labels (1, 1) trial 0
+ok  T14 weights add to one and C is their mean of j(j+1), labels (1, 1) trial 1
+ok  T14 -3 g''(0) = C by differences, labels (1, 1) trial 1
+ok  T14 a common rotation keeps every weight, labels (1, 1) trial 1
+ok  T14 the rate of each weight is i <[H, projector]>, labels (1, 1) trial 1
+ok  T14 the rate against the difference quotient of the weights, labels (1, 1) trial 1
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (1, 1) trial 1
+ok  T14 control: for a common generator every rate vanishes, labels (1, 1) trial 1
+ok  T14 projectors commute with the block generators, labels (1, 1)
+ok  T14 the interpolation polynomials are projections adding to one, labels (1, 1, 1)
+ok  T14 their ranks are (2j+1) times the multiplicity and add to the dimension, labels (1, 1, 1)
+ok  T14 the invariant is j(j+1) on each sector, labels (1, 1, 1)
+ok  T14 weights add to one and C is their mean of j(j+1), labels (1, 1, 1) trial 0
+ok  T14 -3 g''(0) = C by differences, labels (1, 1, 1) trial 0
+ok  T14 a common rotation keeps every weight, labels (1, 1, 1) trial 0
+ok  T14 the rate of each weight is i <[H, projector]>, labels (1, 1, 1) trial 0
+ok  T14 the rate against the difference quotient of the weights, labels (1, 1, 1) trial 0
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (1, 1, 1) trial 0
+ok  T14 control: for a common generator every rate vanishes, labels (1, 1, 1) trial 0
+ok  T14 weights add to one and C is their mean of j(j+1), labels (1, 1, 1) trial 1
+ok  T14 -3 g''(0) = C by differences, labels (1, 1, 1) trial 1
+ok  T14 a common rotation keeps every weight, labels (1, 1, 1) trial 1
+ok  T14 the rate of each weight is i <[H, projector]>, labels (1, 1, 1) trial 1
+ok  T14 the rate against the difference quotient of the weights, labels (1, 1, 1) trial 1
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (1, 1, 1) trial 1
+ok  T14 control: for a common generator every rate vanishes, labels (1, 1, 1) trial 1
+ok  T14 projectors commute with the block generators, labels (1, 1, 1)
+ok  T14 the interpolation polynomials are projections adding to one, labels (2, 1)
+ok  T14 their ranks are (2j+1) times the multiplicity and add to the dimension, labels (2, 1)
+ok  T14 the invariant is j(j+1) on each sector, labels (2, 1)
+ok  T14 weights add to one and C is their mean of j(j+1), labels (2, 1) trial 0
+ok  T14 -3 g''(0) = C by differences, labels (2, 1) trial 0
+ok  T14 a common rotation keeps every weight, labels (2, 1) trial 0
+ok  T14 the rate of each weight is i <[H, projector]>, labels (2, 1) trial 0
+ok  T14 the rate against the difference quotient of the weights, labels (2, 1) trial 0
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (2, 1) trial 0
+ok  T14 control: for a common generator every rate vanishes, labels (2, 1) trial 0
+ok  T14 weights add to one and C is their mean of j(j+1), labels (2, 1) trial 1
+ok  T14 -3 g''(0) = C by differences, labels (2, 1) trial 1
+ok  T14 a common rotation keeps every weight, labels (2, 1) trial 1
+ok  T14 the rate of each weight is i <[H, projector]>, labels (2, 1) trial 1
+ok  T14 the rate against the difference quotient of the weights, labels (2, 1) trial 1
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (2, 1) trial 1
+ok  T14 control: for a common generator every rate vanishes, labels (2, 1) trial 1
+ok  T14 projectors commute with the block generators, labels (2, 1)
+ok  T14 the interpolation polynomials are projections adding to one, labels (2, 2)
+ok  T14 their ranks are (2j+1) times the multiplicity and add to the dimension, labels (2, 2)
+ok  T14 the invariant is j(j+1) on each sector, labels (2, 2)
+ok  T14 weights add to one and C is their mean of j(j+1), labels (2, 2) trial 0
+ok  T14 -3 g''(0) = C by differences, labels (2, 2) trial 0
+ok  T14 a common rotation keeps every weight, labels (2, 2) trial 0
+ok  T14 the rate of each weight is i <[H, projector]>, labels (2, 2) trial 0
+ok  T14 the rate against the difference quotient of the weights, labels (2, 2) trial 0
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (2, 2) trial 0
+ok  T14 control: for a common generator every rate vanishes, labels (2, 2) trial 0
+ok  T14 weights add to one and C is their mean of j(j+1), labels (2, 2) trial 1
+ok  T14 -3 g''(0) = C by differences, labels (2, 2) trial 1
+ok  T14 a common rotation keeps every weight, labels (2, 2) trial 1
+ok  T14 the rate of each weight is i <[H, projector]>, labels (2, 2) trial 1
+ok  T14 the rate against the difference quotient of the weights, labels (2, 2) trial 1
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (2, 2) trial 1
+ok  T14 control: for a common generator every rate vanishes, labels (2, 2) trial 1
+ok  T14 projectors commute with the block generators, labels (2, 2)
+ok  T14 the interpolation polynomials are projections adding to one, labels (1, 1, 1, 1)
+ok  T14 their ranks are (2j+1) times the multiplicity and add to the dimension, labels (1, 1, 1, 1)
+ok  T14 the invariant is j(j+1) on each sector, labels (1, 1, 1, 1)
+ok  T14 weights add to one and C is their mean of j(j+1), labels (1, 1, 1, 1) trial 0
+ok  T14 weights add to one and C is their mean of j(j+1), labels (1, 1, 1, 1) trial 1
+ok  T14 projectors commute with the block generators, labels (1, 1, 1, 1)
+ok  T14 the interpolation polynomials are projections adding to one, labels (3, 1)
+ok  T14 their ranks are (2j+1) times the multiplicity and add to the dimension, labels (3, 1)
+ok  T14 the invariant is j(j+1) on each sector, labels (3, 1)
+ok  T14 weights add to one and C is their mean of j(j+1), labels (3, 1) trial 0
+ok  T14 -3 g''(0) = C by differences, labels (3, 1) trial 0
+ok  T14 a common rotation keeps every weight, labels (3, 1) trial 0
+ok  T14 the rate of each weight is i <[H, projector]>, labels (3, 1) trial 0
+ok  T14 the rate against the difference quotient of the weights, labels (3, 1) trial 0
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (3, 1) trial 0
+ok  T14 control: for a common generator every rate vanishes, labels (3, 1) trial 0
+ok  T14 weights add to one and C is their mean of j(j+1), labels (3, 1) trial 1
+ok  T14 -3 g''(0) = C by differences, labels (3, 1) trial 1
+ok  T14 a common rotation keeps every weight, labels (3, 1) trial 1
+ok  T14 the rate of each weight is i <[H, projector]>, labels (3, 1) trial 1
+ok  T14 the rate against the difference quotient of the weights, labels (3, 1) trial 1
+ok  T14 a rotation of one factor moves the weights (the rates are not nought), labels (3, 1) trial 1
+ok  T14 control: for a common generator every rate vanishes, labels (3, 1) trial 1
+ok  T14 projectors commute with the block generators, labels (3, 1)
+ok  T14 control: with three candidates two different sets of weights have the same C
+ok  T14 for three spins one half the sector 3/2 is the symmetric subspace (independent construction)
+ok  R7 the squared chord of a state: 2 - 2 Re Tr(rho U), labels (1, 1) trial 0
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1) trial 0 th=0.70
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1) trial 0 th=1.90
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1) trial 0 th=3.14
+ok  R7 the weights recovered from finitely many angles, labels (1, 1) trial 0
+ok  R7 the squared chord of a state: 2 - 2 Re Tr(rho U), labels (1, 1) trial 1
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1) trial 1 th=0.70
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1) trial 1 th=1.90
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1) trial 1 th=3.14
+ok  R7 the weights recovered from finitely many angles, labels (1, 1) trial 1
+ok  R7 the squared chord of a state: 2 - 2 Re Tr(rho U), labels (1, 1, 1) trial 0
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1, 1) trial 0 th=0.70
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1, 1) trial 0 th=1.90
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1, 1) trial 0 th=3.14
+ok  R7 the weights recovered from finitely many angles, labels (1, 1, 1) trial 0
+ok  R7 the squared chord of a state: 2 - 2 Re Tr(rho U), labels (1, 1, 1) trial 1
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1, 1) trial 1 th=0.70
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1, 1) trial 1 th=1.90
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (1, 1, 1) trial 1 th=3.14
+ok  R7 the weights recovered from finitely many angles, labels (1, 1, 1) trial 1
+ok  R7 the squared chord of a state: 2 - 2 Re Tr(rho U), labels (2, 1) trial 0
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 1) trial 0 th=0.70
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 1) trial 0 th=1.90
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 1) trial 0 th=3.14
+ok  R7 the weights recovered from finitely many angles, labels (2, 1) trial 0
+ok  R7 the squared chord of a state: 2 - 2 Re Tr(rho U), labels (2, 1) trial 1
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 1) trial 1 th=0.70
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 1) trial 1 th=1.90
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 1) trial 1 th=3.14
+ok  R7 the weights recovered from finitely many angles, labels (2, 1) trial 1
+ok  R7 the squared chord of a state: 2 - 2 Re Tr(rho U), labels (2, 2) trial 0
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 2) trial 0 th=0.70
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 2) trial 0 th=1.90
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 2) trial 0 th=3.14
+ok  R7 the weights recovered from finitely many angles, labels (2, 2) trial 0
+ok  R7 the squared chord of a state: 2 - 2 Re Tr(rho U), labels (2, 2) trial 1
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 2) trial 1 th=0.70
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 2) trial 1 th=1.90
+ok  R7 the average over conjugations is the sum of weights times normalized characters, labels (2, 2) trial 1 th=3.14
+ok  R7 the weights recovered from finitely many angles, labels (2, 2) trial 1
+ok  R7 the squared chord is the same for the two senses of an axis at every angle
+ok  R7 three orthogonal axes give the average exactly for total labels up to 3/2, at every angle
+ok  R7 control: for a total label two, three axes are not enough while six are
+ok  R7 six axes of the icosahedron: exact for total labels up to 2.5
+ok  R7 six axes of the icosahedron: control, not exact for total labels up to 3
+ok  R7 one axis fails: both states have no chord for rotations about the third axis
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 0
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 1
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 2
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 3
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 4
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 5
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 6
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 7
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 8
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 9
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 10
+ok  R7 two spins one half: p_1 = 3 <B^2> / 8 from three orthogonal axes at the angle pi, trial 11
+ok  R7 the singlet character is one and the normalized triplet character minus one third at the angle pi
+ok  R7 the three half turns about orthogonal axes add to minus the identity on vectors
+ok  E15 the rotated singlet, delta=0.00
+ok  E15 p_1 = sin^2(delta/2) and C = 2 p_1 = 1 - cos delta, delta=0.00
+ok  E15 each reduced state stays one half of the identity, delta=0.00
+ok  E15 the three-axis mean squared chord is (8/3) sin^2(delta/2), delta=0.00
+ok  E15 an active common rotation leaves C unchanged, delta=0.00
+ok  E15 a passive change of basis with transformed observables leaves the weight unchanged, delta=0.00
+ok  E15 an active rotation of one factor relative to the common apparatus changes the weight, delta=0.00
+ok  E15 the rotated singlet, delta=0.70
+ok  E15 p_1 = sin^2(delta/2) and C = 2 p_1 = 1 - cos delta, delta=0.70
+ok  E15 each reduced state stays one half of the identity, delta=0.70
+ok  E15 the three-axis mean squared chord is (8/3) sin^2(delta/2), delta=0.70
+ok  E15 an active common rotation leaves C unchanged, delta=0.70
+ok  E15 a passive change of basis with transformed observables leaves the weight unchanged, delta=0.70
+ok  E15 an active rotation of one factor relative to the common apparatus changes the weight, delta=0.70
+ok  E15 the rotated singlet, delta=1.57
+ok  E15 p_1 = sin^2(delta/2) and C = 2 p_1 = 1 - cos delta, delta=1.57
+ok  E15 each reduced state stays one half of the identity, delta=1.57
+ok  E15 the three-axis mean squared chord is (8/3) sin^2(delta/2), delta=1.57
+ok  E15 an active common rotation leaves C unchanged, delta=1.57
+ok  E15 a passive change of basis with transformed observables leaves the weight unchanged, delta=1.57
+ok  E15 an active rotation of one factor relative to the common apparatus changes the weight, delta=1.57
+ok  E15 the rotated singlet, delta=3.14
+ok  E15 p_1 = sin^2(delta/2) and C = 2 p_1 = 1 - cos delta, delta=3.14
+ok  E15 each reduced state stays one half of the identity, delta=3.14
+ok  E15 the three-axis mean squared chord is (8/3) sin^2(delta/2), delta=3.14
+ok  E15 an active common rotation leaves C unchanged, delta=3.14
+ok  E15 a passive change of basis with transformed observables leaves the weight unchanged, delta=3.14
+ok  E15 an active rotation of one factor relative to the common apparatus changes the weight, delta=3.14
+ok  E15 the rotated singlet, delta=2.70
+ok  E15 p_1 = sin^2(delta/2) and C = 2 p_1 = 1 - cos delta, delta=2.70
+ok  E15 each reduced state stays one half of the identity, delta=2.70
+ok  E15 the three-axis mean squared chord is (8/3) sin^2(delta/2), delta=2.70
+ok  E15 an active common rotation leaves C unchanged, delta=2.70
+ok  E15 a passive change of basis with transformed observables leaves the weight unchanged, delta=2.70
+ok  E15 an active rotation of one factor relative to the common apparatus changes the weight, delta=2.70
+ok  E15 total ladder operators annihilate the singlet
+ok  E15 C at delta = 0, pi/2, pi is 0, 1, 2
+ok  E15 second derivative of C at t = 0 for the velocity gradient coupling, lam=0.30
+ok  E15 second derivative of C at t = 0 for the polar rotation coupling, lam=0.30
+ok  E15 second derivative of C at t = 0 for the velocity gradient coupling, lam=0.69
+ok  E15 second derivative of C at t = 0 for the polar rotation coupling, lam=0.69
+ok  E15 second derivative of C at t = 0 for the velocity gradient coupling, lam=1.00
+ok  E15 second derivative of C at t = 0 for the polar rotation coupling, lam=1.00
+ok  E15 at lambda = log 2 the two predictions are 225/64 and 9/25
+ok  s14 the bound on increments of the statistic, term by term, trial 0
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 0
+ok  s14 the chain rule separates the two effects, trial 0
+ok  s14 the bound on increments of the statistic, term by term, trial 1
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 1
+ok  s14 the chain rule separates the two effects, trial 1
+ok  s14 the bound on increments of the statistic, term by term, trial 2
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 2
+ok  s14 the chain rule separates the two effects, trial 2
+ok  s14 the bound on increments of the statistic, term by term, trial 3
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 3
+ok  s14 the chain rule separates the two effects, trial 3
+ok  s14 the bound on increments of the statistic, term by term, trial 4
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 4
+ok  s14 the chain rule separates the two effects, trial 4
+ok  s14 the bound on increments of the statistic, term by term, trial 5
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 5
+ok  s14 the chain rule separates the two effects, trial 5
+ok  s14 the bound on increments of the statistic, term by term, trial 6
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 6
+ok  s14 the chain rule separates the two effects, trial 6
+ok  s14 the bound on increments of the statistic, term by term, trial 7
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 7
+ok  s14 the chain rule separates the two effects, trial 7
+ok  s14 the bound on increments of the statistic, term by term, trial 8
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 8
+ok  s14 the chain rule separates the two effects, trial 8
+ok  s14 the bound on increments of the statistic, term by term, trial 9
+ok  s14 the bound is attained to first order at small parameter (it is the initial slope), trial 9
+ok  s14 the chain rule separates the two effects, trial 9
+ok  s14 for Example 15 the statistic is (C/2) log[2/(1+2^-u)], delta=0.4 u=0.5
+ok  s14 for Example 15 the statistic is (C/2) log[2/(1+2^-u)], delta=0.4 u=2.0
+ok  s14 for Example 15 the statistic is (C/2) log[2/(1+2^-u)], delta=1.3 u=0.5
+ok  s14 for Example 15 the statistic is (C/2) log[2/(1+2^-u)], delta=1.3 u=2.0
+ok  s14 for Example 15 the statistic is (C/2) log[2/(1+2^-u)], delta=3.1 u=0.5
+ok  s14 for Example 15 the statistic is (C/2) log[2/(1+2^-u)], delta=3.1 u=2.0
+ok  s14 the statistic can fall along the physical scale although each term rises with u
+ok  complete calculation: second derivative of the mean squared chord is 4/3 of that of C, coupling W
+ok  complete calculation: second derivative of the statistic is D_2(u)/2 times that of C, coupling W
+ok  complete calculation: second derivative of the mean squared chord is 4/3 of that of C, coupling R
+ok  complete calculation: second derivative of the statistic is D_2(u)/2 times that of C, coupling R
+ok  complete calculation: 75/16 and 12/25 with ratio 625/64
+ok  s14 the value of a direct sum of two shared-label blocks is not their probability average, q=(1,1) p=0.5
+ok  s14 the value of a direct sum of two shared-label blocks is not their probability average, q=(2,3) p=0.2
+ok  s14 the value of a direct sum of two shared-label blocks is not their probability average, q=(4,1) p=1.0
+ok  s14 the value of a direct sum of two shared-label blocks is not their probability average, q=(3,3) p=0.0
+CHECKS PASSED: 309

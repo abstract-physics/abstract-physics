@@ -1,0 +1,14 @@
+# Static solutions of SDGT-EM in space: numerical checks (generated)
+
+| Check | Deviation | Tolerance | Wrong variant deviates by | Outcome |
+|---|---|---|---|---|
+| G1 EM (48): E = -grad Phi | 4.5e-09 | 1e-06 | 2.0e+00 | pass |
+| G2 EM (46), (48): flux through an off-centre sphere = q/eps; zero if the charge is outside | 2.6e-05 | 1e-03 | 1.0e+00 | pass |
+| G3 EM (47): potential of a charged ball outside = Q/(4 pi eps r) | 1.3e-04 | 1e-03 | 2.3e-01 | pass |
+| G8 EM (46), (47): potential inside a charged ball = Q(3a^2 - r^2)/(8 pi eps a^3) | 7.3e-06 | 2e-03 | 7.6e-01 | pass |
+| G4 EM (53), (56): long straight line: kappa I/(2 pi r), azimuthal | 1.2e-05 | 1e-04 | 1.0e+00 | pass |
+| G5 EM (57): curl of the moment potential = dipole form | 1.6e-08 | 1e-06 | 2.0e+00 | pass |
+| G6 EM (53), (57): small loop far away = dipole with mu = I * area (relative order (a/r)^2) | 5.9e-04 | 5e-03 | 1.0e+00 | pass |
+| G7 EM (17), (50): dipole field: zero divergence and zero curl away from the source | 1.7e-07 | 1e-05 | 1.1e+00 | pass |
+
+8 checks: ALL PASSED

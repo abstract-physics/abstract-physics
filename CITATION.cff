@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the papers."
+title: "Abstract Physics: four papers and a topical paper, with formal proofs and computations"
+type: software
+authors:
+  - family-names: Xie
+    given-names: Zhoumin
+    orcid: "https://orcid.org/0000-0002-9361-1358"
+date-released: "2026-12-31"
+version: "1.0"
+license: Apache-2.0
+repository-code: "https://github.com/abstract-physics/abstract-physics"
+keywords:
+  - abstract physics
+  - foundations of physics
+  - formal verification
+  - Lean 4
+references:
+  - type: article
+    title: "Abstract Physics I: Foundations"
+    authors:
+      - family-names: Xie
+        given-names: Zhoumin
+    year: 2026
+    license: CC-BY-4.0
+  - type: article
+    title: "Abstract Physics II: Classical Physics"
+    authors:
+      - family-names: Xie
+        given-names: Zhoumin
+    year: 2026
+    license: CC-BY-4.0
+  - type: article
+    title: "Abstract Physics III: Quantum Physics"
+    authors:
+      - family-names: Xie
+        given-names: Zhoumin
+    year: 2026
+    license: CC-BY-4.0
+  - type: article
+    title: "Abstract Physics IV: Shared Structures and Correspondences"
+    authors:
+      - family-names: Xie
+        given-names: Zhoumin
+    year: 2026
+    license: CC-BY-4.0
+  - type: article
+    title: "Abstract Physics Topics I: Arithmetic Structures in Electromagnetic Systems"
+    authors:
+      - family-names: Xie
+        given-names: Zhoumin
+    year: 2026
+    license: CC-BY-4.0

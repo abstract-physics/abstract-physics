@@ -1,0 +1,37 @@
+P1  Theorem X: the space of admissible operations, by dimension
+    d = 1: dimension of the space 0
+    d = 2: dimension of the space 0
+    d = 3: dimension of the space 1
+    d = 4: dimension of the space 0
+    d = 5: dimension of the space 0
+    d = 6: dimension of the space 0
+    d = 7: dimension of the space 0
+    d = 8: dimension of the space 0
+    d = 3 with the sign matrices alone: dimension 3 (the cyclic permutation reduces it to 1)
+P2  the cross product under rational rotations
+    200 rational rotations: (Ru) x (Rv) = R (u x v); with determinant -1 the sign changes
+P3  Theorem T: the conditions (4) on a grid of rational points of the plane
+    lexicographic cone: pointed and total, not closed; closed half plane: total, not pointed;
+    closed orthant: pointed, not total
+P4  Theorem S: self-adjoint matrices commuting with a set
+    {sigma_1, sigma_3}: 1 direction (the identity);  {sigma_3}: 2 directions;  no condition: 4
+P5  additive readings of dilations on the numbers 2^a 3^b
+    a monotone additive reading has f(3)/f(2) in [19/12, 46/29] (width 2.9e-03): the value of log 3 / log 2
+P6  the rank statements (2), (3)
+    60 cases (40 with independent readings): rank M = rank V; H_S is the Gram matrix of the
+    residual directions; total rank = rank C + rank H_S
+P7  the two AP relations for m = 1 … 6
+    A = 1, B = diag(1, …, 1, 2): solution space of dimension m; X = P satisfies X - X^2 = 0
+P8  a clock rate that depends on position: N = 1 + x^2
+    elapsed readings between the same end points along x = t^p, p = 1 … 5: 4/3, 6/5, 8/7, 10/9, 12/11;
+    clock first: 1; position first: 2.  With N = 1 + t^2 every path gives 4/3
+P9  the constraint s = f(t)
+    40 cases with several controls tied by s = f(t): the Gram matrix of the readings has rank at most 1;
+    37 cases with independent control of clock and scale: rank 2
+P10 calibrations, and the rank of a readout composed with the readings
+    30 pairs of additive increasing calibrations on a rational grid: the ratio is one positive number;
+    for the increasing reading x^3 + x, not additive, the ratio is not constant;
+    40 cases: rank(DP DR) <= rank(DR)
+checks: 1035
+OK
+besides, assertions that confirm a definition, an identity or a constructed case: 30

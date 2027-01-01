@@ -1,0 +1,9 @@
+import PhaseOneTest.DenseScales
+import PhaseOneTest.ElementaryStatements
+import PhaseOneTest.FoundationGeneral
+import PhaseOneTest.FurtherParts
+import PhaseOneTest.IndependentTest
+import PhaseOneTest.IntegralDomains
+import PhaseOneTest.JointLabels
+import PhaseOneTest.RemainingStatements
+import PhaseOneTest.TimeAverage

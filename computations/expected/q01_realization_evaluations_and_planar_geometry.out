@@ -1,0 +1,14 @@
+ok  the terms of degree 0 to 3 of the realization with T = e1 x e1 + e2 x e2 are the identity matrices of size 1, 2, 4, 8
+ok  their ranks are 2^n, so that the logarithmic value is n log 2
+ok  20 random 2 x 2 matrices X: the solution of G_{n+1} = X G_n, G_0 = 1 satisfies G_{n+2} = (X x X) G_n (associativity of the product)  [confirms a definition, an identity or a constructed case]
+ok  diag(1, 2) has the rank of the identity: the geometric value does not see the arithmetic difference
+ok  200 random pairs of matrices: the rank adds on block sums, multiplies under the Kronecker product, and does not increase under left and right multiplication
+ok  three families of block values: the value per copy of the type nearest to the frequencies exp(P_i / w) / Z approaches w log sum exp(P_i / w) from below, within 4 m log(n + 1) / n at each of n = 50, 400, 3200
+ok  a segment of length 0.8: the value (1/4) of the integral of the directional width is its length (0.800000)
+ok  the unit equilateral triangle: the value is the half-perimeter 3/2 (1.500000), while its diameter is 1: symmetry under rotations does not choose between them
+ok  30 random sets of 1 to 7 points: the value is half the perimeter of the convex hull (largest deviation 1.8e-07)
+ok  three sites at mutual distance one: the array has the eigenvalues 3/2, 1/2 (1.500000, 0.500000): planar
+ok  four sites at mutual distance one: eigenvalues 2, 1/2, 1/2 (2.000000, 0.500000, 0.500000): rank three, no planar placement that keeps the distances
+ok  40 random sets of 4 to 7 planar points: the array is positive semidefinite of rank at most two (least eigenvalue above -1e-09, third below 1e-09), and a dilation by r multiplies its eigenvalues by r^2
+CHECKS PASSED: 11
+besides, assertions that confirm a definition, an identity or a constructed case: 1

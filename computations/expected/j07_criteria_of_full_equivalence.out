@@ -1,0 +1,14 @@
+P1  equal record images and full equivalence
+    600 pairs of finite models (random; one doubled and renamed; one reading changed; one action changed):
+    the record images are equal exactly when the coarsest correspondence reaches every state of both;
+    then it is a bijection of the classes that intertwines the actions (255 equivalent, 345 not)
+P2  limits of finite checks
+    N = 2 … 8: every finite list of tests gives the same records for the two sets of strings, the complete
+    records differ; the pairs (B, B) and (B, 1 - B) have equal laws of each coordinate and different joint laws
+P3  common generating data
+    800 random cases (422 with a bijection, 378 without): existence exactly for equal fibres; T U_d = U_c T in the
+    175 cases where U preserves the classes, no induced evolution in the 247 others; P_c R_d P_d = P_c
+P4  the cube
+    increasing with |x^3 - y^3| <= 3|x - y| on a grid; for c = 1/10, 1/1000, 10^-6 a point x with x^3 < c x
+checks: 1988 (and 3598 that confirm definitions or repeat a check)
+OK

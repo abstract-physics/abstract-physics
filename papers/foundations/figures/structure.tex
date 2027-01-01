@@ -1,0 +1,8 @@
+% caption: Structure of the paper. Part A fixes the language of actions and the two principles; parts B and C build on it the foundations used by the classical, quantum and geometric descriptions; part D gives the criteria by which descriptions are compared. Arrows indicate logical dependence.
+\begin{tikzpicture}[node distance=7mm and 9mm, box/.style={draw, rounded corners=2pt, align=center, inner sep=4pt, text width=37mm, font=\small}]
+\node[box] (A) {\textbf{A.} Actions and generative principles (chapters 1--6)};
+\node[box, below left=of A] (B) {\textbf{B.} Dynamics, fields, statistics, quantum structures (chapters 7--13)};
+\node[box, below right=of A] (C) {\textbf{C.} Time, space and scale (chapters 14--18)};
+\node[box, below=22mm of A] (D) {\textbf{D.} Maps between descriptions (chapters 19--22)};
+\draw[->] (A) -- (B); \draw[->] (A) -- (C); \draw[->] (B) -- (D); \draw[->] (C) -- (D); \draw[->] (A) -- (D);
+\end{tikzpicture}
