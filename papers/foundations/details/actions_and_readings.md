@@ -10,7 +10,7 @@ Two distinct actions on one object have equivalent outcomes. It is a principle o
 
 **Choices introduced in this chapter.** (i) In the propositions below, actions are binary and single-valued; other arities and multivalued operations are admitted by the theory but are not treated here. (ii) Where the action is partial, an equality $AG=BG$ is read as: both sides are defined and equal. (iii) The precise notion of a map between two structures of actions (statement I.01.D07) is a form proposed here for our notion of a realization.
 
-**Notation.** $S$ is the type of actions, $M$ of objects, $N$ of outcomes. $c:S\times M\rightharpoonup N$ is a partial map. $AG$ stands for $c(A,G)$ where this is defined. We also write $AG=\Phi(A,G)$. $\doteq$ is equality, or a declared equivalence (I.01.D03).
+**Notation.** $S$ is the type of actions, $M$ of objects, $N$ of outcomes. $c:S\times M\rightharpoonup N$ is a partial map. $AG$ stands for $c(A,G)$ where this is defined. We also write $AG=\Phi(A,G)$. $\doteq$ is the abstract equality action (chapter 20): the comparison of the two outcomes gives zero. In this chapter the outcomes themselves are compared, or a declared observation of them (I.01.D03).
 
 ## The action
 

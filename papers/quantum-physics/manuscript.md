@@ -16,7 +16,7 @@ Abstract Physics is a physical theory whose primitive concept is the action: an 
 
 $$AG\doteq BG,\qquad A\neq B .\tag{1}$$
 
-Here $A$ and $B$ are actions, $G$ is an object, and $\doteq$ is equality or a declared equivalence of outcomes.
+Here $A$ and $B$ are actions, $G$ is an object, and $\doteq$ is the abstract equality action: the comparison of the two outcomes gives zero, where zero is itself an action and not a fixed number (Paper I, chapter 20).
 
 **Principle 2 (Abstract Generative Equation).** *An action on an element together with an action on its self-composition equals a source:*
 

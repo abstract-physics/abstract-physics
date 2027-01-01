@@ -60,7 +60,7 @@
 \hypersetup{pdftitle={Abstract Physics I: Foundations},pdfauthor={Zhoumin Xie}}
 \title{Abstract Physics I: Foundations}
 \author{Zhoumin Xie\\[2pt] \normalsize Independent Researcher\\ \normalsize ORCID: 0000-0002-9361-1358}
-\date{December 31, 2026}
+\date{January 1, 2027}
 \maketitle
 \begin{abstract}
 Abstract Physics is a physical theory that starts from actions, not from particles, fields or a given spacetime. It rests on two principles. By the first, two distinct actions on one object have equivalent outcomes, \(AG\doteq BG\) with \(A\neq B\); by the second, an action on an element together with an action on its self-composition equals a source, \(\mathcal L(X)+\mathcal R(X^2)=K\). One differentiation joins them: with the product rule, \(\nabla G=BG\) implies \(\nabla^2G=(DB+B^2)\,G\), and a given source \(K\) makes \(DB+B^2=K\) an instance of the second. A closed response is locally the differential of an action functional, and under stated symmetries the second principle is the stationarity of such a functional. One direction of time, three of space and one of scale are selected, each under one stated condition. Any two pairs of a positive clock rate and a positive definite spatial metric, prescribed on one domain, are the reductions of one geometry on time, space and scale to two values of the scale. A coarser description has an evolution of its own exactly when equal readings stay equal. Statistical moments, quantum labels and the weights of outcomes are constructed in an algebra with a state on it, a chosen realization. Every theorem and proposition of the paper is verified in Lean 4, six of them in part. The theory was conceived by the author and developed with the assistance of an AI system.
@@ -88,7 +88,7 @@ Abstract Physics (AP) is a physical theory whose primitive concept is the action
 \item
   \emph{Reading.} A reading is a map that assigns a value to an outcome; the value is also called the reading.
 \item
-  \emph{Equivalence.} Two outcomes are equivalent, written \(\doteq\), when they are equal or when a declared reading does not distinguish them.
+  \emph{Abstract equality.} The sign \(\doteq\) denotes the abstract equality action. \(AG\doteq BG\) states that the comparison of the two outcomes gives zero, and zero is here itself an action, not a fixed number. Where actions can be subtracted it reads \((A-B)\,G=0\,G\), with \(0\) the zero action. The outcomes themselves may be compared, or a declared reading of them, and the rule of comparison may itself change (chapter~20).
 \item
   \emph{Self-composition.} Where elements can be composed with one another, \(X^2\) denotes the composition of an element \(X\) with itself.
 \item
@@ -251,17 +251,21 @@ The general equations and the condition for a reduction are derived in this pape
 
 \paperpart{Part I. The two principles}
 
-\Needspace{12\baselineskip}
 \section*{1.\quad Actions and observable equivalence}\label{toc-0}
 \addcontentsline{toc}{section}{1. Actions and observable equivalence}
 
 \subsection*{1.1\quad Two actions that agree on a class of objects}
 \addcontentsline{toc}{subsection}{1.1 Two actions that agree on a class of objects}
+
+The first principle is
+\[AG\doteq BG,\qquad A\neq B .\]
+
+\(A\) and \(B\) are two distinct actions, \(G\) is an object, and \(AG\) and \(BG\) are the outcomes. The sign \(\doteq\) is the abstract equality action: it states that the comparison of the two outcomes gives zero, and zero is here itself an action, not a fixed number (chapter~20). Where actions can be subtracted, \(AG\doteq BG\) reads \((A-B)\,G=0\,G\) with \(0\) the zero action, so that \(G\) lies in the kernel of \(A-B\). The outcomes themselves may be compared, written \(AG=BG\), or a declared map of observation of them, \(o(AG)=o(BG)\) (section~1.3).
+
+When the outcomes themselves are compared, over a class \(K\) of objects, no observation distinguishes the two actions:
 \[AG=BG\ \ (G\in K)\quad\Longrightarrow\quad o(AG)=o(BG)\ \ (G\in K,\ \text{every map }o) .\tag*{(\sref{I.01.T02})}\]
 
-\(A\) and \(B\) are two distinct actions, \(G\) is an object, \(AG\) and \(BG\) are the outcomes, \(K\) is a class of objects and \(o\) is any map of the outcomes; in this chapter the letter \(K\) denotes the class, and in chapter~2 the source of the second principle. No observation of the outcomes on an object of the class distinguishes the two actions.
-
-This is the first principle, \(AG\doteq BG\) with \(A\neq B\), asserted over a class and with equality of the outcomes. Where a weaker equivalence is declared by a map of observation, the agreement is that of the declared observation (section~1.3). For a total action, write \(A\sim_KB\) when \(AG=BG\) for every \(G\in K\). The relation is an equivalence of actions, and its classes act on the objects of the class by
+Here \(o\) is any map of the outcomes. In this chapter the letter \(K\) denotes the class, and in chapter~2 the source of the second principle. For a total action, write \(A\sim_KB\) when \(AG=BG\) for every \(G\in K\). The relation is an equivalence of actions, and its classes act on the objects of the class by
 \[[A]\,G=AG ,\]
 faithfully: two classes with the same outcome on every object of \(K\) are equal. The two distinct actions are thereby replaced by one class. For \(K\subseteq K'\) the assertion on \(K'\) implies that on \(K\), so the larger class gives the stronger statement. For a partial action the same holds for the actions that are defined on every object of \(K\). The class must be specified independently of the equality; a class obtained from the equality itself gives the assertion no content; which classes are admissible is open (I.01.Q01).
 
@@ -1121,7 +1125,7 @@ Two distinct actions on one object have equivalent outcomes. It is a principle o
 \textbf{Choices introduced in this chapter.} (i) In the propositions below, actions are binary and single-valued; other arities and multivalued operations are admitted by the theory but are not treated here. (ii) Where the action is partial, an equality \(AG=BG\) is read as: both sides are defined and equal. (iii) The precise notion of a map between two structures of actions (statement~\sref{I.01.D07}) is a form proposed here for our notion of a realization.
 
 \runin
-\textbf{Notation.} \(S\) is the type of actions, \(M\) of objects, \(N\) of outcomes. \(c:S\times M\rightharpoonup N\) is a partial map. \(AG\) stands for \(c(A,G)\) where this is defined. We also write \(AG=\Phi(A,G)\). \(\doteq\) is equality, or a declared equivalence (\sref{I.01.D03}).
+\textbf{Notation.} \(S\) is the type of actions, \(M\) of objects, \(N\) of outcomes. \(c:S\times M\rightharpoonup N\) is a partial map. \(AG\) stands for \(c(A,G)\) where this is defined. We also write \(AG=\Phi(A,G)\). \(\doteq\) is the abstract equality action (chapter~20): the comparison of the two outcomes gives zero. In this chapter the outcomes themselves are compared, or a declared observation of them (\sref{I.01.D03}).
 
 \subsubsection*{A.1.1\quad The action}
 \addcontentsline{toc}{subsubsection}{A.1.1 The action}
@@ -4445,6 +4449,11 @@ A zero of the reading is therefore not the absence of structure: the comparison 
 
 \formalnote{\emph{(Formal: \texttt{moving\_origin\_derivatives}.)}}
 
+\runin
+\textbf{Equality and the zero action.} Where the actions can be subtracted, the comparison is their difference, and \(AG=BG\) holds exactly when \((A-B)\,G=0\,G\), where \(0\) is the zero action, which sends every object to the origin. The objects on which \(A\) and \(B\) agree, their equalizer, form the kernel of \(A-B\); and the kernel of an action \(F\) is the set of objects on which \(F\) agrees with the zero action. The equality of two outcomes and agreement with the zero action are thus one relation, in which zero is an action and not a fixed number (Mac Lane~\cite{MacLane1998}, chapter~VIII). Where no subtraction is given, the comparison is the equality action \(\mathcal E_\lambda\) of \sref{I.20.D01}.
+
+\formalnote{\emph{(Formal, for linear actions: \texttt{agree\_iff\_difference\_eq\_zero\_action}, \texttt{agreement\_eq\_kernel\_of\_difference}, \texttt{kernel\_eq\_agreement\_with\_zero\_action}.)}}
+
 \subsubsection*{A.20.2\quad Admissible variations and the tangent equation}
 \addcontentsline{toc}{subsubsection}{A.20.2 Admissible variations and the tangent equation}
 
@@ -5675,6 +5684,7 @@ No experimental or observational data were used or produced. The Lean 4 sources 
 \bibitem{Kraus1983} K. Kraus, \emph{States, Effects, and Operations}, Lecture Notes in Physics 190, Springer, Berlin, 1983.
 \bibitem{Bell1964} J. S. Bell, On the Einstein Podolsky Rosen paradox, \emph{Physics} 1 (1964) 195--200.
 \bibitem{Cirelson1980} B. S. Cirel'son, Quantum generalizations of Bell's inequality, \emph{Letters in Mathematical Physics} 4 (1980) 93--100.
+\bibitem{MacLane1998} S. Mac Lane, \emph{Categories for the Working Mathematician}, 2nd ed., Springer, New York, 1998.
 \bibitem{OpenAI2026} OpenAI, Simultaneous adelic comparison and arithmetic tensor geometry, OpenAI Math Release preprint, edition of 14 December 2026, identifier OAI:Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026, \url{https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf} (preprint; its statements are cited and not verified here).
 \bibitem{deMouraandUllrich2021} L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language, in \emph{Automated Deduction -- CADE 28}, Lecture Notes in Computer Science 12699, Springer, Cham, 2021, pp.~625--635.
 \bibitem{ThemathlibCommunity2020} The mathlib Community, The Lean mathematical library, in \emph{Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)}, ACM, New York, 2020, pp.~367--381.

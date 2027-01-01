@@ -6,9 +6,10 @@ authors:
   - family-names: Xie
     given-names: Zhoumin
     orcid: "https://orcid.org/0000-0002-9361-1358"
-date-released: "2026-12-31"
-version: "1.0"
+date-released: "2027-01-01"
+version: "1.1"
 license: Apache-2.0
+doi: 10.5281/zenodo.25860075
 repository-code: "https://github.com/abstract-physics/abstract-physics"
 keywords:
   - abstract physics
@@ -18,6 +19,7 @@ keywords:
 references:
   - type: article
     title: "Abstract Physics I: Foundations"
+    doi: 10.5281/zenodo.25865309
     authors:
       - family-names: Xie
         given-names: Zhoumin
@@ -25,6 +27,7 @@ references:
     license: CC-BY-4.0
   - type: article
     title: "Abstract Physics II: Classical Physics"
+    doi: 10.5281/zenodo.25865615
     authors:
       - family-names: Xie
         given-names: Zhoumin
@@ -32,6 +35,7 @@ references:
     license: CC-BY-4.0
   - type: article
     title: "Abstract Physics III: Quantum Physics"
+    doi: 10.5281/zenodo.25865747
     authors:
       - family-names: Xie
         given-names: Zhoumin
@@ -39,6 +43,7 @@ references:
     license: CC-BY-4.0
   - type: article
     title: "Abstract Physics IV: Shared Structures and Correspondences"
+    doi: 10.5281/zenodo.25865900
     authors:
       - family-names: Xie
         given-names: Zhoumin
@@ -46,6 +51,7 @@ references:
     license: CC-BY-4.0
   - type: article
     title: "Abstract Physics Topics I: Arithmetic Structures in Electromagnetic Systems"
+    doi: 10.5281/zenodo.25866025
     authors:
       - family-names: Xie
         given-names: Zhoumin

@@ -4,15 +4,15 @@ Four papers on the theory of Abstract Physics and one topical paper, with the fo
 
 Author: Zhoumin Xie (ORCID 0000-0002-9361-1358).
 
-Archived at Zenodo, the whole collection: version 1.0, [doi:10.5281/zenodo.25860076](https://doi.org/10.5281/zenodo.25860076); all versions, [doi:10.5281/zenodo.25860075](https://doi.org/10.5281/zenodo.25860075).
+Version 1.1 (1 January 2027). The whole collection at Zenodo: [doi:10.5281/zenodo.25860075](https://doi.org/10.5281/zenodo.25860075).
 
-| Paper | DOI |
+| Paper | DOI (opens the latest version) |
 |---|---|
-| Abstract Physics I: Foundations | [10.5281/zenodo.25860444](https://doi.org/10.5281/zenodo.25860444) |
-| Abstract Physics II: Classical Physics | [10.5281/zenodo.25860476](https://doi.org/10.5281/zenodo.25860476) |
-| Abstract Physics III: Quantum Physics | [10.5281/zenodo.25860512](https://doi.org/10.5281/zenodo.25860512) |
-| Abstract Physics IV: Shared Structures and Correspondences | [10.5281/zenodo.25860551](https://doi.org/10.5281/zenodo.25860551) |
-| Abstract Physics Topics I: Arithmetic Structures in Electromagnetic Systems | [10.5281/zenodo.25860556](https://doi.org/10.5281/zenodo.25860556) |
+| Abstract Physics I: Foundations | [10.5281/zenodo.25860443](https://doi.org/10.5281/zenodo.25860443) |
+| Abstract Physics II: Classical Physics | [10.5281/zenodo.25860475](https://doi.org/10.5281/zenodo.25860475) |
+| Abstract Physics III: Quantum Physics | [10.5281/zenodo.25860511](https://doi.org/10.5281/zenodo.25860511) |
+| Abstract Physics IV: Shared Structures and Correspondences | [10.5281/zenodo.25860550](https://doi.org/10.5281/zenodo.25860550) |
+| Abstract Physics Topics I: Arithmetic Structures in Electromagnetic Systems | [10.5281/zenodo.25860555](https://doi.org/10.5281/zenodo.25860555) |
 
 ## The papers
 

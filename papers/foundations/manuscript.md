@@ -18,7 +18,7 @@ Abstract Physics (AP) is a physical theory whose primitive concept is the action
 
 1. *Action, object, outcome.* An action $A$ is an operation that is applied to an object $G$ and gives an outcome $AG$. One element may be an action in one relation and an object in another. No time, space, derivative or linearity is presupposed. The word does not denote the action functional $S$ of mechanics.
 2. *Reading.* A reading is a map that assigns a value to an outcome; the value is also called the reading.
-3. *Equivalence.* Two outcomes are equivalent, written $\doteq$, when they are equal or when a declared reading does not distinguish them.
+3. *Abstract equality.* The sign $\doteq$ denotes the abstract equality action. $AG\doteq BG$ states that the comparison of the two outcomes gives zero, and zero is here itself an action, not a fixed number. Where actions can be subtracted it reads $(A-B)\,G=0\,G$, with $0$ the zero action. The outcomes themselves may be compared, or a declared reading of them, and the rule of comparison may itself change (chapter 20).
 4. *Self-composition.* Where elements can be composed with one another, $X^2$ denotes the composition of an element $X$ with itself.
 5. *Source.* A source $K$ is the term of an equation that is given, by itself or by a law, independently of the solution.
 6. *Realization.* A realization is a mathematical representation of actions together with its physical interpretation. Derivatives, algebras, metrics and states belong to realizations.
@@ -127,11 +127,17 @@ The general equations and the condition for a reduction are derived in this pape
 
 ### 1.1 Two actions that agree on a class of objects
 
+The first principle is
+
+$$AG\doteq BG,\qquad A\neq B .$$
+
+$A$ and $B$ are two distinct actions, $G$ is an object, and $AG$ and $BG$ are the outcomes. The sign $\doteq$ is the abstract equality action: it states that the comparison of the two outcomes gives zero, and zero is here itself an action, not a fixed number (chapter 20). Where actions can be subtracted, $AG\doteq BG$ reads $(A-B)\,G=0\,G$ with $0$ the zero action, so that $G$ lies in the kernel of $A-B$. The outcomes themselves may be compared, written $AG=BG$, or a declared map of observation of them, $o(AG)=o(BG)$ (section 1.3).
+
+When the outcomes themselves are compared, over a class $K$ of objects, no observation distinguishes the two actions:
+
 $$AG=BG\ \ (G\in K)\quad\Longrightarrow\quad o(AG)=o(BG)\ \ (G\in K,\ \text{every map }o) . \qquad\text{(I.01.T02)}$$
 
-$A$ and $B$ are two distinct actions, $G$ is an object, $AG$ and $BG$ are the outcomes, $K$ is a class of objects and $o$ is any map of the outcomes; in this chapter the letter $K$ denotes the class, and in chapter 2 the source of the second principle. No observation of the outcomes on an object of the class distinguishes the two actions.
-
-This is the first principle, $AG\doteq BG$ with $A\neq B$, asserted over a class and with equality of the outcomes. Where a weaker equivalence is declared by a map of observation, the agreement is that of the declared observation (section 1.3). For a total action, write $A\sim_KB$ when $AG=BG$ for every $G\in K$. The relation is an equivalence of actions, and its classes act on the objects of the class by
+Here $o$ is any map of the outcomes. In this chapter the letter $K$ denotes the class, and in chapter 2 the source of the second principle. For a total action, write $A\sim_KB$ when $AG=BG$ for every $G\in K$. The relation is an equivalence of actions, and its classes act on the objects of the class by
 
 $$[A]\,G=AG ,$$
 
@@ -1005,6 +1011,7 @@ The author reviewed the drafts and requested revisions. The formal statements we
 - Lang (2002) — S. Lang, *Algebra*, revised 3rd ed., Graduate Texts in Mathematics 211, Springer, New York, 2002.
 - Lorentz (1904) — H. A. Lorentz, Electromagnetic phenomena in a system moving with any velocity smaller than that of light, *Proceedings of the Royal Netherlands Academy of Arts and Sciences* 6 (1904) 809–831.
 - Lüders (1951) — G. Lüders, Über die Zustandsänderung durch den Meßprozeß, *Annalen der Physik* (6) 8 (1951) 322–328.
+- Mac Lane (1998) — S. Mac Lane, *Categories for the Working Mathematician*, 2nd ed., Springer, New York, 1998.
 - The mathlib Community (2020) — The mathlib Community, The Lean mathematical library, in *Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)*, ACM, New York, 2020, pp. 367–381.
 - de Moura and Ullrich (2021) — L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language, in *Automated Deduction – CADE 28*, Lecture Notes in Computer Science 12699, Springer, Cham, 2021, pp. 625–635.
 - von Neumann (1932) — J. von Neumann, *Mathematische Grundlagen der Quantenmechanik*, Springer, Berlin, 1932.
@@ -1033,7 +1040,7 @@ Two distinct actions on one object have equivalent outcomes. It is a principle o
 
 **Choices introduced in this chapter.** (i) In the propositions below, actions are binary and single-valued; other arities and multivalued operations are admitted by the theory but are not treated here. (ii) Where the action is partial, an equality $AG=BG$ is read as: both sides are defined and equal. (iii) The precise notion of a map between two structures of actions (statement I.01.D07) is a form proposed here for our notion of a realization.
 
-**Notation.** $S$ is the type of actions, $M$ of objects, $N$ of outcomes. $c:S\times M\rightharpoonup N$ is a partial map. $AG$ stands for $c(A,G)$ where this is defined. We also write $AG=\Phi(A,G)$. $\doteq$ is equality, or a declared equivalence (I.01.D03).
+**Notation.** $S$ is the type of actions, $M$ of objects, $N$ of outcomes. $c:S\times M\rightharpoonup N$ is a partial map. $AG$ stands for $c(A,G)$ where this is defined. We also write $AG=\Phi(A,G)$. $\doteq$ is the abstract equality action (chapter 20): the comparison of the two outcomes gives zero. In this chapter the outcomes themselves are compared, or a declared observation of them (I.01.D03).
 
 #### The action
 
@@ -2917,6 +2924,8 @@ The last sentence is a requirement on the model, not something proved about it: 
 **I.20.X01 (Example, the structured zero; formal).** Let $Z=(u-v,\,u+v)$ and let only the first component be read. Along $u=v=t$ the reading is zero for every $t$, while the second component has derivative $2$. *(Formal: `structured_zero`.)*
 
 A zero of the reading is therefore not the absence of structure: the comparison data continue to change while the reading stays at zero. This is the meaning of the word *structured*. A second example is the moving origin: on the real line with origin $z$, addition is $x+_zy=x+y-z$ and the neutral element is $0_z=z$. As $z$ moves, the coordinate of zero changes while $x+_z0_z$ does not. The origin and the addition rule compensate each other. *(Formal: `moving_origin_derivatives`.)*
+
+**Equality and the zero action.** Where the actions can be subtracted, the comparison is their difference, and $AG=BG$ holds exactly when $(A-B)\,G=0\,G$, where $0$ is the zero action, which sends every object to the origin. The objects on which $A$ and $B$ agree, their equalizer, form the kernel of $A-B$; and the kernel of an action $F$ is the set of objects on which $F$ agrees with the zero action. The equality of two outcomes and agreement with the zero action are thus one relation, in which zero is an action and not a fixed number (Mac Lane (1998), chapter VIII). Where no subtraction is given, the comparison is the equality action $\mathcal E_\lambda$ of I.20.D01. *(Formal, for linear actions: `agree_iff_difference_eq_zero_action`, `agreement_eq_kernel_of_difference`, `kernel_eq_agreement_with_zero_action`.)*
 
 #### Admissible variations and the tangent equation
 

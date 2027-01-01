@@ -14,7 +14,7 @@ Two distinct actions on one object have equivalent outcomes. It is a principle o
 
 **Choices introduced in this chapter.** (i) In the propositions below, actions are binary and single-valued; other arities and multivalued operations are admitted by the theory but are not treated here. (ii) Where the action is partial, an equality $AG=BG$ is read as: both sides are defined and equal. (iii) The precise notion of a map between two structures of actions (statement I.01.D07) is a form proposed here for our notion of a realization.
 
-**Notation.** $S$ is the type of actions, $M$ of objects, $N$ of outcomes. $c:S\times M\rightharpoonup N$ is a partial map. $AG$ stands for $c(A,G)$ where this is defined. We also write $AG=\Phi(A,G)$. $\doteq$ is equality, or a declared equivalence (I.01.D03).
+**Notation.** $S$ is the type of actions, $M$ of objects, $N$ of outcomes. $c:S\times M\rightharpoonup N$ is a partial map. $AG$ stands for $c(A,G)$ where this is defined. We also write $AG=\Phi(A,G)$. $\doteq$ is the abstract equality action (chapter 20): the comparison of the two outcomes gives zero. In this chapter the outcomes themselves are compared, or a declared observation of them (I.01.D03).
 
 ### The action
 
@@ -1898,6 +1898,8 @@ The last sentence is a requirement on the model, not something proved about it: 
 **I.20.X01 (Example, the structured zero; formal).** Let $Z=(u-v,\,u+v)$ and let only the first component be read. Along $u=v=t$ the reading is zero for every $t$, while the second component has derivative $2$. *(Formal: `structured_zero`.)*
 
 A zero of the reading is therefore not the absence of structure: the comparison data continue to change while the reading stays at zero. This is the meaning of the word *structured*. A second example is the moving origin: on the real line with origin $z$, addition is $x+_zy=x+y-z$ and the neutral element is $0_z=z$. As $z$ moves, the coordinate of zero changes while $x+_z0_z$ does not. The origin and the addition rule compensate each other. *(Formal: `moving_origin_derivatives`.)*
+
+**Equality and the zero action.** Where the actions can be subtracted, the comparison is their difference, and $AG=BG$ holds exactly when $(A-B)\,G=0\,G$, where $0$ is the zero action, which sends every object to the origin. The objects on which $A$ and $B$ agree, their equalizer, form the kernel of $A-B$; and the kernel of an action $F$ is the set of objects on which $F$ agrees with the zero action. The equality of two outcomes and agreement with the zero action are thus one relation, in which zero is an action and not a fixed number (Mac Lane (1998), chapter VIII). Where no subtraction is given, the comparison is the equality action $\mathcal E_\lambda$ of I.20.D01. *(Formal, for linear actions: `agree_iff_difference_eq_zero_action`, `agreement_eq_kernel_of_difference`, `kernel_eq_agreement_with_zero_action`.)*
 
 ### Admissible variations and the tangent equation
 

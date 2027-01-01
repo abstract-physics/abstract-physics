@@ -24,6 +24,7 @@
 - Lang (2002) — S. Lang, *Algebra*, revised 3rd ed., Graduate Texts in Mathematics 211, Springer, New York, 2002.
 - Lorentz (1904) — H. A. Lorentz, Electromagnetic phenomena in a system moving with any velocity smaller than that of light, *Proceedings of the Royal Netherlands Academy of Arts and Sciences* 6 (1904) 809–831.
 - Lüders (1951) — G. Lüders, Über die Zustandsänderung durch den Meßprozeß, *Annalen der Physik* (6) 8 (1951) 322–328.
+- Mac Lane (1998) — S. Mac Lane, *Categories for the Working Mathematician*, 2nd ed., Springer, New York, 1998.
 - The mathlib Community (2020) — The mathlib Community, The Lean mathematical library, in *Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)*, ACM, New York, 2020, pp. 367–381.
 - de Moura and Ullrich (2021) — L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming language, in *Automated Deduction – CADE 28*, Lecture Notes in Computer Science 12699, Springer, Cham, 2021, pp. 625–635.
 - von Neumann (1932) — J. von Neumann, *Mathematische Grundlagen der Quantenmechanik*, Springer, Berlin, 1932.

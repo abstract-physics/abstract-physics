@@ -4,11 +4,17 @@
 
 ## 1. Two actions that agree on a class of objects
 
+The first principle is
+
+$$AG\doteq BG,\qquad A\neq B .$$
+
+$A$ and $B$ are two distinct actions, $G$ is an object, and $AG$ and $BG$ are the outcomes. The sign $\doteq$ is the abstract equality action: it states that the comparison of the two outcomes gives zero, and zero is here itself an action, not a fixed number (chapter 20). Where actions can be subtracted, $AG\doteq BG$ reads $(A-B)\,G=0\,G$ with $0$ the zero action, so that $G$ lies in the kernel of $A-B$. The outcomes themselves may be compared, written $AG=BG$, or a declared map of observation of them, $o(AG)=o(BG)$ (section 1.3).
+
+When the outcomes themselves are compared, over a class $K$ of objects, no observation distinguishes the two actions:
+
 $$AG=BG\ \ (G\in K)\quad\Longrightarrow\quad o(AG)=o(BG)\ \ (G\in K,\ \text{every map }o) . \qquad\text{(I.01.T02)}$$
 
-$A$ and $B$ are two distinct actions, $G$ is an object, $AG$ and $BG$ are the outcomes, $K$ is a class of objects and $o$ is any map of the outcomes; in this chapter the letter $K$ denotes the class, and in chapter 2 the source of the second principle. No observation of the outcomes on an object of the class distinguishes the two actions.
-
-This is the first principle, $AG\doteq BG$ with $A\neq B$, asserted over a class and with equality of the outcomes. Where a weaker equivalence is declared by a map of observation, the agreement is that of the declared observation (section 1.3). For a total action, write $A\sim_KB$ when $AG=BG$ for every $G\in K$. The relation is an equivalence of actions, and its classes act on the objects of the class by
+Here $o$ is any map of the outcomes. In this chapter the letter $K$ denotes the class, and in chapter 2 the source of the second principle. For a total action, write $A\sim_KB$ when $AG=BG$ for every $G\in K$. The relation is an equivalence of actions, and its classes act on the objects of the class by
 
 $$[A]\,G=AG ,$$
 

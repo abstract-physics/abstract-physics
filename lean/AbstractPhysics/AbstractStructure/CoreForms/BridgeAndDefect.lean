@@ -222,3 +222,30 @@ theorem compatible_tangent_parts {A Z K : Type*} [NormedAddCommGroup A] [NormedS
 end
 
 end AbstractPhysics.AbstractStructure.CoreForms
+
+namespace AbstractPhysics.AbstractStructure.CoreForms
+
+section
+
+variable {R M N : Type*} [Ring R] [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N]
+
+/-- **Equality and the zero action.** Two linear actions agree on an object exactly when their
+difference agrees on it with the zero action. -/
+theorem agree_iff_difference_eq_zero_action (A B : M →ₗ[R] N) (G : M) :
+    A G = B G ↔ (A - B) G = (0 : M →ₗ[R] N) G := by
+  simp [sub_eq_zero]
+
+/-- The objects on which two actions agree, their equalizer, form the kernel of the difference. -/
+theorem agreement_eq_kernel_of_difference (A B : M →ₗ[R] N) :
+    LinearMap.eqLocus A B = LinearMap.ker (A - B) :=
+  LinearMap.eqLocus_eq_ker_sub A B
+
+/-- The kernel of an action is the set of objects on which it agrees with the zero action. -/
+theorem kernel_eq_agreement_with_zero_action (F : M →ₗ[R] N) :
+    LinearMap.ker F = LinearMap.eqLocus F 0 := by
+  ext G
+  simp [LinearMap.mem_eqLocus]
+
+end
+
+end AbstractPhysics.AbstractStructure.CoreForms

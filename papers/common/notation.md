@@ -8,7 +8,7 @@ One table for Papers I to IV; the topical paper on arithmetic tensor geometry ad
 |---|---|---|
 | $S$, $M$, $N$ | types of actions, of objects, of outcomes | I, chapter 1 |
 | $c:S\times M\rightharpoonup N$ | the action as a partial operation; $AG=c(A,G)$. Also written $AG=\Phi(A,G)$ | I, chapter 1 |
-| $AG\doteq BG$, $A\ne B$ | the first principle (A0); $\doteq$ is equality, or a declared equivalence | I, chapters 1, 2 |
+| $AG\doteq BG$, $A\ne B$ | the first principle (A0); $\doteq$ is the abstract equality action: the comparison of the two outcomes gives zero, zero being itself an action | I, chapters 1, 2 |
 | $\mathcal L(X)+\mathcal R(X^2)=K$ | the second principle (A1); $K$ a source | I, chapter 2 |
 | $E(A,B)$ | the set of objects on which $A$ and $B$ are defined and agree | I, chapter 1 |
 | $K$ (a class of objects) | the scope of an equivalence; written $\mathcal K$ in the text of the theory | I, chapter 1 |

@@ -18,7 +18,7 @@ Abstract Physics (AP) is a physical theory whose primitive concept is the action
 
 1. *Action, object, outcome.* An action $A$ is an operation that is applied to an object $G$ and gives an outcome $AG$. One element may be an action in one relation and an object in another. No time, space, derivative or linearity is presupposed. The word does not denote the action functional $S$ of mechanics.
 2. *Reading.* A reading is a map that assigns a value to an outcome; the value is also called the reading.
-3. *Equivalence.* Two outcomes are equivalent, written $\doteq$, when they are equal or when a declared reading does not distinguish them.
+3. *Abstract equality.* The sign $\doteq$ denotes the abstract equality action. $AG\doteq BG$ states that the comparison of the two outcomes gives zero, and zero is here itself an action, not a fixed number. Where actions can be subtracted it reads $(A-B)\,G=0\,G$, with $0$ the zero action. The outcomes themselves may be compared, or a declared reading of them, and the rule of comparison may itself change (chapter 20).
 4. *Self-composition.* Where elements can be composed with one another, $X^2$ denotes the composition of an element $X$ with itself.
 5. *Source.* A source $K$ is the term of an equation that is given, by itself or by a law, independently of the solution.
 6. *Realization.* A realization is a mathematical representation of actions together with its physical interpretation. Derivatives, algebras, metrics and states belong to realizations.
